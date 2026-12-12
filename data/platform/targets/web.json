@@ -2,20 +2,25 @@
   "schema_version": 1,
   "target": "web",
   "provider": "web",
-  "status": "ok",
+  "status": "partial",
   "executed": true,
-  "started_at": "2026-12-11T15:17:25.287650+00:00",
+  "started_at": "2026-12-12T15:40:28.935002+00:00",
   "steps": [
     {
       "name": "archive_web_apps",
-      "status": "ok",
+      "status": "partial",
       "exit_code": 0,
-      "output_tail": "controller: unchanged; no new release assets\npro: unchanged; no new release assets\n",
-      "source_status": "ok"
+      "output_tail": "",
+      "source_status": "partial"
     }
   ],
   "errors": [],
-  "pending": [],
-  "finished_at": "2026-12-11T15:17:48.303300+00:00",
-  "next_due": "2026-12-11T16:17:48.303300+00:00"
+  "pending": [
+    {
+      "step": "archive_web_apps",
+      "reason": "source reports incomplete work"
+    }
+  ],
+  "finished_at": "2026-12-12T15:41:01.893821+00:00",
+  "next_due": "2026-12-12T16:41:01.893821+00:00"
 }
