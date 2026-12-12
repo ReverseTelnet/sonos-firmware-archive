@@ -25897,13 +25897,2126 @@
       ],
       "repository": "BookCatKid/sonos-firmware-archive",
       "delivery_sha256": "2778ca0f9e26aef34cd7ae74e0d3f9702f00143b5f672de70b213398a4240b9b"
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "572383122",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr",
+      "acquired_at": "2026-12-12T15:45:15.058009+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "arm64",
+        "device": "lv",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s1",
+      "package": "com.sonos.acr",
+      "version_code": "572383122",
+      "version_name": "11.16.2",
+      "release_tag": "apps-google-play-s1",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 61029712,
+          "sha256": "9855e8124876a953461699ee9dea09f7056d993540d178f2447579a02b15e746",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+          "signer_subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+              "subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v2",
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr",
+            "version_code": "572383122",
+            "version_name": "11.16.2",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s1",
+          "release_asset": "com.sonos.acr--11.16.2--base--9855e8124876a953461699ee9dea09f7056d993540d178f2447579a02b15e746.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s1/com.sonos.acr--11.16.2--base--9855e8124876a953461699ee9dea09f7056d993540d178f2447579a02b15e746.apk"
+        },
+        {
+          "name": "com.sonos.acr-572383122.dm",
+          "bytes": 172322,
+          "sha256": "b08a2f312af160042dacda6ef3c4542b2650df21a929dbeda6e6456565ebced6",
+          "path": "com.sonos.acr-572383122.dm",
+          "release_tag": "apps-google-play-s1",
+          "release_asset": "com.sonos.acr--11.16.2--com.sonos.acr-572383122--b08a2f312af160042dacda6ef3c4542b2650df21a929dbeda6e6456565ebced6.dm",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s1/com.sonos.acr--11.16.2--com.sonos.acr-572383122--b08a2f312af160042dacda6ef3c4542b2650df21a929dbeda6e6456565ebced6.dm"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "181d32ef0c12f8d5d7f07d15f1fde754bfedec0a9ea64f912851738d1b909f99",
+      "delivery_profiles": [
+        {
+          "arch": "arm64",
+          "device": "lv",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "lv",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "b2",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "VP",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "8r",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "1Z",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "HE",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "B1",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "D2",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "1Z",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "VP",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "HE",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "D2",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "Pv",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        }
+      ],
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=com.sonos.acr"
+      ],
+      "source_version_selectors": [
+        "572383122"
+      ]
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "572383121",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr",
+      "acquired_at": "2026-12-12T15:41:10.632524+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "armv7",
+        "device": "XK",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s1",
+      "package": "com.sonos.acr",
+      "version_code": "572383121",
+      "version_name": "11.16.2",
+      "release_tag": "apps-google-play-s1",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 54103384,
+          "sha256": "274a66f233f507bc387bd0e07f656c4c8a56ef0faeb1beef964d052c781d7bdb",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+          "signer_subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+              "subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v2",
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr",
+            "version_code": "572383121",
+            "version_name": "11.16.2",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s1",
+          "release_asset": "com.sonos.acr--11.16.2--base--274a66f233f507bc387bd0e07f656c4c8a56ef0faeb1beef964d052c781d7bdb.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s1/com.sonos.acr--11.16.2--base--274a66f233f507bc387bd0e07f656c4c8a56ef0faeb1beef964d052c781d7bdb.apk"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "728377f10d200d1dad7975fe4b3bbd70304c21d156c38cb55451bbbdd50c48ea"
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "802900006",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr2",
+      "acquired_at": "2026-12-12T15:41:33.295311+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "armv7",
+        "device": "XK",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s2",
+      "package": "com.sonos.acr2",
+      "version_code": "802900006",
+      "version_name": "80.29.6-release+20250918.549b8db",
+      "release_tag": "apps-google-play-s2",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 52328080,
+          "sha256": "95d76678ecf9387976aa73de85f6b80c2c507837a5f9e98d7ffa4371da10ecb3",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v2",
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "802900006",
+            "version_name": "80.29.6-release+20250918.549b8db",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--80.29.6-release+20250918.549b8db--base--95d76678ecf9387976aa73de85f6b80c2c507837a5f9e98d7ffa4371da10ecb3.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--80.29.6-release%2B20250918.549b8db--base--95d76678ecf9387976aa73de85f6b80c2c507837a5f9e98d7ffa4371da10ecb3.apk"
+        },
+        {
+          "name": "com.sonos.acr2-802900006-config.armeabi_v7a.apk",
+          "bytes": 79722906,
+          "sha256": "be243d165195ff2f19ca20da80fef9798854b5752839049a61a3b27d1f1ab487",
+          "path": "com.sonos.acr2-802900006-config.armeabi_v7a.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "802900006",
+            "version_name": null,
+            "split": "config.armeabi_v7a"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--80.29.6-release+20250918.549b8db--split-config.armeabi_v7a--be243d165195ff2f19ca20da80fef9798854b5752839049a61a3b27d1f1ab487.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--80.29.6-release%2B20250918.549b8db--split-config.armeabi_v7a--be243d165195ff2f19ca20da80fef9798854b5752839049a61a3b27d1f1ab487.apk"
+        },
+        {
+          "name": "com.sonos.acr2-802900006-config.xhdpi.apk",
+          "bytes": 915769,
+          "sha256": "8a3d8fcf98d4bf77b5e1e4ab041e5ea0acc8a884642721db9bae1ef312df8ed0",
+          "path": "com.sonos.acr2-802900006-config.xhdpi.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "802900006",
+            "version_name": null,
+            "split": "config.xhdpi"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--80.29.6-release+20250918.549b8db--split-config.xhdpi--8a3d8fcf98d4bf77b5e1e4ab041e5ea0acc8a884642721db9bae1ef312df8ed0.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--80.29.6-release%2B20250918.549b8db--split-config.xhdpi--8a3d8fcf98d4bf77b5e1e4ab041e5ea0acc8a884642721db9bae1ef312df8ed0.apk"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "a59d0c99f7c8c018454d30a24768d23759e6c7900705f4813bf0f720141d2c80"
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "572383121",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr",
+      "acquired_at": "2026-12-12T15:42:01.594244+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "armv7",
+        "device": "Gj",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s1",
+      "package": "com.sonos.acr",
+      "version_code": "572383121",
+      "version_name": "11.16.2",
+      "release_tag": "apps-google-play-s1",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 54103384,
+          "sha256": "274a66f233f507bc387bd0e07f656c4c8a56ef0faeb1beef964d052c781d7bdb",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+          "signer_subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+              "subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v2",
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr",
+            "version_code": "572383121",
+            "version_name": "11.16.2",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s1",
+          "release_asset": "com.sonos.acr--11.16.2--base--274a66f233f507bc387bd0e07f656c4c8a56ef0faeb1beef964d052c781d7bdb.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s1/com.sonos.acr--11.16.2--base--274a66f233f507bc387bd0e07f656c4c8a56ef0faeb1beef964d052c781d7bdb.apk"
+        },
+        {
+          "name": "com.sonos.acr-572383121.dm",
+          "bytes": 168226,
+          "sha256": "ee13899b213d1c92ab6fd762e98741c2c37b702b9b193a01c9c5d1691fdfce8b",
+          "path": "com.sonos.acr-572383121.dm",
+          "release_tag": "apps-google-play-s1",
+          "release_asset": "com.sonos.acr--11.16.2--com.sonos.acr-572383121--ee13899b213d1c92ab6fd762e98741c2c37b702b9b193a01c9c5d1691fdfce8b.dm",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s1/com.sonos.acr--11.16.2--com.sonos.acr-572383121--ee13899b213d1c92ab6fd762e98741c2c37b702b9b193a01c9c5d1691fdfce8b.dm"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "fb398e8656494522f63a723a64ad539317c8f15af57d6a569274770f7255714f"
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "572383122",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr",
+      "acquired_at": "2026-12-12T15:45:34.819053+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "armv7",
+        "device": "wD",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s1",
+      "package": "com.sonos.acr",
+      "version_code": "572383122",
+      "version_name": "11.16.2",
+      "release_tag": "apps-google-play-s1",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 61029712,
+          "sha256": "9855e8124876a953461699ee9dea09f7056d993540d178f2447579a02b15e746",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+          "signer_subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+              "subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v2",
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr",
+            "version_code": "572383122",
+            "version_name": "11.16.2",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s1",
+          "release_asset": "com.sonos.acr--11.16.2--base--9855e8124876a953461699ee9dea09f7056d993540d178f2447579a02b15e746.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s1/com.sonos.acr--11.16.2--base--9855e8124876a953461699ee9dea09f7056d993540d178f2447579a02b15e746.apk"
+        },
+        {
+          "name": "com.sonos.acr-572383122.dm",
+          "bytes": 12520,
+          "sha256": "49e1eceb27a5cefe556e54d1baa7bbeb50e96b07f5ec0591ad02497b9e837139",
+          "path": "com.sonos.acr-572383122.dm",
+          "release_tag": "apps-google-play-s1",
+          "release_asset": "com.sonos.acr--11.16.2--com.sonos.acr-572383122--49e1eceb27a5cefe556e54d1baa7bbeb50e96b07f5ec0591ad02497b9e837139.dm",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s1/com.sonos.acr--11.16.2--com.sonos.acr-572383122--49e1eceb27a5cefe556e54d1baa7bbeb50e96b07f5ec0591ad02497b9e837139.dm"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "72c63ffa1caa6a33ab2a174248cff64f9c2ee7b385a1f3ea02fb98dd14ad702b",
+      "delivery_profiles": [
+        {
+          "arch": "armv7",
+          "device": "wD",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "wD",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "p6",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "iq",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "Yc",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "eV",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "L8",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "Yc",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "F-",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "L8",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "Hb",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "Fj",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "p6",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "F-",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "Hb",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "Fj",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "iq",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "eV",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        }
+      ],
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=com.sonos.acr"
+      ],
+      "source_version_selectors": [
+        "572383122"
+      ]
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "572383121",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr",
+      "acquired_at": "2026-12-12T15:42:26.127318+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "armv7",
+        "device": "IV",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s1",
+      "package": "com.sonos.acr",
+      "version_code": "572383121",
+      "version_name": "11.16.2",
+      "release_tag": "apps-google-play-s1",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 54103384,
+          "sha256": "274a66f233f507bc387bd0e07f656c4c8a56ef0faeb1beef964d052c781d7bdb",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+          "signer_subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+              "subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v2",
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr",
+            "version_code": "572383121",
+            "version_name": "11.16.2",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s1",
+          "release_asset": "com.sonos.acr--11.16.2--base--274a66f233f507bc387bd0e07f656c4c8a56ef0faeb1beef964d052c781d7bdb.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s1/com.sonos.acr--11.16.2--base--274a66f233f507bc387bd0e07f656c4c8a56ef0faeb1beef964d052c781d7bdb.apk"
+        },
+        {
+          "name": "com.sonos.acr-572383121.dm",
+          "bytes": 12520,
+          "sha256": "b32f6b35376fccf4888af2decd36c600c3c0e4577a1f6e486a00c9d4134d3429",
+          "path": "com.sonos.acr-572383121.dm",
+          "release_tag": "apps-google-play-s1",
+          "release_asset": "com.sonos.acr--11.16.2--com.sonos.acr-572383121--b32f6b35376fccf4888af2decd36c600c3c0e4577a1f6e486a00c9d4134d3429.dm",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s1/com.sonos.acr--11.16.2--com.sonos.acr-572383121--b32f6b35376fccf4888af2decd36c600c3c0e4577a1f6e486a00c9d4134d3429.dm"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "32fac8ad0857d412ce1b3131a48eeb83352476a443f3cef9b395995a15dd1ba6"
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "802900006",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr2",
+      "acquired_at": "2026-12-12T15:46:21.903272+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "armv7",
+        "device": "p6",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s2",
+      "package": "com.sonos.acr2",
+      "version_code": "802900006",
+      "version_name": "80.29.6-release+20250918.549b8db",
+      "release_tag": "apps-google-play-s2",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 52328080,
+          "sha256": "95d76678ecf9387976aa73de85f6b80c2c507837a5f9e98d7ffa4371da10ecb3",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v2",
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "802900006",
+            "version_name": "80.29.6-release+20250918.549b8db",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--80.29.6-release+20250918.549b8db--base--95d76678ecf9387976aa73de85f6b80c2c507837a5f9e98d7ffa4371da10ecb3.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--80.29.6-release%2B20250918.549b8db--base--95d76678ecf9387976aa73de85f6b80c2c507837a5f9e98d7ffa4371da10ecb3.apk"
+        },
+        {
+          "name": "com.sonos.acr2-802900006-config.arm64_v8a.apk",
+          "bytes": 95656294,
+          "sha256": "4013612d197044e93224f1bb1c81caf25c4b2781c4bf72696c69eadcfa2b1e88",
+          "path": "com.sonos.acr2-802900006-config.arm64_v8a.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "802900006",
+            "version_name": null,
+            "split": "config.arm64_v8a"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--80.29.6-release+20250918.549b8db--split-config.arm64_v8a--4013612d197044e93224f1bb1c81caf25c4b2781c4bf72696c69eadcfa2b1e88.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--80.29.6-release%2B20250918.549b8db--split-config.arm64_v8a--4013612d197044e93224f1bb1c81caf25c4b2781c4bf72696c69eadcfa2b1e88.apk"
+        },
+        {
+          "name": "com.sonos.acr2-802900006-config.xxhdpi.apk",
+          "bytes": 1771895,
+          "sha256": "bb4af6fd6656dcd9bf692adbb66d0a350160e687adc154ef6326af04cc508d12",
+          "path": "com.sonos.acr2-802900006-config.xxhdpi.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "802900006",
+            "version_name": null,
+            "split": "config.xxhdpi"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--80.29.6-release+20250918.549b8db--split-config.xxhdpi--bb4af6fd6656dcd9bf692adbb66d0a350160e687adc154ef6326af04cc508d12.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--80.29.6-release%2B20250918.549b8db--split-config.xxhdpi--bb4af6fd6656dcd9bf692adbb66d0a350160e687adc154ef6326af04cc508d12.apk"
+        },
+        {
+          "name": "com.sonos.acr2-802900006.dm",
+          "bytes": 24809,
+          "sha256": "9385bcce1c236c0a71baad0adef8f0c51fa7e42ed412091901ee913da2bf6a3f",
+          "path": "com.sonos.acr2-802900006.dm",
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--80.29.6-release+20250918.549b8db--com.sonos.acr2-802900006--9385bcce1c236c0a71baad0adef8f0c51fa7e42ed412091901ee913da2bf6a3f.dm",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--80.29.6-release%2B20250918.549b8db--com.sonos.acr2-802900006--9385bcce1c236c0a71baad0adef8f0c51fa7e42ed412091901ee913da2bf6a3f.dm"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "8820f927873d99dea529cb87f7714a4dbfef5d2ea65281e18d8f4afd64c2bd42",
+      "delivery_profiles": [
+        {
+          "arch": "armv7",
+          "device": "p6",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "p6",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        }
+      ],
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=com.sonos.acr2"
+      ],
+      "source_version_selectors": [
+        "802900006"
+      ]
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "1270500033",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr2",
+      "acquired_at": "2026-12-12T15:53:11.355177+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "arm64",
+        "device": "lv",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s2",
+      "package": "com.sonos.acr2",
+      "version_code": "1270500033",
+      "version_name": "92.00.33-release+20261120.530dc72",
+      "release_tag": "apps-google-play-s2",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 80730716,
+          "sha256": "589cfdaea97766faa559e3152100fa5ae082d9de89877ea4c174f8f830ceb90e",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": "92.00.33-release+20261120.530dc72",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--base--589cfdaea97766faa559e3152100fa5ae082d9de89877ea4c174f8f830ceb90e.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--base--589cfdaea97766faa559e3152100fa5ae082d9de89877ea4c174f8f830ceb90e.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.arm64_v8a.apk",
+          "bytes": 74287343,
+          "sha256": "1412160f335d4a143857ecfa3c153a11f3ab958d57a2f1afa03feefbea3e185f",
+          "path": "com.sonos.acr2-1270500033-config.arm64_v8a.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.arm64_v8a"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.arm64_v8a--1412160f335d4a143857ecfa3c153a11f3ab958d57a2f1afa03feefbea3e185f.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.arm64_v8a--1412160f335d4a143857ecfa3c153a11f3ab958d57a2f1afa03feefbea3e185f.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.xxhdpi.apk",
+          "bytes": 1373550,
+          "sha256": "f50262543a8882d4892376a48ff7597e469460585f357198cde98c1f04e62f02",
+          "path": "com.sonos.acr2-1270500033-config.xxhdpi.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.xxhdpi"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.xxhdpi--f50262543a8882d4892376a48ff7597e469460585f357198cde98c1f04e62f02.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.xxhdpi--f50262543a8882d4892376a48ff7597e469460585f357198cde98c1f04e62f02.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033.dm",
+          "bytes": 1048868,
+          "sha256": "1c8bcd6d3e18e70ed485914448f4bbb5246eb0b94e2510e34a91d687adb91b1b",
+          "path": "com.sonos.acr2-1270500033.dm",
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--com.sonos.acr2-1270500033--1c8bcd6d3e18e70ed485914448f4bbb5246eb0b94e2510e34a91d687adb91b1b.dm",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--com.sonos.acr2-1270500033--1c8bcd6d3e18e70ed485914448f4bbb5246eb0b94e2510e34a91d687adb91b1b.dm"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "d3874ec89fff696ffd415f0b8c2a7321f07d132a7d143ca84c5b338bf9be32d7",
+      "delivery_profiles": [
+        {
+          "arch": "arm64",
+          "device": "lv",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "lv",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "b2",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "VP",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "1Z",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "HE",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "B1",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "D2",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "VP",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "HE",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "1Z",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "D2",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "Pv",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        }
+      ],
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=com.sonos.acr2"
+      ],
+      "source_version_selectors": [
+        "1270500033"
+      ]
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "1270500033",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr2",
+      "acquired_at": "2026-12-12T15:47:55.559910+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "x86",
+        "device": "x8",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s2",
+      "package": "com.sonos.acr2",
+      "version_code": "1270500033",
+      "version_name": "92.00.33-release+20261120.530dc72",
+      "release_tag": "apps-google-play-s2",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 80800348,
+          "sha256": "9e55428e112cf340d422da1466efba0709be2f467d0ebb8adb6ebd5389c09abf",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": "92.00.33-release+20261120.530dc72",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--base--9e55428e112cf340d422da1466efba0709be2f467d0ebb8adb6ebd5389c09abf.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--base--9e55428e112cf340d422da1466efba0709be2f467d0ebb8adb6ebd5389c09abf.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.x86_64.apk",
+          "bytes": 42710902,
+          "sha256": "ef1cb6df648829bfd228e2f82d0b8783ca50af15966e13143091869bced7edd0",
+          "path": "com.sonos.acr2-1270500033-config.x86_64.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.x86_64"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.x86_64--ef1cb6df648829bfd228e2f82d0b8783ca50af15966e13143091869bced7edd0.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.x86_64--ef1cb6df648829bfd228e2f82d0b8783ca50af15966e13143091869bced7edd0.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.xxhdpi.apk",
+          "bytes": 1389934,
+          "sha256": "e1c3440a25fc68a8f2306eecc5251aa8de25f302d9360fea0f1ec72dade21dde",
+          "path": "com.sonos.acr2-1270500033-config.xxhdpi.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.xxhdpi"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.xxhdpi--e1c3440a25fc68a8f2306eecc5251aa8de25f302d9360fea0f1ec72dade21dde.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.xxhdpi--e1c3440a25fc68a8f2306eecc5251aa8de25f302d9360fea0f1ec72dade21dde.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033.dm",
+          "bytes": 82154,
+          "sha256": "ff57e253a896f9da336be68c5a0b1acc142d06513b5088fd0e962a87a7dc82fe",
+          "path": "com.sonos.acr2-1270500033.dm",
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--com.sonos.acr2-1270500033--ff57e253a896f9da336be68c5a0b1acc142d06513b5088fd0e962a87a7dc82fe.dm",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--com.sonos.acr2-1270500033--ff57e253a896f9da336be68c5a0b1acc142d06513b5088fd0e962a87a7dc82fe.dm"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "97368484f4ab05f58b23f4c4b4692730000a748d33a8ed7a3d646abe3eee47d2",
+      "delivery_profiles": [
+        {
+          "arch": "x86",
+          "device": "x8",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "x86_64",
+          "device": "x8",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        }
+      ],
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=com.sonos.acr2"
+      ],
+      "source_version_selectors": [
+        "1270500033"
+      ]
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "1270500033",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr2",
+      "acquired_at": "2026-12-12T15:48:21.292839+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "armv7",
+        "device": "Gj",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s2",
+      "package": "com.sonos.acr2",
+      "version_code": "1270500033",
+      "version_name": "92.00.33-release+20261120.530dc72",
+      "release_tag": "apps-google-play-s2",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 80730716,
+          "sha256": "589cfdaea97766faa559e3152100fa5ae082d9de89877ea4c174f8f830ceb90e",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": "92.00.33-release+20261120.530dc72",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--base--589cfdaea97766faa559e3152100fa5ae082d9de89877ea4c174f8f830ceb90e.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--base--589cfdaea97766faa559e3152100fa5ae082d9de89877ea4c174f8f830ceb90e.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.armeabi_v7a.apk",
+          "bytes": 55535909,
+          "sha256": "c8074f7d3779b0c80f5c728cc549de0c55dba65baa6076489c9f3616c5a22d47",
+          "path": "com.sonos.acr2-1270500033-config.armeabi_v7a.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.armeabi_v7a"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.armeabi_v7a--c8074f7d3779b0c80f5c728cc549de0c55dba65baa6076489c9f3616c5a22d47.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.armeabi_v7a--c8074f7d3779b0c80f5c728cc549de0c55dba65baa6076489c9f3616c5a22d47.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.xhdpi.apk",
+          "bytes": 750893,
+          "sha256": "0de664db6ccbdc8c01279c1497aa43b9cb861594d931e24a40ca83c37283f610",
+          "path": "com.sonos.acr2-1270500033-config.xhdpi.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.xhdpi"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.xhdpi--0de664db6ccbdc8c01279c1497aa43b9cb861594d931e24a40ca83c37283f610.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.xhdpi--0de664db6ccbdc8c01279c1497aa43b9cb861594d931e24a40ca83c37283f610.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033.dm",
+          "bytes": 1048868,
+          "sha256": "1c8bcd6d3e18e70ed485914448f4bbb5246eb0b94e2510e34a91d687adb91b1b",
+          "path": "com.sonos.acr2-1270500033.dm",
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--com.sonos.acr2-1270500033--1c8bcd6d3e18e70ed485914448f4bbb5246eb0b94e2510e34a91d687adb91b1b.dm",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--com.sonos.acr2-1270500033--1c8bcd6d3e18e70ed485914448f4bbb5246eb0b94e2510e34a91d687adb91b1b.dm"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "32b4024379169232881fd30e5b0c6664e22a29509b55a04bbb876cfd08456695"
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "1270500033",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr2",
+      "acquired_at": "2026-12-12T15:52:42.483373+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "armv7",
+        "device": "iq",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s2",
+      "package": "com.sonos.acr2",
+      "version_code": "1270500033",
+      "version_name": "92.00.33-release+20261120.530dc72",
+      "release_tag": "apps-google-play-s2",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 80800348,
+          "sha256": "9e55428e112cf340d422da1466efba0709be2f467d0ebb8adb6ebd5389c09abf",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": "92.00.33-release+20261120.530dc72",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--base--9e55428e112cf340d422da1466efba0709be2f467d0ebb8adb6ebd5389c09abf.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--base--9e55428e112cf340d422da1466efba0709be2f467d0ebb8adb6ebd5389c09abf.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.arm64_v8a.apk",
+          "bytes": 74287343,
+          "sha256": "a19ad6cd222479bd7a9263712f9fcdda1689410843ea021762b2acf047787156",
+          "path": "com.sonos.acr2-1270500033-config.arm64_v8a.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.arm64_v8a"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.arm64_v8a--a19ad6cd222479bd7a9263712f9fcdda1689410843ea021762b2acf047787156.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.arm64_v8a--a19ad6cd222479bd7a9263712f9fcdda1689410843ea021762b2acf047787156.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.xxhdpi.apk",
+          "bytes": 1389934,
+          "sha256": "e1c3440a25fc68a8f2306eecc5251aa8de25f302d9360fea0f1ec72dade21dde",
+          "path": "com.sonos.acr2-1270500033-config.xxhdpi.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.xxhdpi"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.xxhdpi--e1c3440a25fc68a8f2306eecc5251aa8de25f302d9360fea0f1ec72dade21dde.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.xxhdpi--e1c3440a25fc68a8f2306eecc5251aa8de25f302d9360fea0f1ec72dade21dde.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033.dm",
+          "bytes": 82154,
+          "sha256": "ff57e253a896f9da336be68c5a0b1acc142d06513b5088fd0e962a87a7dc82fe",
+          "path": "com.sonos.acr2-1270500033.dm",
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--com.sonos.acr2-1270500033--ff57e253a896f9da336be68c5a0b1acc142d06513b5088fd0e962a87a7dc82fe.dm",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--com.sonos.acr2-1270500033--ff57e253a896f9da336be68c5a0b1acc142d06513b5088fd0e962a87a7dc82fe.dm"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "75b0ad9cdeb1522a754d4e317e30b4d9e0254a355b177142ea7cec4d533ce3e6",
+      "delivery_profiles": [
+        {
+          "arch": "armv7",
+          "device": "iq",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "Yc",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "eV",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "L8",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "Yc",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "L8",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "Fj",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "Fj",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "iq",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "eV",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        }
+      ],
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=com.sonos.acr2"
+      ],
+      "source_version_selectors": [
+        "1270500033"
+      ]
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "1270500033",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr2",
+      "acquired_at": "2026-12-12T15:48:55.821009+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "armv7",
+        "device": "IV",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s2",
+      "package": "com.sonos.acr2",
+      "version_code": "1270500033",
+      "version_name": "92.00.33-release+20261120.530dc72",
+      "release_tag": "apps-google-play-s2",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 80800348,
+          "sha256": "9e55428e112cf340d422da1466efba0709be2f467d0ebb8adb6ebd5389c09abf",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": "92.00.33-release+20261120.530dc72",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--base--9e55428e112cf340d422da1466efba0709be2f467d0ebb8adb6ebd5389c09abf.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--base--9e55428e112cf340d422da1466efba0709be2f467d0ebb8adb6ebd5389c09abf.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.armeabi_v7a.apk",
+          "bytes": 55535909,
+          "sha256": "ec3fd4aadc025c2802475325475ccb6d0a8726bc81e4d7b2ab21dc08bca0714a",
+          "path": "com.sonos.acr2-1270500033-config.armeabi_v7a.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.armeabi_v7a"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.armeabi_v7a--ec3fd4aadc025c2802475325475ccb6d0a8726bc81e4d7b2ab21dc08bca0714a.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.armeabi_v7a--ec3fd4aadc025c2802475325475ccb6d0a8726bc81e4d7b2ab21dc08bca0714a.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.xxhdpi.apk",
+          "bytes": 1389934,
+          "sha256": "e1c3440a25fc68a8f2306eecc5251aa8de25f302d9360fea0f1ec72dade21dde",
+          "path": "com.sonos.acr2-1270500033-config.xxhdpi.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.xxhdpi"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.xxhdpi--e1c3440a25fc68a8f2306eecc5251aa8de25f302d9360fea0f1ec72dade21dde.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.xxhdpi--e1c3440a25fc68a8f2306eecc5251aa8de25f302d9360fea0f1ec72dade21dde.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033.dm",
+          "bytes": 82154,
+          "sha256": "ff57e253a896f9da336be68c5a0b1acc142d06513b5088fd0e962a87a7dc82fe",
+          "path": "com.sonos.acr2-1270500033.dm",
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--com.sonos.acr2-1270500033--ff57e253a896f9da336be68c5a0b1acc142d06513b5088fd0e962a87a7dc82fe.dm",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--com.sonos.acr2-1270500033--ff57e253a896f9da336be68c5a0b1acc142d06513b5088fd0e962a87a7dc82fe.dm"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "04591329817d510b454ff5a7245a8a9e8fc122f6bf6f991ed7442cd0acf9ad81"
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "1270500033",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr2",
+      "acquired_at": "2026-12-12T15:53:31.159864+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "armv7",
+        "device": "wD",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s2",
+      "package": "com.sonos.acr2",
+      "version_code": "1270500033",
+      "version_name": "92.00.33-release+20261120.530dc72",
+      "release_tag": "apps-google-play-s2",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 80800348,
+          "sha256": "9e55428e112cf340d422da1466efba0709be2f467d0ebb8adb6ebd5389c09abf",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": "92.00.33-release+20261120.530dc72",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--base--9e55428e112cf340d422da1466efba0709be2f467d0ebb8adb6ebd5389c09abf.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--base--9e55428e112cf340d422da1466efba0709be2f467d0ebb8adb6ebd5389c09abf.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.arm64_v8a.apk",
+          "bytes": 74287343,
+          "sha256": "a19ad6cd222479bd7a9263712f9fcdda1689410843ea021762b2acf047787156",
+          "path": "com.sonos.acr2-1270500033-config.arm64_v8a.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.arm64_v8a"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.arm64_v8a--a19ad6cd222479bd7a9263712f9fcdda1689410843ea021762b2acf047787156.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.arm64_v8a--a19ad6cd222479bd7a9263712f9fcdda1689410843ea021762b2acf047787156.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.xhdpi.apk",
+          "bytes": 763181,
+          "sha256": "5699ff92ee6c6f68ced7155b9fe9ac8ca9196fa32fa1833badaaca467ae6085d",
+          "path": "com.sonos.acr2-1270500033-config.xhdpi.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.xhdpi"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.xhdpi--5699ff92ee6c6f68ced7155b9fe9ac8ca9196fa32fa1833badaaca467ae6085d.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.xhdpi--5699ff92ee6c6f68ced7155b9fe9ac8ca9196fa32fa1833badaaca467ae6085d.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033.dm",
+          "bytes": 82154,
+          "sha256": "ff57e253a896f9da336be68c5a0b1acc142d06513b5088fd0e962a87a7dc82fe",
+          "path": "com.sonos.acr2-1270500033.dm",
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--com.sonos.acr2-1270500033--ff57e253a896f9da336be68c5a0b1acc142d06513b5088fd0e962a87a7dc82fe.dm",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--com.sonos.acr2-1270500033--ff57e253a896f9da336be68c5a0b1acc142d06513b5088fd0e962a87a7dc82fe.dm"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "0de9e5a60890fc1236d89088ee67c796d96bee58357a02913d323a2b8d8f00e6",
+      "delivery_profiles": [
+        {
+          "arch": "armv7",
+          "device": "wD",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "wD",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "F-",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "Hb",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "armv7",
+          "device": "F-",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        },
+        {
+          "arch": "arm64",
+          "device": "Hb",
+          "authentication": "anonymous",
+          "split_apk": true,
+          "include_dex_metadata": true,
+          "include_additional_files": true
+        }
+      ],
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=com.sonos.acr2"
+      ],
+      "source_version_selectors": [
+        "1270500033"
+      ]
+    },
+    {
+      "source_kind": "google-play-direct",
+      "source_version_selector": "1270500033",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sonos.acr2",
+      "acquired_at": "2026-12-12T15:51:34.764410+00:00",
+      "acquisition_tool": {
+        "name": "sonos-firmware-archive",
+        "backend": "google-play-device-anonymous",
+        "protocol_revision": "2f03e8babee8adf791d4f3a3b17c268a704be76c",
+        "download_tool": {
+          "name": "goopdl",
+          "revision": "b66bf60d686fd93724b7c9f1963fe8bf4070b89d"
+        }
+      },
+      "delivery_profile": {
+        "arch": "arm64",
+        "device": "8r",
+        "authentication": "anonymous",
+        "split_apk": true,
+        "include_dex_metadata": true,
+        "include_additional_files": true
+      },
+      "family": "s2",
+      "package": "com.sonos.acr2",
+      "version_code": "1270500033",
+      "version_name": "92.00.33-release+20261120.530dc72",
+      "release_tag": "apps-google-play-s2",
+      "complete_wrapper": null,
+      "components": [
+        {
+          "name": "base.apk",
+          "bytes": 80730716,
+          "sha256": "589cfdaea97766faa559e3152100fa5ae082d9de89877ea4c174f8f830ceb90e",
+          "path": "base.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": "92.00.33-release+20261120.530dc72",
+            "split": null
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--base--589cfdaea97766faa559e3152100fa5ae082d9de89877ea4c174f8f830ceb90e.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--base--589cfdaea97766faa559e3152100fa5ae082d9de89877ea4c174f8f830ceb90e.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.arm64_v8a.apk",
+          "bytes": 74287343,
+          "sha256": "1412160f335d4a143857ecfa3c153a11f3ab958d57a2f1afa03feefbea3e185f",
+          "path": "com.sonos.acr2-1270500033-config.arm64_v8a.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.arm64_v8a"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.arm64_v8a--1412160f335d4a143857ecfa3c153a11f3ab958d57a2f1afa03feefbea3e185f.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.arm64_v8a--1412160f335d4a143857ecfa3c153a11f3ab958d57a2f1afa03feefbea3e185f.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033-config.xhdpi.apk",
+          "bytes": 750893,
+          "sha256": "0de664db6ccbdc8c01279c1497aa43b9cb861594d931e24a40ca83c37283f610",
+          "path": "com.sonos.acr2-1270500033-config.xhdpi.apk",
+          "verified": true,
+          "signer_sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+          "signer_subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+          "signers": [
+            {
+              "sha256": "7c34eb3cfbda05faf56e8890a2abbac14b3036e6e4358849b98e8819b6b7b329",
+              "subject": "CN=Sonos\\, Inc.,OU=Sonos Software Release Team,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+            }
+          ],
+          "schemes": [
+            "v3"
+          ],
+          "metadata": {
+            "package": "com.sonos.acr2",
+            "version_code": "1270500033",
+            "version_name": null,
+            "split": "config.xhdpi"
+          },
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--split-config.xhdpi--0de664db6ccbdc8c01279c1497aa43b9cb861594d931e24a40ca83c37283f610.apk",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--split-config.xhdpi--0de664db6ccbdc8c01279c1497aa43b9cb861594d931e24a40ca83c37283f610.apk"
+        },
+        {
+          "name": "com.sonos.acr2-1270500033.dm",
+          "bytes": 1048868,
+          "sha256": "1c8bcd6d3e18e70ed485914448f4bbb5246eb0b94e2510e34a91d687adb91b1b",
+          "path": "com.sonos.acr2-1270500033.dm",
+          "release_tag": "apps-google-play-s2",
+          "release_asset": "com.sonos.acr2--92.00.33-release+20261120.530dc72--com.sonos.acr2-1270500033--1c8bcd6d3e18e70ed485914448f4bbb5246eb0b94e2510e34a91d687adb91b1b.dm",
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-google-play-s2/com.sonos.acr2--92.00.33-release%2B20261120.530dc72--com.sonos.acr2-1270500033--1c8bcd6d3e18e70ed485914448f4bbb5246eb0b94e2510e34a91d687adb91b1b.dm"
+        }
+      ],
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "delivery_sha256": "2778ca0f9e26aef34cd7ae74e0d3f9702f00143b5f672de70b213398a4240b9b"
     }
   ],
-  "updated": "2026-12-04T19:28:25.924726+00:00",
-  "artifact_total": 134,
+  "updated": "2026-12-12T15:53:32.231608+00:00",
+  "artifact_total": 148,
   "pending_captures": [],
-  "repository": "BookCatKid/sonos-firmware-archive",
-  "source_kind": "apkpure-recovery",
+  "repository": "ReverseTelnet/sonos-firmware-archive",
+  "source_kind": "google-play-direct",
   "pending_total": 0,
   "status": "ok",
   "errors": []
