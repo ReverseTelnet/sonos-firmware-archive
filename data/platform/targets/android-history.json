@@ -2,20 +2,25 @@
   "schema_version": 1,
   "target": "android-history",
   "provider": "android-history",
-  "status": "ok",
+  "status": "partial",
   "executed": true,
-  "started_at": "2026-12-11T00:11:48.117695+00:00",
+  "started_at": "2026-12-12T16:09:16.214206+00:00",
   "steps": [
     {
       "name": "sweep_android_store_history",
-      "status": "ok",
+      "status": "partial",
       "exit_code": 0,
-      "output_tail": "",
-      "source_status": "ok"
+      "output_tail": "archived com.sonos.acr2@85.01.4-release+20260519.46a8cb1\narchived com.sonos.acr@11.16.2\narchived com.sonos.acr2@20260917.7f4c363\narchived com.sonos.acr2@20261006.65c4a1e\narchived com.sonos.acr2@20261015.ec5ada6\narchived com.sonos.acr2@20261023.590619d\narchived com.sonos.acr2@20261103.afb484e\narchived com.sonos.acr2@20261110.b463dd1\narchived com.sonos.acr2@92.00.33-release+20261120.530dc72\narchived com.sonos.acr2@20261120.530dc72\narchived com.sonos.acr@10.6.2\narchived com.sonos.acr2@20250918.549b8db\narchived com.sonos.acr@11.10.1\narchived com.sonos.acr2@20251125.f280948\narchived com.sonos.acr@11.11\narchived com.sonos.acr2@20251204.7b798cc\narchived com.sonos.acr2@20260107.173a4e7\narchived com.sonos.acr2@20260121.977d6e9\narchived com.sonos.acr2@20260211.43a29eb\narchived com.sonos.acr2@20260303.72b6033\narchived com.sonos.acr2@20260312.1b00530\narchived com.sonos.acr2@20260325.53ab526\narchived com.sonos.acr@11.2.9\narchived com.sonos.acr2@20260820.6b5fa78\narchived com.sonos.acr@11.3\narchived com.sonos.acr2@20260831.6cdc927\narchived com.sonos.acr@11.4\narchived com.sonos.acr2@20260911.1d6af27\narchived com.sonos.acr@11.4.1\narchived com.sonos.acr@11.5\narchived com.sonos.acr@11.6.1\narchived com.sonos.acr@11.7\narchived com.sonos.acr@11.8\narchived com.sonos.acr@11.9\narchived com.sonos.acr@8.6\n",
+      "source_status": "partial"
     }
   ],
   "errors": [],
-  "pending": [],
-  "finished_at": "2026-12-11T00:12:07.101761+00:00",
-  "next_due": "2026-12-12T00:12:07.101761+00:00"
+  "pending": [
+    {
+      "step": "sweep_android_store_history",
+      "reason": "source reports incomplete work"
+    }
+  ],
+  "finished_at": "2026-12-12T17:51:07.676626+00:00",
+  "next_due": "2026-12-12T18:51:07.676626+00:00"
 }
