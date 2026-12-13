@@ -4,13 +4,13 @@
   "provider": "google-play",
   "status": "partial",
   "executed": true,
-  "started_at": "2026-12-12T15:40:10.332935+00:00",
+  "started_at": "2026-12-13T07:07:58.611611+00:00",
   "steps": [
     {
       "name": "sweep_android_store_history",
       "status": "partial",
       "exit_code": 0,
-      "output_tail": "archived com.sonos.acr@572383122\narchived com.sonos.acr@572383121\narchived com.sonos.acr2@802900006\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383121\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383121\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr@572383122\narchived com.sonos.acr2@802900006\narchived com.sonos.acr2@802900006\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\narchived com.sonos.acr2@1270500033\n",
+      "output_tail": "",
       "source_status": "partial"
     }
   ],
@@ -21,6 +21,6 @@
       "reason": "source reports incomplete work"
     }
   ],
-  "finished_at": "2026-12-12T16:08:45.826977+00:00",
-  "next_due": "2026-12-12T17:08:45.826977+00:00"
+  "finished_at": "2026-12-13T07:08:19.356167+00:00",
+  "next_due": "2026-12-13T08:08:19.356167+00:00"
 }
