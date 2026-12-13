@@ -21,6 +21,7 @@
       "missing_recipient_groups": 24
     },
     "recovery_methods": [
+      "legacy-updater",
       "public-model26-mdp3"
     ]
   },
@@ -4897,6 +4898,29 @@
       "package_model": 9,
       "package_models": [
         9
+      ],
+      "recovery_provenance": [
+        {
+          "method": "legacy-updater",
+          "wrapper_offset": 98532,
+          "byte_order": "big",
+          "updater_sha256": "900dff09dcc7b85225538cfb2ba32b57fe990295a186f798453b8f23ee3eaa57",
+          "model": 9,
+          "recipient_id": "12e82a182af27801eba0ff3c94e8e649ed962dbb",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "source": {
+            "sha256": "fdfe94e01adbd823dcd9b59b327caef05896fc97be6f0a8835cdf7a70a28d5b7",
+            "bytes": 9243867,
+            "release_tag": "firmware-34.16-37101",
+            "release_asset": "34.16-37101-1-9--fdfe94e01adbd823dcd9b59b327caef05896fc97be6f0a8835cdf7a70a28d5b7.upd",
+            "kind": "upd",
+            "package_id": "34.16-37101-1-9",
+            "model": 9,
+            "section_index": 5,
+            "section_sha256": "8f53bbc43de1c18881ccff01f690928fad55e83d76d929c41a58de31b7b1e9da",
+            "section_bytes": 7438336
+          }
+        }
       ]
     },
     "346ce6e38225ca8177024fbebfaad7043344b3bd": {
@@ -5200,6 +5224,29 @@
       "package_model": 8,
       "package_models": [
         8
+      ],
+      "recovery_provenance": [
+        {
+          "method": "legacy-updater",
+          "wrapper_offset": 117748,
+          "byte_order": "big",
+          "updater_sha256": "5f5912e2797384fd10a44904ccfceab645b2c83e0e66dc1e13ec3798efe21217",
+          "model": 8,
+          "recipient_id": "346ce6e38225ca8177024fbebfaad7043344b3bd",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "source": {
+            "sha256": "3e1c827005dd4be569f86ac06212e2e523b2478491b7f06707fa80185a08482a",
+            "bytes": 8306684,
+            "release_tag": "firmware-34.16-37101",
+            "release_asset": "34.16-37101-1-8--3e1c827005dd4be569f86ac06212e2e523b2478491b7f06707fa80185a08482a.upd",
+            "kind": "upd",
+            "package_id": "34.16-37101-1-8",
+            "model": 8,
+            "section_index": 5,
+            "section_sha256": "4b8c7a5c7f0898e193ae6bb86da73039876d499c3dc226f788f8d657c969cb92",
+            "section_bytes": 6852608
+          }
+        }
       ]
     },
     "fd88f2642a9c89a44747c7b4342cdb483fe1d437": {

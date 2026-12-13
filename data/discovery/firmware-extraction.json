@@ -6149,9 +6149,9 @@
     },
     "ReverseTelnet/sonos-firmware-archive": {
       "86.12-83150-1-14": {
-        "checked_at": "2026-12-12T17:03:13.910701+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T18:03:13.910701+00:00",
+        "checked_at": "2026-12-13T08:44:53.117366+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T10:44:53.117366+00:00",
         "status": "failed",
         "revision": {
           "sha256": "ad203cc9dba312011fad56466ac30a1307f77ce20b2e7cf867c37e76d55e08a3",

@@ -15107,7 +15107,7 @@
     },
     "ReverseTelnet/sonos-firmware-archive": {
       "3da4b296edd316c359458cef011da7c56486959e16b3ef179fd56d4a534c83bf": {
-        "status": "failed",
+        "status": "preserved",
         "url": "https://update.sonos.com/firmware/Prod/2024-Sonos-18-ImHN1eseKR-GA-5/update.upm",
         "archive_capture": {
           "timestamp": "20260828055540",
@@ -15138,7 +15138,8 @@
             "store_links": [
               "market://details?id=com.sonos.acr2"
             ],
-            "manifest_links": []
+            "manifest_links": [],
+            "unresolved_links": []
           },
           "candidates": [
             {
@@ -15643,13 +15644,13 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20260828"
         },
-        "checked_at": "2026-12-12T15:40:03.823128+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:40:03.823128+00:00",
+        "checked_at": "2026-12-13T06:27:08.712272+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-20T06:27:08.712272+00:00",
         "error": "HTTP Error 404: Not Found"
       },
       "d0d7117177233b6409c9a8b2298a0ba4cff500cae6dbbcb579ad2ed38d71fc90": {
-        "status": "failed",
+        "status": "preserved",
         "url": "https://update.sonos.com/firmware/Prod/2026-Sonos-18-5lfFTJjZGf-GA-1/update.upm",
         "archive_capture": {
           "timestamp": "20260921005747",
@@ -15680,7 +15681,8 @@
             "store_links": [
               "market://details?id=com.sonos.acr2"
             ],
-            "manifest_links": []
+            "manifest_links": [],
+            "unresolved_links": []
           },
           "candidates": [
             {
@@ -16321,13 +16323,13 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20260921"
         },
-        "checked_at": "2026-12-12T15:40:07.745810+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:40:07.745810+00:00",
+        "checked_at": "2026-12-13T06:27:15.504494+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-20T06:27:15.504494+00:00",
         "error": "HTTP Error 404: Not Found"
       },
       "1bc8399cc66855fb6680360d8f70652ec5ca4e119076c2e0875c5ae405a02625": {
-        "status": "failed",
+        "status": "preserved",
         "url": "https://update.sonos.com/firmware/Prod/2026-Sonos-18-5lfFTJjZGf-GA-1/update.upm",
         "archive_capture": {
           "timestamp": "20261025145451",
@@ -16358,7 +16360,8 @@
             "store_links": [
               "market://details?id=com.sonos.acr2"
             ],
-            "manifest_links": []
+            "manifest_links": [],
+            "unresolved_links": []
           },
           "candidates": [
             {
@@ -16999,9 +17002,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20261025"
         },
-        "checked_at": "2026-12-12T15:40:11.488752+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:40:11.488752+00:00",
+        "checked_at": "2026-12-13T06:27:22.268882+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-20T06:27:22.268882+00:00",
         "error": "HTTP Error 404: Not Found"
       },
       "28ca61d74ef9477c6183ba9beb2dd4ebcb6551d17ee3d2feba51644d7be2b3bf": {
@@ -17421,10 +17424,10 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20260914"
         },
-        "checked_at": "2026-12-12T15:40:15.363458+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:40:15.363458+00:00",
-        "error": "HTTP Error 404: Not Found"
+        "checked_at": "2026-12-13T06:27:39.351419+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:27:39.351419+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "9358fa05ab97fbcdfceeab8840fe8c4b46192198cf84f84e7e3f66c3e41ffce6": {
         "status": "failed",
@@ -18099,10 +18102,10 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20260910"
         },
-        "checked_at": "2026-12-12T15:40:19.544658+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:40:19.544658+00:00",
-        "error": "HTTP Error 404: Not Found"
+        "checked_at": "2026-12-13T06:27:56.364573+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:27:56.364573+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "bfb464aab4b5899cc4f3c9c54c0c6febaf8d10b12bece864e2749de7aacb2fca": {
         "status": "failed",
@@ -18777,13 +18780,13 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20261025"
         },
-        "checked_at": "2026-12-12T15:40:22.841868+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:40:22.841868+00:00",
-        "error": "HTTP Error 404: Not Found"
+        "checked_at": "2026-12-13T06:28:12.472002+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:28:12.472002+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "91aa1117ff8f2a018ef9e44f9261e92eadf6cf0e36d699ee56b14c85cea85abd": {
-        "status": "failed",
+        "status": "preserved",
         "url": "https://update.sonos.com/firmware/swgen/2/latest/update.upm?cbld=52&sonosid=Anonymous&householdid=nohhid&cmaj=81&cmin=0",
         "archive_capture": {
           "timestamp": "20260921005746",
@@ -18814,7 +18817,8 @@
             "store_links": [
               "market://details?id=com.sonos.acr2"
             ],
-            "manifest_links": []
+            "manifest_links": [],
+            "unresolved_links": []
           },
           "candidates": [
             {
@@ -19455,9 +19459,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20260921"
         },
-        "checked_at": "2026-12-12T15:40:26.362281+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:40:26.362281+00:00",
+        "checked_at": "2026-12-13T06:28:20.323294+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-20T06:28:20.323294+00:00",
         "error": "HTTP Error 404: Not Found"
       },
       "fe5b01035ce97a8a2bfd28cb62be64105bd5ccb7d3643bd09f1109a93467c22d": {
@@ -21245,10 +21249,10 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20260910"
         },
-        "checked_at": "2026-12-12T15:40:35.771591+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:40:35.771591+00:00",
-        "error": "HTTP Error 404: Not Found"
+        "checked_at": "2026-12-13T06:28:36.494548+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:28:36.494548+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "0b3427987dd802cf17ae9398e56a3ba08204822459cc96afa92138a1c36070c0": {
         "status": "preserved",
@@ -22005,13 +22009,13 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20141230"
         },
-        "checked_at": "2026-12-12T15:40:46.257125+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:40:46.257125+00:00",
-        "error": "HTTP Error 404: Not Found"
+        "checked_at": "2026-12-13T06:28:53.459147+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:28:53.459147+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "2bb7d06ffd637d3c65fb0595c9ef5b56cd36d27ac0da3e26f61864c0104ce2ee": {
-        "status": "failed",
+        "status": "preserved",
         "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83251-v5.2-pcyakr-RC4/GOLD/update_1416988667.upm",
         "archive_capture": {
           "timestamp": "20150201090550",
@@ -22038,7 +22042,8 @@
             "warnings": [],
             "landing_links": [],
             "store_links": [],
-            "manifest_links": []
+            "manifest_links": [],
+            "unresolved_links": []
           },
           "candidates": [
             {
@@ -22079,9 +22084,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20150201"
         },
-        "checked_at": "2026-12-12T15:40:50.129821+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:40:50.129821+00:00",
+        "checked_at": "2026-12-13T06:29:10.028845+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-20T06:29:10.028845+00:00",
         "error": "HTTP Error 404: Not Found"
       },
       "87c3e3822f18d516de21b79bf79e863f9058c83ce5b3093589bcdee004b0dfc9": {
@@ -22093,9 +22098,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2Ffirmware%2FProd%2F80.1-56190-v16.3.3-5g1N0fceQI-GA-1%2F&matchType=prefix&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com/firmware/Prod/80.1-56190-v16.3.3-5g1N0fceQI-GA-1/update.upm"
         },
-        "checked_at": "2026-12-12T15:41:05.632417+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:41:05.632417+00:00",
+        "checked_at": "2026-12-13T06:29:25.653242+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:29:25.653242+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "ed82c7ffff7f94f0694ca6e7a7c8be733d6947623555403f859e3c26ecb25c97": {
@@ -22107,9 +22112,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2Ffirmware%2FProd%2F82.2-59204-v16.5-tNGSLOBaIg-GA-1%2F&matchType=prefix&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com/firmware/Prod/82.2-59204-v16.5-tNGSLOBaIg-GA-1/update.upm"
         },
-        "checked_at": "2026-12-12T15:41:21.199025+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:41:21.199025+00:00",
+        "checked_at": "2026-12-13T06:29:42.361623+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:29:42.361623+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "cc0074d8a768020942f8fd4a85689fe4935a3e778af782027bc02f9996390919": {
@@ -22121,9 +22126,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2Ffirmware%2FProd%2F81.1-58210-v16.4.4-mXM1doJeKr-GA-1%2F&matchType=prefix&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com/firmware/Prod/81.1-58210-v16.4.4-mXM1doJeKr-GA-1/update.upm"
         },
-        "checked_at": "2026-12-12T15:41:36.721179+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:41:36.721179+00:00",
+        "checked_at": "2026-12-13T06:29:58.008758+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:29:58.008758+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "8dca3ef54f4f9e4b09145805d74c5741bafe4df3462c70958e083dd2b6e7e299": {
@@ -22135,9 +22140,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2Ffirmware%2FProd%2F90.0-67171-v17.2-ZethjbGivZ-GA-1%2F&matchType=prefix&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com/firmware/Prod/90.0-67171-v17.2-ZethjbGivZ-GA-1/update.upm"
         },
-        "checked_at": "2026-12-12T15:41:52.260795+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:41:52.260795+00:00",
+        "checked_at": "2026-12-13T06:30:13.569840+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:30:13.569840+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "e02c24ce014e0833925480634f8a79ae093cf2d952b2b59787fc433864f58637": {
@@ -22149,13 +22154,13 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2Ffirmware%2FProd%2F81.1-58074-v16.4.2-R3MV5bKh64-GA-1%2F&matchType=prefix&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com/firmware/Prod/81.1-58074-v16.4.2-R3MV5bKh64-GA-1/update.upm"
         },
-        "checked_at": "2026-12-12T15:42:07.804880+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:42:07.804880+00:00",
-        "error": "<urlopen error [Errno 111] Connection refused>"
+        "checked_at": "2026-12-13T06:31:15.725099+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:31:15.725099+00:00",
+        "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>"
       },
       "6faea181b1979fe84a26e0e3ddbf200c1f536f1473704d51e0abfa40f1aa0dc1": {
-        "status": "failed",
+        "status": "preserved",
         "url": "https://update-firmware.sonos.com/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm",
         "archive_capture": {
           "timestamp": "20171223035945",
@@ -22167,6 +22172,229 @@
           "url": "https://update-firmware.sonos.com/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm",
           "archive_capture": {
             "timestamp": "20171223035945",
+            "digest": "YRVC454RCJBVDXBNWFYERTJ7BSH5LAFT",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm"
+          },
+          "sha256": "f1790c0b0d6f2bb84189a1a86dca9d0c4ebb601f401a5f71335b30e925ced188",
+          "bytes": 4549,
+          "metadata": {
+            "base_url": null,
+            "manifest_version": "1",
+            "revision": "1513182605",
+            "system_version": "41.0-48092",
+            "default_version": null,
+            "warnings": [],
+            "landing_links": [],
+            "store_links": [],
+            "manifest_links": [],
+            "unresolved_links": []
+          },
+          "candidates": [
+            {
+              "version": "25.1-33280",
+              "package_model": 2,
+              "url": "https://update.sonos.com/firmware/Gold/25.1-33280-v4.3.2-CR100-L4/25.1-33280-1-2.upd",
+              "source": "image",
+              "filename": "25.1-33280-1-2.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "28.1-86141",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-86141-v5.3.2-MDCR-O1/28.1-86141-1-4.dmg",
+              "source": "image",
+              "filename": "28.1-86141-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 1,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-1.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-1.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 3,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-3.exe",
+              "source": "image",
+              "filename": "34.16-37101-1-3.exe",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-4.dmg",
+              "source": "image",
+              "filename": "34.16-37101-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 5,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-5.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-5.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 6,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-6.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-6.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 7,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-7.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-7.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 8,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-8.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-8.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 9,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-9.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-9.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 12,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-12.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-12.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 13,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-13.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-13.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 16,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-16.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-16.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 17,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-17.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-17.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 20,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-20.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-20.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "35.1-34223",
+              "package_model": 14,
+              "url": "https://update-firmware.sonos.com/firmware/Alpha/35.1-34223-v7.2-zniwqn-Alpha96/35.1-34223-1-14.upd",
+              "source": "image",
+              "filename": "35.1-34223-1-14.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "36.4-43070",
+              "package_model": 6,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/36.4-43070-v7.4-nbsomb-LR-1/36.4-43070-1-6.upd",
+              "source": "image",
+              "filename": "36.4-43070-1-6.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "38.9-46251",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/38.9-46251-1-4.dmg",
+              "source": "image",
+              "filename": "38.9-46251-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "41.0-48092",
+              "package_model": 3,
+              "url": "https://update-firmware.sonos.com/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/41.0-48092-1-3.exe",
+              "source": "image",
+              "filename": "41.0-48092-1-3.exe",
+              "advertised_by": null
+            },
+            {
+              "version": "41.0-48092",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/41.0-48092-1-4.dmg",
+              "source": "image",
+              "filename": "41.0-48092-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "41.0-48092",
+              "package_model": 10,
+              "url": "https://update-beta.sonos.com/software/cevsti/ios.html",
+              "source": "image",
+              "filename": "ios.html",
+              "advertised_by": null
+            },
+            {
+              "version": "41.0-48092",
+              "package_model": 11,
+              "url": "https://update-beta.sonos.com/software/cevsti/android.html",
+              "source": "image",
+              "filename": "android.html",
+              "advertised_by": null
+            }
+          ],
+          "parse_error": null,
+          "fetched_from": "https://web.archive.org/web/20171223035945id_/http://update-firmware.sonos.com:80/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm",
+          "provenance": "independent-public-archive-replay",
+          "release_tag": "manifest-history-20171223"
+        },
+        "checked_at": "2026-12-13T06:31:23.144205+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-20T06:31:23.144205+00:00",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "e527015560d47aff996be68c08757fee43f5924289e6d5766c8cd21c04426e64": {
+        "status": "failed",
+        "url": "https://update-firmware.sonos.com/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm",
+        "archive_capture": {
+          "timestamp": "20180123111634",
+          "digest": "YRVC454RCJBVDXBNWFYERTJ7BSH5LAFT",
+          "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+          "original_url": "http://update-firmware.sonos.com:80/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm"
+        },
+        "checked_at": "2026-12-13T06:31:28.300257+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:31:28.300257+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "manifest": {
+          "url": "https://update-firmware.sonos.com/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm",
+          "archive_capture": {
+            "timestamp": "20180123111634",
             "digest": "YRVC454RCJBVDXBNWFYERTJ7BSH5LAFT",
             "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
             "original_url": "http://update-firmware.sonos.com:80/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm"
@@ -22363,31 +22591,13 @@
             }
           ],
           "parse_error": null,
-          "fetched_from": "https://web.archive.org/web/20171223035945id_/http://update-firmware.sonos.com:80/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm",
+          "fetched_from": "https://web.archive.org/web/20180123111634id_/http://update-firmware.sonos.com:80/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm",
           "provenance": "independent-public-archive-replay",
-          "release_tag": "manifest-history-20171223"
-        },
-        "checked_at": "2026-12-12T15:42:18.244189+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:42:18.244189+00:00",
-        "error": "HTTP Error 404: Not Found"
-      },
-      "e527015560d47aff996be68c08757fee43f5924289e6d5766c8cd21c04426e64": {
-        "status": "failed",
-        "url": "https://update-firmware.sonos.com/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm",
-        "archive_capture": {
-          "timestamp": "20180123111634",
-          "digest": "YRVC454RCJBVDXBNWFYERTJ7BSH5LAFT",
-          "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-          "original_url": "http://update-firmware.sonos.com:80/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm"
-        },
-        "checked_at": "2026-12-12T15:42:33.711816+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:42:33.711816+00:00",
-        "error": "<urlopen error [Errno 111] Connection refused>"
+          "release_tag": "manifest-history-20180123"
+        }
       },
       "09268d3d9d5dd71acd5973351129b5078bbd007708308280d4381dc097895523": {
-        "status": "failed",
+        "status": "preserved",
         "url": "https://update-firmware.sonos.com/firmware/beta/36.4-40230-v7.3-mdrzmk-Beta-1/update_1493148697.upm",
         "archive_capture": {
           "timestamp": "20170520175755",
@@ -22414,7 +22624,8 @@
             "warnings": [],
             "landing_links": [],
             "store_links": [],
-            "manifest_links": []
+            "manifest_links": [],
+            "unresolved_links": []
           },
           "candidates": [
             {
@@ -22575,9 +22786,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20170520"
         },
-        "checked_at": "2026-12-12T15:42:37.627627+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:42:37.627627+00:00",
+        "checked_at": "2026-12-13T06:31:34.545329+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-20T06:31:34.545329+00:00",
         "error": "HTTP Error 404: Not Found"
       },
       "c5cff8c2ff183180c5d27ef08eae5612d2be54449827facd128fa9e4f805e425": {
@@ -22777,10 +22988,10 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20180202"
         },
-        "checked_at": "2026-12-12T15:42:42.178328+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:42:42.178328+00:00",
-        "error": "HTTP Error 404: Not Found"
+        "checked_at": "2026-12-13T06:31:51.442451+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:31:51.442451+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "6b20861192a33035d09c1cf4d6be3bc4d627af0025b685892e474311dccadc83": {
         "status": "failed",
@@ -22979,10 +23190,10 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20180305"
         },
-        "checked_at": "2026-12-12T15:42:45.746056+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:42:45.746056+00:00",
-        "error": "HTTP Error 404: Not Found"
+        "checked_at": "2026-12-13T06:32:08.394326+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:32:08.394326+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "ea35895f85a0e73a37acd7b108c26b9ca99d6b2c809cec29617a627a4b4fafe6": {
         "status": "failed",
@@ -22993,10 +23204,10 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-12T15:43:45.819465+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:43:45.819465+00:00",
-        "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>"
+        "checked_at": "2026-12-13T06:32:24.101327+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:32:24.101327+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "e72c33fef7ebb0325f5f9544e3e8c275e1f111448275bf318cabfe1288a8629f": {
         "status": "failed",
@@ -23007,24 +23218,14 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-12T15:44:01.257759+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:44:01.257759+00:00",
-        "error": "<urlopen error [Errno 111] Connection refused>"
-      },
-      "61696943e9cfdbdc8bed13b54175dfc235d3068d2038f8740086687bf6dd0089": {
-        "status": "failed",
-        "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
-        "archive_capture": {
-          "timestamp": "20180604192335",
-          "digest": "4URTFF4BAMCHGJSBR65JYEKMTONREY7W",
-          "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-          "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
-        },
+        "checked_at": "2026-12-13T06:32:36.597960+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:32:36.597960+00:00",
+        "error": "HTTP Error 404: Not Found",
         "manifest": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
           "archive_capture": {
-            "timestamp": "20180604192335",
+            "timestamp": "20180505065259",
             "digest": "4URTFF4BAMCHGJSBR65JYEKMTONREY7W",
             "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
             "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
@@ -23205,13 +23406,212 @@
             }
           ],
           "parse_error": null,
+          "fetched_from": "https://web.archive.org/web/20180505065259id_/http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+          "provenance": "independent-public-archive-replay",
+          "release_tag": "manifest-history-20180505"
+        }
+      },
+      "61696943e9cfdbdc8bed13b54175dfc235d3068d2038f8740086687bf6dd0089": {
+        "status": "preserved",
+        "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+        "archive_capture": {
+          "timestamp": "20180604192335",
+          "digest": "4URTFF4BAMCHGJSBR65JYEKMTONREY7W",
+          "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+          "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
+        },
+        "manifest": {
+          "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+          "archive_capture": {
+            "timestamp": "20180604192335",
+            "digest": "4URTFF4BAMCHGJSBR65JYEKMTONREY7W",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
+          },
+          "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
+          "bytes": 4423,
+          "metadata": {
+            "base_url": null,
+            "manifest_version": "1",
+            "revision": "1517240516",
+            "system_version": "40.5-49250",
+            "default_version": null,
+            "warnings": [],
+            "landing_links": [],
+            "store_links": [],
+            "manifest_links": [],
+            "unresolved_links": []
+          },
+          "candidates": [
+            {
+              "version": "25.1-33280",
+              "package_model": 2,
+              "url": "https://update.sonos.com/firmware/Gold/25.1-33280-v4.3.2-CR100-L4/25.1-33280-1-2.upd",
+              "source": "image",
+              "filename": "25.1-33280-1-2.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "28.1-86141",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-86141-v5.3.2-MDCR-O1/28.1-86141-1-4.dmg",
+              "source": "image",
+              "filename": "28.1-86141-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 1,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-1.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-1.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 3,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-3.exe",
+              "source": "image",
+              "filename": "34.16-37101-1-3.exe",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-4.dmg",
+              "source": "image",
+              "filename": "34.16-37101-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 5,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-5.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-5.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 6,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-6.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-6.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 7,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-7.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-7.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 8,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-8.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-8.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 9,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-9.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-9.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 12,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-12.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-12.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 13,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-13.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-13.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 16,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-16.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-16.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 17,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-17.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-17.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 20,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-20.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-20.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "35.1-34223",
+              "package_model": 14,
+              "url": "https://update-firmware.sonos.com/firmware/Alpha/35.1-34223-v7.2-zniwqn-Alpha96/35.1-34223-1-14.upd",
+              "source": "image",
+              "filename": "35.1-34223-1-14.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "36.4-43070",
+              "package_model": 6,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/36.4-43070-v7.4-nbsomb-LR-1/36.4-43070-1-6.upd",
+              "source": "image",
+              "filename": "36.4-43070-1-6.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "38.9-46251",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/38.9-46251-1-4.dmg",
+              "source": "image",
+              "filename": "38.9-46251-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "40.5-49250",
+              "package_model": 3,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/40.5-49250-1-3.exe",
+              "source": "image",
+              "filename": "40.5-49250-1-3.exe",
+              "advertised_by": null
+            },
+            {
+              "version": "40.5-49250",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/40.5-49250-1-4.dmg",
+              "source": "image",
+              "filename": "40.5-49250-1-4.dmg",
+              "advertised_by": null
+            }
+          ],
+          "parse_error": null,
           "fetched_from": "https://web.archive.org/web/20180604192335id_/http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20180604"
         },
-        "checked_at": "2026-12-12T15:44:05.606269+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:44:05.606269+00:00",
+        "checked_at": "2026-12-13T06:32:43.238798+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-20T06:32:43.238798+00:00",
         "error": "HTTP Error 404: Not Found"
       },
       "e92fdeaa512e16c39954d4288c8e30b075eba0cbd45b5cd8493bf0cb02381b23": {
@@ -23223,9 +23623,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-12T15:44:21.112662+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:44:21.112662+00:00",
+        "checked_at": "2026-12-13T06:32:58.841968+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:32:58.841968+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "8a151692d4a19895600db6e6b4fbef676370be9a95ad685a9718f61d4657b52e": {
@@ -23425,10 +23825,10 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20180805"
         },
-        "checked_at": "2026-12-12T15:44:26.170638+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:44:26.170638+00:00",
-        "error": "HTTP Error 404: Not Found"
+        "checked_at": "2026-12-13T06:33:15.638461+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:33:15.638461+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "1cd21ad231c81188abfa6345b6712ed8208dc92b2fbd92ce84fc7f7f39b2df7e": {
         "status": "failed",
@@ -23439,13 +23839,13 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-12T15:44:41.651523+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:44:41.651523+00:00",
+        "checked_at": "2026-12-13T06:33:31.277887+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:33:31.277887+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "87c8b618163c26b6b45fe4133bd243a3a85db4c4a90d2c22cfd97a607c0410e9": {
-        "status": "failed",
+        "status": "preserved",
         "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
         "archive_capture": {
           "timestamp": "20181007032724",
@@ -23457,6 +23857,213 @@
           "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
           "archive_capture": {
             "timestamp": "20181007032724",
+            "digest": "4URTFF4BAMCHGJSBR65JYEKMTONREY7W",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
+          },
+          "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
+          "bytes": 4423,
+          "metadata": {
+            "base_url": null,
+            "manifest_version": "1",
+            "revision": "1517240516",
+            "system_version": "40.5-49250",
+            "default_version": null,
+            "warnings": [],
+            "landing_links": [],
+            "store_links": [],
+            "manifest_links": [],
+            "unresolved_links": []
+          },
+          "candidates": [
+            {
+              "version": "25.1-33280",
+              "package_model": 2,
+              "url": "https://update.sonos.com/firmware/Gold/25.1-33280-v4.3.2-CR100-L4/25.1-33280-1-2.upd",
+              "source": "image",
+              "filename": "25.1-33280-1-2.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "28.1-86141",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-86141-v5.3.2-MDCR-O1/28.1-86141-1-4.dmg",
+              "source": "image",
+              "filename": "28.1-86141-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 1,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-1.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-1.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 3,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-3.exe",
+              "source": "image",
+              "filename": "34.16-37101-1-3.exe",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-4.dmg",
+              "source": "image",
+              "filename": "34.16-37101-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 5,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-5.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-5.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 6,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-6.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-6.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 7,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-7.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-7.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 8,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-8.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-8.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 9,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-9.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-9.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 12,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-12.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-12.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 13,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-13.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-13.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 16,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-16.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-16.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 17,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-17.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-17.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 20,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-20.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-20.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "35.1-34223",
+              "package_model": 14,
+              "url": "https://update-firmware.sonos.com/firmware/Alpha/35.1-34223-v7.2-zniwqn-Alpha96/35.1-34223-1-14.upd",
+              "source": "image",
+              "filename": "35.1-34223-1-14.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "36.4-43070",
+              "package_model": 6,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/36.4-43070-v7.4-nbsomb-LR-1/36.4-43070-1-6.upd",
+              "source": "image",
+              "filename": "36.4-43070-1-6.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "38.9-46251",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/38.9-46251-1-4.dmg",
+              "source": "image",
+              "filename": "38.9-46251-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "40.5-49250",
+              "package_model": 3,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/40.5-49250-1-3.exe",
+              "source": "image",
+              "filename": "40.5-49250-1-3.exe",
+              "advertised_by": null
+            },
+            {
+              "version": "40.5-49250",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/40.5-49250-1-4.dmg",
+              "source": "image",
+              "filename": "40.5-49250-1-4.dmg",
+              "advertised_by": null
+            }
+          ],
+          "parse_error": null,
+          "fetched_from": "https://web.archive.org/web/20181007032724id_/http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+          "provenance": "independent-public-archive-replay",
+          "release_tag": "manifest-history-20181007"
+        },
+        "checked_at": "2026-12-13T06:33:48.073706+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-20T06:33:48.073706+00:00",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "45ac2a563d2d11b8805effe150d6fd903f4373ab72166e52b450dd226d7b339b": {
+        "status": "failed",
+        "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+        "archive_capture": {
+          "timestamp": "20181106150009",
+          "digest": "4URTFF4BAMCHGJSBR65JYEKMTONREY7W",
+          "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+          "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
+        },
+        "checked_at": "2026-12-13T06:33:55.015425+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:33:55.015425+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "manifest": {
+          "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+          "archive_capture": {
+            "timestamp": "20181106150009",
             "digest": "4URTFF4BAMCHGJSBR65JYEKMTONREY7W",
             "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
             "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
@@ -23637,28 +24244,10 @@
             }
           ],
           "parse_error": null,
-          "fetched_from": "https://web.archive.org/web/20181007032724id_/http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+          "fetched_from": "https://web.archive.org/web/20181106150009id_/http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
           "provenance": "independent-public-archive-replay",
-          "release_tag": "manifest-history-20181007"
-        },
-        "checked_at": "2026-12-12T15:44:45.854771+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:44:45.854771+00:00",
-        "error": "HTTP Error 404: Not Found"
-      },
-      "45ac2a563d2d11b8805effe150d6fd903f4373ab72166e52b450dd226d7b339b": {
-        "status": "failed",
-        "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
-        "archive_capture": {
-          "timestamp": "20181106150009",
-          "digest": "4URTFF4BAMCHGJSBR65JYEKMTONREY7W",
-          "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-          "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
-        },
-        "checked_at": "2026-12-12T15:45:05.522986+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:45:05.522986+00:00",
-        "error": "replay selected another capture or rewriting mode"
+          "release_tag": "manifest-history-20181106"
+        }
       },
       "d30053dae9fe395dfc670e496701ea596e47f6f197e7280bbdc0d6f2b5b6a145": {
         "status": "failed",
@@ -23669,10 +24258,198 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-12T15:45:21.563502+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:45:21.563502+00:00",
-        "error": "<urlopen error [Errno 111] Connection refused>"
+        "checked_at": "2026-12-13T06:34:01.007974+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:34:01.007974+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "manifest": {
+          "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+          "archive_capture": {
+            "timestamp": "20181207142939",
+            "digest": "4URTFF4BAMCHGJSBR65JYEKMTONREY7W",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
+          },
+          "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
+          "bytes": 4423,
+          "metadata": {
+            "base_url": null,
+            "manifest_version": "1",
+            "revision": "1517240516",
+            "system_version": "40.5-49250",
+            "default_version": null,
+            "warnings": [],
+            "landing_links": [],
+            "store_links": [],
+            "manifest_links": []
+          },
+          "candidates": [
+            {
+              "version": "25.1-33280",
+              "package_model": 2,
+              "url": "https://update.sonos.com/firmware/Gold/25.1-33280-v4.3.2-CR100-L4/25.1-33280-1-2.upd",
+              "source": "image",
+              "filename": "25.1-33280-1-2.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "28.1-86141",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-86141-v5.3.2-MDCR-O1/28.1-86141-1-4.dmg",
+              "source": "image",
+              "filename": "28.1-86141-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 1,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-1.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-1.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 3,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-3.exe",
+              "source": "image",
+              "filename": "34.16-37101-1-3.exe",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-4.dmg",
+              "source": "image",
+              "filename": "34.16-37101-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 5,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-5.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-5.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 6,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-6.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-6.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 7,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-7.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-7.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 8,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-8.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-8.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 9,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-9.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-9.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 12,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-12.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-12.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 13,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-13.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-13.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 16,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-16.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-16.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 17,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-17.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-17.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 20,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-20.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-20.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "35.1-34223",
+              "package_model": 14,
+              "url": "https://update-firmware.sonos.com/firmware/Alpha/35.1-34223-v7.2-zniwqn-Alpha96/35.1-34223-1-14.upd",
+              "source": "image",
+              "filename": "35.1-34223-1-14.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "36.4-43070",
+              "package_model": 6,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/36.4-43070-v7.4-nbsomb-LR-1/36.4-43070-1-6.upd",
+              "source": "image",
+              "filename": "36.4-43070-1-6.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "38.9-46251",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/38.9-46251-1-4.dmg",
+              "source": "image",
+              "filename": "38.9-46251-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "40.5-49250",
+              "package_model": 3,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/40.5-49250-1-3.exe",
+              "source": "image",
+              "filename": "40.5-49250-1-3.exe",
+              "advertised_by": null
+            },
+            {
+              "version": "40.5-49250",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/40.5-49250-1-4.dmg",
+              "source": "image",
+              "filename": "40.5-49250-1-4.dmg",
+              "advertised_by": null
+            }
+          ],
+          "parse_error": null,
+          "fetched_from": "https://web.archive.org/web/20181207142939id_/http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+          "provenance": "independent-public-archive-replay",
+          "release_tag": "manifest-history-20181207"
+        }
       },
       "5881f0187b96d84b96285164813993ffb12357f03a42c84241917feab9035eba": {
         "status": "failed",
@@ -23871,10 +24648,10 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20190107"
         },
-        "checked_at": "2026-12-12T15:45:26.739773+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:45:26.739773+00:00",
-        "error": "HTTP Error 404: Not Found"
+        "checked_at": "2026-12-13T06:34:20.634556+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:34:20.634556+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "326bfd5f82ca287425ef9793cc8283915f5d31f99ceb824b8ab71e6a357b3fd6": {
         "status": "failed",
@@ -23885,9 +24662,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-12T15:45:42.197347+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:45:42.197347+00:00",
+        "checked_at": "2026-12-13T06:34:36.266852+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:34:36.266852+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "2601510fa5daf314bb9360f3b035c491ee625f9224fe88f106a07f3da0c6f79c": {
@@ -23899,9 +24676,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-12T15:45:57.811876+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:45:57.811876+00:00",
+        "checked_at": "2026-12-13T06:34:51.918549+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:34:51.918549+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "5956f850b531cc7b47ce78adb44dfacb1869dfc43ab6ce57e941272070226fb6": {
@@ -24101,10 +24878,10 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20190410"
         },
-        "checked_at": "2026-12-12T15:46:01.515900+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:46:01.515900+00:00",
-        "error": "HTTP Error 404: Not Found"
+        "checked_at": "2026-12-13T06:35:08.886569+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:35:08.886569+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "cfb160213acc9d986e13b43799ac80f9ecf18c3481172edc845eb8abaf46c2f7": {
         "status": "failed",
@@ -24303,13 +25080,13 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20190510"
         },
-        "checked_at": "2026-12-12T15:46:05.321773+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:46:05.321773+00:00",
-        "error": "HTTP Error 404: Not Found"
+        "checked_at": "2026-12-13T06:35:26.481104+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:35:26.481104+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "2718312be99faac21e5329cf88460292d085699f761219906dbb03a05db17206": {
-        "status": "failed",
+        "status": "preserved",
         "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
         "archive_capture": {
           "timestamp": "20190610082737",
@@ -24317,10 +25094,199 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-12T15:46:20.861114+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:46:20.861114+00:00",
-        "error": "<urlopen error [Errno 111] Connection refused>"
+        "checked_at": "2026-12-13T06:35:38.222408+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-20T06:35:38.222408+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>",
+        "manifest": {
+          "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+          "archive_capture": {
+            "timestamp": "20190610082737",
+            "digest": "4URTFF4BAMCHGJSBR65JYEKMTONREY7W",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
+          },
+          "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
+          "bytes": 4423,
+          "metadata": {
+            "base_url": null,
+            "manifest_version": "1",
+            "revision": "1517240516",
+            "system_version": "40.5-49250",
+            "default_version": null,
+            "warnings": [],
+            "landing_links": [],
+            "store_links": [],
+            "manifest_links": [],
+            "unresolved_links": []
+          },
+          "candidates": [
+            {
+              "version": "25.1-33280",
+              "package_model": 2,
+              "url": "https://update.sonos.com/firmware/Gold/25.1-33280-v4.3.2-CR100-L4/25.1-33280-1-2.upd",
+              "source": "image",
+              "filename": "25.1-33280-1-2.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "28.1-86141",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-86141-v5.3.2-MDCR-O1/28.1-86141-1-4.dmg",
+              "source": "image",
+              "filename": "28.1-86141-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 1,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-1.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-1.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 3,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-3.exe",
+              "source": "image",
+              "filename": "34.16-37101-1-3.exe",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-4.dmg",
+              "source": "image",
+              "filename": "34.16-37101-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 5,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-5.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-5.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 6,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-6.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-6.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 7,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-7.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-7.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 8,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-8.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-8.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 9,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-9.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-9.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 12,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-12.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-12.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 13,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-13.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-13.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 16,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-16.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-16.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 17,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-17.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-17.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 20,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-20.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-20.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "35.1-34223",
+              "package_model": 14,
+              "url": "https://update-firmware.sonos.com/firmware/Alpha/35.1-34223-v7.2-zniwqn-Alpha96/35.1-34223-1-14.upd",
+              "source": "image",
+              "filename": "35.1-34223-1-14.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "36.4-43070",
+              "package_model": 6,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/36.4-43070-v7.4-nbsomb-LR-1/36.4-43070-1-6.upd",
+              "source": "image",
+              "filename": "36.4-43070-1-6.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "38.9-46251",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/38.9-46251-1-4.dmg",
+              "source": "image",
+              "filename": "38.9-46251-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "40.5-49250",
+              "package_model": 3,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/40.5-49250-1-3.exe",
+              "source": "image",
+              "filename": "40.5-49250-1-3.exe",
+              "advertised_by": null
+            },
+            {
+              "version": "40.5-49250",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/40.5-49250-1-4.dmg",
+              "source": "image",
+              "filename": "40.5-49250-1-4.dmg",
+              "advertised_by": null
+            }
+          ],
+          "parse_error": null,
+          "fetched_from": "https://web.archive.org/web/20190610082737id_/http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+          "provenance": "independent-public-archive-replay",
+          "release_tag": "manifest-history-20190610"
+        }
       },
       "d78d5048e459c534d8f8754b06b81ffbb3dd2ded540977c21505f076f8a6c1fc": {
         "status": "failed",
@@ -24331,10 +25297,198 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-12T15:46:44.611817+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:46:44.611817+00:00",
-        "error": "<urlopen error [Errno 111] Connection refused>"
+        "checked_at": "2026-12-13T06:35:47.339214+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:35:47.339214+00:00",
+        "error": "HTTP Error 404: Not Found",
+        "manifest": {
+          "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+          "archive_capture": {
+            "timestamp": "20190715142516",
+            "digest": "4URTFF4BAMCHGJSBR65JYEKMTONREY7W",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
+          },
+          "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
+          "bytes": 4423,
+          "metadata": {
+            "base_url": null,
+            "manifest_version": "1",
+            "revision": "1517240516",
+            "system_version": "40.5-49250",
+            "default_version": null,
+            "warnings": [],
+            "landing_links": [],
+            "store_links": [],
+            "manifest_links": []
+          },
+          "candidates": [
+            {
+              "version": "25.1-33280",
+              "package_model": 2,
+              "url": "https://update.sonos.com/firmware/Gold/25.1-33280-v4.3.2-CR100-L4/25.1-33280-1-2.upd",
+              "source": "image",
+              "filename": "25.1-33280-1-2.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "28.1-86141",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-86141-v5.3.2-MDCR-O1/28.1-86141-1-4.dmg",
+              "source": "image",
+              "filename": "28.1-86141-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 1,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-1.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-1.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 3,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-3.exe",
+              "source": "image",
+              "filename": "34.16-37101-1-3.exe",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-4.dmg",
+              "source": "image",
+              "filename": "34.16-37101-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 5,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-5.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-5.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 6,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-6.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-6.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 7,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-7.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-7.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 8,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-8.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-8.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 9,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-9.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-9.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 12,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-12.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-12.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 13,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-13.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-13.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 16,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-16.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-16.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 17,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-17.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-17.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "34.16-37101",
+              "package_model": 20,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/34.16-37101-v7.1-nzhemz-GA1/34.16-37101-1-20.upd",
+              "source": "image",
+              "filename": "34.16-37101-1-20.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "35.1-34223",
+              "package_model": 14,
+              "url": "https://update-firmware.sonos.com/firmware/Alpha/35.1-34223-v7.2-zniwqn-Alpha96/35.1-34223-1-14.upd",
+              "source": "image",
+              "filename": "35.1-34223-1-14.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "36.4-43070",
+              "package_model": 6,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/36.4-43070-v7.4-nbsomb-LR-1/36.4-43070-1-6.upd",
+              "source": "image",
+              "filename": "36.4-43070-1-6.upd",
+              "advertised_by": null
+            },
+            {
+              "version": "38.9-46251",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/38.9-46251-1-4.dmg",
+              "source": "image",
+              "filename": "38.9-46251-1-4.dmg",
+              "advertised_by": null
+            },
+            {
+              "version": "40.5-49250",
+              "package_model": 3,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/40.5-49250-1-3.exe",
+              "source": "image",
+              "filename": "40.5-49250-1-3.exe",
+              "advertised_by": null
+            },
+            {
+              "version": "40.5-49250",
+              "package_model": 4,
+              "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/40.5-49250-1-4.dmg",
+              "source": "image",
+              "filename": "40.5-49250-1-4.dmg",
+              "advertised_by": null
+            }
+          ],
+          "parse_error": null,
+          "fetched_from": "https://web.archive.org/web/20190715142516id_/http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
+          "provenance": "independent-public-archive-replay",
+          "release_tag": "manifest-history-20190715"
+        }
       },
       "b9e3bd74f1cd76c3b2b2ba800b9e7c08c6373bbbb907c75766cc954c9f14312f": {
         "status": "failed",
@@ -24345,10 +25499,10 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-12T15:47:54.989130+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:47:54.989130+00:00",
-        "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>"
+        "checked_at": "2026-12-13T06:36:03.066967+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:36:03.066967+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "53010f0ec1d28ee3bddf7c4d40c4ba1356d244f9582597597c71d56ef7b72913": {
         "status": "failed",
@@ -24547,10 +25701,10 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20190915"
         },
-        "checked_at": "2026-12-12T15:47:59.235398+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-12T16:47:59.235398+00:00",
-        "error": "HTTP Error 404: Not Found"
+        "checked_at": "2026-12-13T06:36:21.073712+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-13T08:36:21.073712+00:00",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "be7311429a9edc56e54dec657ee84bb9321f51c9ae73ce433a6773a08e0f511b": {
         "status": "preserved",
