@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13T06:40:23.365443+00:00",
+  "updated": "2026-12-13T22:56:47.245696+00:00",
   "discovery": "data/apps/desktop-history-index.json",
   "artifact_total": 526,
   "artifacts": [
@@ -7407,7 +7407,7 @@
       "release_asset": "SonosDesktopController361b--7e2580698b6026a8e02db497b149096f103719dca60ad866a0668f8efce2e4ba.exe",
       "acquired_at": "2026-12-12T15:50:50.625454+00:00",
       "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-legacy-windows/SonosDesktopController361b--7e2580698b6026a8e02db497b149096f103719dca60ad866a0668f8efce2e4ba.exe",
-      "fetched_from": "https://web.archive.org/web/20130115221207id_/http://update-software.sonos.com/software/pc/dcr/SonosDesktopController361b.exe",
+      "fetched_from": "https://web.archive.org/web/20130115220854id_/http://update-software.sonos.com/software/pc/dcr/SonosDesktopController361b.exe",
       "versions": [
         "classic-361b"
       ],
@@ -7521,6 +7521,24 @@
             "original_url": "http://update-software.sonos.com/software/pc/dcr/SonosDesktopController361b.exe"
           },
           "wayback_timestamp": "20130115221207",
+          "wayback_digest": "XUWNVR6UGVWTHEIDUM3LZHYZCGBCNAYK"
+        },
+        {
+          "url": "https://update-software.sonos.com/software/pc/dcr/SonosDesktopController361b.exe",
+          "family": "legacy",
+          "platform": "windows",
+          "version": "classic-361b",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:307337aed1b8c240452e5cdc27c04ea6e052ffbe03fc192ea7b22093363dac60",
+          "archive_capture": {
+            "timestamp": "20130115220854",
+            "digest": "XUWNVR6UGVWTHEIDUM3LZHYZCGBCNAYK",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-software.sonos.com%2Fsoftware%2Fpc%2Fdcr%2FSonosDesktopController361b.exe&matchType=exact&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aexe%7Cdmg%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-software.sonos.com/software/pc/dcr/SonosDesktopController361b.exe"
+          },
+          "wayback_timestamp": "20130115220854",
           "wayback_digest": "XUWNVR6UGVWTHEIDUM3LZHYZCGBCNAYK"
         }
       ]
@@ -78813,6 +78831,9 @@
         "error": "HTTP Error 503: Service Unavailable"
       },
       "commoncrawl:72848acde56fd502ec083dbc359c60cfdbf751b51b514d4f4a277b95274a1074": {
+        "checked_at": "2026-12-13T22:53:45.242276+00:00",
+        "consecutive_failures": 1,
+        "next_attempt_at": "2026-12-13T23:53:45.242276+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/mac/mdcr/SonosDesktopController32.dmg",
           "family": "legacy",
@@ -78833,11 +78854,17 @@
             "length": "2083602"
           }
         },
+        "revision": {
+          "version": "classic-32"
+        },
         "status": "failed",
-        "checked_at": "2026-12-11T00:15:52.372826+00:00",
+        "failure_phase": "acquisition",
         "error": "Common Crawl original Content-Length does not match its payload"
       },
       "commoncrawl:f4d8569fd605bde935e0e3846d6d599fcf253a3da0aac6dcc2e8f1cbaebffa66": {
+        "checked_at": "2026-12-13T22:53:45.298558+00:00",
+        "consecutive_failures": 1,
+        "next_attempt_at": "2026-12-13T23:53:45.298558+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/mac/mdcr/SonosDesktopController362.dmg",
           "family": "legacy",
@@ -78858,9 +78885,12 @@
             "length": "524537"
           }
         },
+        "revision": {
+          "version": "classic-362"
+        },
         "status": "failed",
-        "checked_at": "2026-12-11T00:15:52.590679+00:00",
-        "error": "Common Crawl original Content-Length does not match its payload"
+        "failure_phase": "acquisition",
+        "error": "HTTP Error 503: Service Unavailable"
       },
       "commoncrawl:4620ab6fc8f17810e843ed308831d15238a0527d32ee159405f8c3d7ff15af29": {
         "checked_at": "2026-12-13T06:27:38.768816+00:00",
@@ -83355,9 +83385,9 @@
         "release_asset": "SonosDesktopController361b--7e2580698b6026a8e02db497b149096f103719dca60ad866a0668f8efce2e4ba.exe"
       },
       "wayback:307337aed1b8c240452e5cdc27c04ea6e052ffbe03fc192ea7b22093363dac60": {
-        "checked_at": "2026-12-13T06:27:46.893195+00:00",
-        "consecutive_failures": 2,
-        "next_attempt_at": "2026-12-13T08:27:46.893195+00:00",
+        "checked_at": "2026-12-13T22:53:51.021194+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-20T22:53:51.021194+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/pc/dcr/SonosDesktopController361b.exe",
           "family": "legacy",
@@ -83381,9 +83411,10 @@
           "wayback_timestamp": "20130115220854",
           "wayback_digest": "XUWNVR6UGVWTHEIDUM3LZHYZCGBCNAYK"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "replay selected another capture or rewriting mode"
+        "status": "preserved",
+        "sha256": "7e2580698b6026a8e02db497b149096f103719dca60ad866a0668f8efce2e4ba",
+        "fetched_from": "https://web.archive.org/web/20130115220854id_/http://update-software.sonos.com/software/pc/dcr/SonosDesktopController361b.exe",
+        "release_asset": "SonosDesktopController361b--7e2580698b6026a8e02db497b149096f103719dca60ad866a0668f8efce2e4ba.exe"
       },
       "wayback:e91a0a69ec1d3a8e623e92e8c08f90744b7004357578cc25048d106d72d9108f": {
         "checked_at": "2026-12-12T15:51:49.136144+00:00",
@@ -87441,9 +87472,9 @@
         "release_asset": "57.23-83121-1-4--20244698b45bb8cd14d2cd5ade4aa322ec518e77c2da23abd256c3a2dd9f7f3e.dmg"
       },
       "https://update-software.sonos.com/software/40G2W5Dpkq/Sonos_57.23-83121.dmg": {
-        "checked_at": "2026-12-13T06:27:57.448595+00:00",
+        "checked_at": "2026-12-13T22:53:52.183709+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-13T12:27:57.448595+00:00",
+        "next_attempt_at": "2026-12-14T04:53:52.183709+00:00",
         "candidate": {
           "family": "s1",
           "platform": "macos",
@@ -90407,9 +90438,9 @@
         "release_asset": "57.23-83121-1-3--907f218e537dd18dd89e76cad10caf48af46a93c1fce749f38d6e9a490bc4a60.exe"
       },
       "https://update-software.sonos.com/software/40G2W5Dpkq/Sonos_57.23-83121.exe": {
-        "checked_at": "2026-12-13T06:27:58.337000+00:00",
+        "checked_at": "2026-12-13T22:53:53.180753+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-13T12:27:58.337000+00:00",
+        "next_attempt_at": "2026-12-14T04:53:53.180753+00:00",
         "candidate": {
           "family": "s1",
           "platform": "windows",
@@ -90444,9 +90475,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "package-metadata:854ea5eea32343eaaf1fafdba6324b4658a002a1a5a9d529f40c38cf638e9b57": {
-        "checked_at": "2026-12-13T06:27:58.693619+00:00",
+        "checked_at": "2026-12-13T22:53:53.676491+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-13T12:27:58.693619+00:00",
+        "next_attempt_at": "2026-12-14T04:53:53.676491+00:00",
         "candidate": {
           "family": "s1",
           "platform": "windows",
@@ -92838,9 +92869,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "https://update-software.sonos.com/software/vHbjDs9q4X/Sonos_90.0-82050.dmg": {
-        "checked_at": "2026-12-13T06:27:33.889345+00:00",
+        "checked_at": "2026-12-13T22:53:43.603963+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-13T12:27:33.889345+00:00",
+        "next_attempt_at": "2026-12-14T04:53:43.603963+00:00",
         "candidate": {
           "family": "s2",
           "platform": "macos",
@@ -92876,9 +92907,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "package-metadata:0551a46a3a19ec52e79d166cf19ae4d9d990b442241e727e73972251a320afa7": {
-        "checked_at": "2026-12-13T06:28:48.952967+00:00",
+        "checked_at": "2026-12-13T22:53:54.506324+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-13T12:28:48.952967+00:00",
+        "next_attempt_at": "2026-12-14T04:53:54.506324+00:00",
         "candidate": {
           "family": "s2",
           "platform": "macos",
@@ -97262,9 +97293,9 @@
         }
       },
       "https://update-software.sonos.com/software/rT0797IawE/Sonos_90.0-77070.exe": {
-        "checked_at": "2026-12-13T06:27:34.767469+00:00",
+        "checked_at": "2026-12-13T22:53:44.723945+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-13T12:27:34.767469+00:00",
+        "next_attempt_at": "2026-12-14T04:53:44.723945+00:00",
         "candidate": {
           "family": "s2",
           "platform": "windows",
@@ -97300,9 +97331,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "package-metadata:d2dded2d7775ea94bf763921eb11d92535f2a9816b948bac7d87ec22242586dc": {
-        "checked_at": "2026-12-13T06:29:41.935999+00:00",
+        "checked_at": "2026-12-13T22:53:55.229531+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-13T12:29:41.935999+00:00",
+        "next_attempt_at": "2026-12-14T04:53:55.229531+00:00",
         "candidate": {
           "family": "s2",
           "platform": "windows",
@@ -111197,15 +111228,15 @@
     },
     "ReverseTelnet/sonos-firmware-archive": {
       "data.commoncrawl.org": {
-        "checked_at": "2026-12-13T06:27:38.768765+00:00",
-        "consecutive_failures": 2,
-        "next_attempt_at": "2026-12-13T08:27:38.768765+00:00",
+        "checked_at": "2026-12-13T22:53:45.298498+00:00",
+        "consecutive_failures": 3,
+        "next_attempt_at": "2026-12-14T02:53:45.298498+00:00",
         "http_status": 503
       }
     }
   },
   "repository": "ReverseTelnet/sonos-firmware-archive",
-  "gap_total": 11,
+  "gap_total": 10,
   "gaps": [
     {
       "url": "https://update-software.sonos.com/software/mac/mdcr/SonosDesktopController32.dmg",
@@ -111249,7 +111280,7 @@
         "length": "2083602"
       },
       "reason": "Common Crawl original Content-Length does not match its payload",
-      "checked_at": "2026-12-11T00:15:52.372826+00:00"
+      "checked_at": "2026-12-13T22:53:45.242276+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/mac/mdcr/SonosDesktopController362.dmg",
@@ -111270,28 +111301,8 @@
         "offset": "56731578",
         "length": "524537"
       },
-      "reason": "Common Crawl original Content-Length does not match its payload",
-      "checked_at": "2026-12-11T00:15:52.590679+00:00"
-    },
-    {
-      "url": "https://update-software.sonos.com/software/pc/dcr/SonosDesktopController361b.exe",
-      "family": "legacy",
-      "platform": "windows",
-      "version": "classic-361b",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:307337aed1b8c240452e5cdc27c04ea6e052ffbe03fc192ea7b22093363dac60",
-      "archive_capture": {
-        "timestamp": "20130115220854",
-        "digest": "XUWNVR6UGVWTHEIDUM3LZHYZCGBCNAYK",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-software.sonos.com%2Fsoftware%2Fpc%2Fdcr%2FSonosDesktopController361b.exe&matchType=exact&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aexe%7Cdmg%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-software.sonos.com/software/pc/dcr/SonosDesktopController361b.exe"
-      },
-      "wayback_timestamp": "20130115220854",
-      "wayback_digest": "XUWNVR6UGVWTHEIDUM3LZHYZCGBCNAYK",
-      "reason": "replay selected another capture or rewriting mode",
-      "checked_at": "2026-12-13T06:27:46.893195+00:00"
+      "reason": "HTTP Error 503: Service Unavailable",
+      "checked_at": "2026-12-13T22:53:45.298558+00:00"
     },
     {
       "url": "https://update.sonos.com/software/mac/mdcr/SonosDesktopController37g.dmg",
@@ -111476,23 +111487,18 @@
     },
     {
       "url": "https://update-software.sonos.com/software/mac/mdcr/SonosDesktopController362.dmg",
-      "error": "Common Crawl original Content-Length does not match its payload",
+      "error": "HTTP Error 503: Service Unavailable",
       "acquisition_id": "commoncrawl:f4d8569fd605bde935e0e3846d6d599fcf253a3da0aac6dcc2e8f1cbaebffa66"
     },
     {
       "url": "https://update.sonos.com/software/mac/mdcr/SonosDesktopController37g.dmg",
       "error": "HTTP Error 503: Service Unavailable",
       "acquisition_id": "commoncrawl:4620ab6fc8f17810e843ed308831d15238a0527d32ee159405f8c3d7ff15af29"
-    },
-    {
-      "url": "https://update-software.sonos.com/software/pc/dcr/SonosDesktopController361b.exe",
-      "error": "replay selected another capture or rewriting mode",
-      "acquisition_id": "wayback:307337aed1b8c240452e5cdc27c04ea6e052ffbe03fc192ea7b22093363dac60"
     }
   ],
   "pending_total": 0,
   "discovery_status": "partial",
-  "attempted_this_run": 10,
+  "attempted_this_run": 0,
   "added_this_run": 0,
   "metadata_observations": {
     "BookCatKid/sonos-firmware-archive": {
@@ -111991,5 +111997,5 @@
   "unpublished_captures": [],
   "last_job_kind": "source",
   "not_found_total": 123,
-  "discovery_error_total": 210
+  "discovery_error_total": 213
 }
