@@ -4,13 +4,13 @@
   "provider": "web",
   "status": "partial",
   "executed": true,
-  "started_at": "2026-12-13T06:27:23.003905+00:00",
+  "started_at": "2026-12-13T22:53:24.069121+00:00",
   "steps": [
     {
       "name": "archive_web_apps",
       "status": "partial",
       "exit_code": 0,
-      "output_tail": "controller: captured=5 gaps=33\npro: captured=77 gaps=0\n",
+      "output_tail": "controller: unchanged; no new release assets\npro: unchanged; no new release assets\n",
       "source_status": "partial"
     }
   ],
@@ -21,6 +21,6 @@
       "reason": "source reports incomplete work"
     }
   ],
-  "finished_at": "2026-12-13T06:30:34.379989+00:00",
-  "next_due": "2026-12-13T07:30:34.379989+00:00"
+  "finished_at": "2026-12-13T22:53:45.412332+00:00",
+  "next_due": "2026-12-13T23:53:45.412332+00:00"
 }
