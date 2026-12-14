@@ -146,6 +146,12 @@
           "package_id": "98.0-82170-1-52",
           "package_model": 52,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-52",
+          "package_model": 52,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "0cffd0659d3c9e6a93c99bf6c0e72fc1eeadc296"
@@ -307,6 +313,12 @@
           "package_id": "98.0-82170-1-36",
           "package_model": 36,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-36",
+          "package_model": 36,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "3af77ce81e8a4e8d4797ce60641c97513dd9c5d6"
@@ -402,6 +414,12 @@
           "package_id": "98.0-82170-1-42",
           "package_model": 42,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-42",
+          "package_model": 42,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "4156015872873a373d8ac47cd25345142e4f1000"
@@ -503,6 +521,12 @@
           "package_id": "98.0-83230-1-49",
           "package_model": 49,
           "version": "98.0-83230"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-49",
+          "package_model": 49,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "4469cb77823252824904a09879af356617271f79"
@@ -706,6 +730,12 @@
           "package_id": "98.0-82170-1-34",
           "package_model": 34,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-34",
+          "package_model": 34,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "4c06d2370192647af627afd3566cc2f021b5eac2"
@@ -987,6 +1017,12 @@
           "package_id": "98.0-82170-1-29",
           "package_model": 29,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-29",
+          "package_model": 29,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "5940a717079fb4f50ec9ae6f91a8dfb159789c1f"
@@ -1082,6 +1118,12 @@
           "package_id": "98.0-82170-1-41",
           "package_model": 41,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-41",
+          "package_model": 41,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "5a348050ec122d33560adae24180cf1605c28efc"
@@ -1219,6 +1261,12 @@
           "package_id": "98.0-82170-1-40",
           "package_model": 40,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-40",
+          "package_model": 40,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "61c5662ca6ef444dee98dfbf9df82bb03b3b0acb"
@@ -1428,6 +1476,12 @@
           "package_id": "98.0-82170-1-33",
           "package_model": 33,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-33",
+          "package_model": 33,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "6d8856b5767a077e6716870a4f87689614570b9e"
@@ -1694,6 +1748,12 @@
         },
         {
           "artifact_status": "preserved",
+          "package_id": "86.12-83150-1-22",
+          "package_model": 22,
+          "version": "86.12-83150"
+        },
+        {
+          "artifact_status": "preserved",
           "package_id": "86.8-78270-1-22",
           "package_model": 22,
           "version": "86.8-78270"
@@ -1846,6 +1906,12 @@
           "package_id": "98.0-82170-1-38",
           "package_model": 38,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-38",
+          "package_model": 38,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "73faa22a2c82c6244ce2acfad362064f4313f649"
@@ -2402,6 +2468,12 @@
           "package_id": "98.0-82170-1-25",
           "package_model": 25,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-25",
+          "package_model": 25,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "83fb98ffd324255b26fdab99105a1a02a82bae93"
@@ -2955,6 +3027,12 @@
         },
         {
           "artifact_status": "preserved",
+          "package_id": "86.12-83150-1-20",
+          "package_model": 20,
+          "version": "86.12-83150"
+        },
+        {
+          "artifact_status": "preserved",
           "package_id": "86.8-78270-1-20",
           "package_model": 20,
           "version": "86.8-78270"
@@ -3155,6 +3233,12 @@
           "package_id": "98.0-82170-1-32",
           "package_model": 32,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-32",
+          "package_model": 32,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "8e78af6201f25586cb8b605e677f44080a835d6b"
@@ -3436,6 +3520,12 @@
           "package_id": "98.0-82170-1-24",
           "package_model": 24,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-24",
+          "package_model": 24,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "9e4031d6408a0fbbae483de4e75327caa30bdbc5"
@@ -3597,6 +3687,12 @@
           "package_id": "98.0-82170-1-37",
           "package_model": 37,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-37",
+          "package_model": 37,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "affbd516ac88a5372dc5dc246f4dea5a1f8162b7"
@@ -3632,6 +3728,12 @@
           "package_id": "98.0-82170-1-46",
           "package_model": 46,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-46",
+          "package_model": 46,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "c6b89d8a89ebec87884e21e988fbc5eaef454239"
@@ -3913,6 +4015,12 @@
           "package_id": "98.0-82170-1-23",
           "package_model": 23,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-23",
+          "package_model": 23,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "ced4316a9249b0297a452ecddbc1f6c619277789"
@@ -4110,6 +4218,12 @@
           "package_id": "98.0-82170-1-30",
           "package_model": 30,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-30",
+          "package_model": 30,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "efa0f2d1e890129b15646050b238fd1bba817f2f"
@@ -4145,6 +4259,12 @@
           "package_id": "98.0-82170-1-51",
           "package_model": 51,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-51",
+          "package_model": 51,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "f28d3c15f69a514984436e9ec129cc1a89aec6f3"
@@ -4426,6 +4546,12 @@
           "package_id": "98.0-82170-1-21",
           "package_model": 21,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-21",
+          "package_model": 21,
+          "version": "98.1-83231"
         }
       ],
       "recipient_id": "fd5f06180d724cf26e42548a8501133a273ed516"
@@ -4444,6 +4570,12 @@
       "package_id": "24.1-75101-1-2",
       "package_model": 2,
       "version": "24.1-75101"
+    },
+    {
+      "artifact_status": "preserved",
+      "package_id": "25.1-33280-1-2",
+      "package_model": 2,
+      "version": "25.1-33280"
     },
     {
       "artifact_status": "preserved",
@@ -5346,6 +5478,29 @@
       "package_model": 16,
       "package_models": [
         16
+      ],
+      "recovery_provenance": [
+        {
+          "method": "legacy-updater",
+          "wrapper_offset": 102680,
+          "byte_order": "big",
+          "updater_sha256": "d17809f33003856d66f5406e080081ca8f0e3954a8d5536bb8f541010b8cce1a",
+          "model": 16,
+          "recipient_id": "fd88f2642a9c89a44747c7b4342cdb483fe1d437",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "source": {
+            "sha256": "84632e02bdce626bf10ae846839e90d66e510a627320fff8690c2bdb998733f2",
+            "bytes": 4727312,
+            "release_tag": "firmware-34.16-37101",
+            "release_asset": "34.16-37101-1-16--84632e02bdce626bf10ae846839e90d66e510a627320fff8690c2bdb998733f2.upd",
+            "kind": "upd",
+            "package_id": "34.16-37101-1-16",
+            "model": 16,
+            "section_index": 5,
+            "section_sha256": "4c69dda984a91729933ec8525793135b3acbcb19f0c68e2bad4cb431e26600b9",
+            "section_bytes": 4014080
+          }
+        }
       ]
     },
     "f2acc70d8db3ee388c534d99d4bff64d9dab8154": {
@@ -5616,6 +5771,12 @@
         },
         {
           "artifact_status": "preserved",
+          "package_id": "86.12-83150-1-17",
+          "package_model": 17,
+          "version": "86.12-83150"
+        },
+        {
+          "artifact_status": "preserved",
           "package_id": "connectx",
           "package_model": 17,
           "version": "86.4-73207"
@@ -5631,6 +5792,29 @@
       "package_model": 17,
       "package_models": [
         17
+      ],
+      "recovery_provenance": [
+        {
+          "method": "legacy-updater",
+          "wrapper_offset": 102296,
+          "byte_order": "big",
+          "updater_sha256": "097d64dfce2b02b620950a3dd6688fd85572a68666474f0d42b0d4d418587e26",
+          "model": 17,
+          "recipient_id": "f2acc70d8db3ee388c534d99d4bff64d9dab8154",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "source": {
+            "sha256": "ccbb884d22a6dccae2c7dcdf9ecacb6a9217a5439a5f9b74a10e2598eb719e42",
+            "bytes": 5014032,
+            "release_tag": "firmware-34.16-37101",
+            "release_asset": "34.16-37101-1-17--ccbb884d22a6dccae2c7dcdf9ecacb6a9217a5439a5f9b74a10e2598eb719e42.upd",
+            "kind": "upd",
+            "package_id": "34.16-37101-1-17",
+            "model": 17,
+            "section_index": 5,
+            "section_sha256": "c586832f1212fd38881db731860cb31f4f06aa4496138d732d3636620347f9f2",
+            "section_bytes": 4304896
+          }
+        }
       ]
     },
     "e35f7c21c0ec00a768bfbd364a9a105cf300f023": {
@@ -6044,6 +6228,29 @@
       "package_model": 1,
       "package_models": [
         1
+      ],
+      "recovery_provenance": [
+        {
+          "method": "legacy-updater",
+          "wrapper_offset": 58664,
+          "byte_order": "little",
+          "updater_sha256": "496a66c6a496417c71ad1ac110fbbee5d13f8a40db41eab7e021643222854397",
+          "model": 1,
+          "recipient_id": "21e7b8c8199c8d6442d2a0a7a4e776c4efd4319c",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "source": {
+            "sha256": "8a1673b29ce23ac28038b0ed1916d21daa562aef19faacb93629404c48886ceb",
+            "bytes": 4871556,
+            "release_tag": "firmware-34.16-37101",
+            "release_asset": "34.16-37101-1-1--8a1673b29ce23ac28038b0ed1916d21daa562aef19faacb93629404c48886ceb.upd",
+            "kind": "upd",
+            "package_id": "34.16-37101-1-1",
+            "model": 1,
+            "section_index": 5,
+            "section_sha256": "e407ecd47a00e5b1f2af96613b1051f2eaaff6a8f8760a42a52b83c4b9f458ec",
+            "section_bytes": 4136960
+          }
+        }
       ]
     },
     "b271039ff7ab0f3d395039f1f079ff71af9dea71": {
@@ -6323,6 +6530,12 @@
           "package_id": "98.0-82170-1-26",
           "package_model": 26,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-26",
+          "package_model": 26,
+          "version": "98.1-83231"
         }
       ],
       "key_family": "model 26 / Tupelo (Sonos One)",
@@ -6531,6 +6744,12 @@
           "package_id": "98.0-82170-1-27",
           "package_model": 27,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-27",
+          "package_model": 27,
+          "version": "98.1-83231"
         }
       ],
       "key_family": "configured-model-key",
@@ -6822,6 +7041,12 @@
           "package_id": "98.0-82170-1-28",
           "package_model": 28,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-28",
+          "package_model": 28,
+          "version": "98.1-83231"
         }
       ],
       "key_family": "configured-model-key",
@@ -7017,6 +7242,12 @@
           "package_id": "98.0-82170-1-35",
           "package_model": 35,
           "version": "98.0-82170"
+        },
+        {
+          "artifact_status": "preserved",
+          "package_id": "98.1-83231-1-35",
+          "package_model": 35,
+          "version": "98.1-83231"
         }
       ],
       "key_family": "configured-model-key",
@@ -7028,10 +7259,10 @@
   },
   "schema_version": 1,
   "summary": {
-    "encrypted_upd_packages": 1087,
+    "encrypted_upd_packages": 1113,
     "unidentified_encrypted_packages": 0,
     "missing_upd_section_manifests": 0,
-    "plaintext_upd_packages": 31,
+    "plaintext_upd_packages": 32,
     "unique_recipients": 34
   },
   "unidentified_encrypted_packages": []
