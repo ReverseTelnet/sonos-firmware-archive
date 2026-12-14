@@ -3392,10 +3392,10 @@
       "version": "9.3"
     }
   },
-  "checked_this_run": 4495,
+  "checked_this_run": 4351,
   "errors": [],
   "exploration": {
-    "next_ordinal": 117409,
+    "next_ordinal": 121760,
     "next_saved": true,
     "policy": "continuing-numeric-frontier"
   },
@@ -3404,5 +3404,5 @@
   "schema_version": 1,
   "source_backoff": {},
   "status": "ok",
-  "updated": "2026-12-13T10:27:49+00:00"
+  "updated": "2026-12-14T02:53:06+00:00"
 }
