@@ -5916,6 +5916,29 @@
       "package_model": 12,
       "package_models": [
         12
+      ],
+      "recovery_provenance": [
+        {
+          "method": "legacy-updater",
+          "wrapper_offset": 103168,
+          "byte_order": "big",
+          "updater_sha256": "45e10408c724252c957cdddfe8655b4bdfe22c32183b077beb7810e68588425f",
+          "model": 12,
+          "recipient_id": "e35f7c21c0ec00a768bfbd364a9a105cf300f023",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "source": {
+            "sha256": "d4cc8d619e450c183d302610e12c7d2bd35dc3a56147b765cc2e17e98a313768",
+            "bytes": 4167459,
+            "release_tag": "firmware-34.16-37101",
+            "release_asset": "34.16-37101-1-12--d4cc8d619e450c183d302610e12c7d2bd35dc3a56147b765cc2e17e98a313768.upd",
+            "kind": "upd",
+            "package_id": "34.16-37101-1-12",
+            "model": 12,
+            "section_index": 4,
+            "section_sha256": "03ae05e314becfd705516e8f8be596f542251a04efe6641f15ad9e0ffeb554e4",
+            "section_bytes": 3178496
+          }
+        }
       ]
     },
     "21e7b8c8199c8d6442d2a0a7a4e776c4efd4319c": {

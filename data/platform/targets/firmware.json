@@ -4,13 +4,13 @@
   "provider": "firmware",
   "status": "partial",
   "executed": true,
-  "started_at": "2026-12-13T06:27:00.625679+00:00",
+  "started_at": "2026-12-13T22:53:06.020461+00:00",
   "steps": [
     {
       "name": "archive-historical-firmware",
       "status": "partial",
       "exit_code": 0,
-      "output_tail": "ection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Prod/90.0-67171-v17.2-ZethjbGivZ-GA-1/update.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Prod/81.1-58074-v16.4.2-R3MV5bKh64-GA-1/update.upm\",\n        \"error\": \"<urlopen error _ssl.c:1018: The handshake operation timed out>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm\",\n        \"error\": \"HTTP Error 404: Not Found\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"HTTP Error 404: Not Found\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"HTTP Error 404: Not Found\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"HTTP Error 404: Not Found\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"HTTP Error 404: Not Found\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error [Errno 111] Connection refused>\"\n      }\n    ],\n    \"pending\": 28\n  },\n  \"status\": \"partial\"\n}\n",
+      "output_tail": "{\n  \"attempted\": 1,\n  \"preserved\": 1,\n  \"errors\": [],\n  \"pending\": 0,\n  \"manifests\": {\n    \"attempted\": 28,\n    \"preserved\": 18,\n    \"errors\": [\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Prod/82.2-59204-v16.5-tNGSLOBaIg-GA-1/update.upm\",\n        \"error\": \"<urlopen error timed out>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Prod/81.1-58210-v16.4.4-mXM1doJeKr-GA-1/update.upm\",\n        \"error\": \"<urlopen error timed out>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error timed out>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error timed out>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error _ssl.c:1018: The handshake operation timed out>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"HTTP Error 404: Not Found\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error timed out>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error timed out>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error _ssl.c:1018: The handshake operation timed out>\"\n      },\n      {\n        \"url\": \"https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm\",\n        \"error\": \"<urlopen error timed out>\"\n      }\n    ],\n    \"pending\": 10\n  },\n  \"status\": \"partial\"\n}\n",
       "source_status": "partial"
     },
     {
@@ -22,7 +22,10 @@
     },
     {
       "name": "discover_firmware",
-      "status": "skipped"
+      "status": "partial",
+      "exit_code": 0,
+      "output_tail": "manifests=167 candidates=5631 checked=1294 pending=159095\n",
+      "source_status": "partial"
     }
   ],
   "errors": [],
@@ -37,9 +40,9 @@
     },
     {
       "step": "discover_firmware",
-      "reason": "four-hour soft wind-down requested"
+      "reason": "source reports incomplete work"
     }
   ],
-  "finished_at": "2026-12-13T10:26:39.732330+00:00",
-  "next_due": "2026-12-13T11:26:39.732330+00:00"
+  "finished_at": "2026-12-14T02:52:50.763480+00:00",
+  "next_due": "2026-12-14T03:52:50.763480+00:00"
 }
