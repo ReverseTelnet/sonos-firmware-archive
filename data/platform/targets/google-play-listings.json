@@ -4,7 +4,7 @@
   "provider": "google-play-listings",
   "status": "ok",
   "executed": true,
-  "started_at": "2026-12-14T10:45:15.319203+00:00",
+  "started_at": "2026-12-15T08:41:28.443110+00:00",
   "steps": [
     {
       "name": "check_new_google_play_apps",
@@ -22,6 +22,6 @@
   ],
   "errors": [],
   "pending": [],
-  "finished_at": "2026-12-14T10:45:15.986265+00:00",
-  "next_due": "2026-12-14T16:45:15.986265+00:00"
+  "finished_at": "2026-12-15T08:41:29.054217+00:00",
+  "next_due": "2026-12-15T14:41:29.054217+00:00"
 }
