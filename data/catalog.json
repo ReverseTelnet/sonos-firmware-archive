@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "source_manifests": [
     {
       "version": "80.1-56190",
@@ -3215,7 +3215,7 @@
       "sha256": "e7ffac98d4e2757bab25c3643d99469f1b0314676fbf8bceaa6eea4dfd7f0dff",
       "bytes": 6362,
       "source_url": "https://update.sonos.com/firmware/Prod/57.23-83121-v11.16.2-40G2W5Dpkq-GA-1/update.upm",
-      "advertised_by": "https://update.sonos.com/firmware/swgen/1/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=41&cmin=0&cbld=48092&subm=100&rev=1&reg=2",
+      "advertised_by": "https://update.sonos.com/firmware/swgen/1/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=25&cmin=0&cbld=34",
       "publications": {
         "BookCatKid/sonos-firmware-archive": {
           "status": "verified",
@@ -3268,7 +3268,7 @@
       "sha256": "014e44af9216545561c2be346cf988b5c885d1b460e48f3ee0094882c19d73b5",
       "bytes": 5829,
       "source_url": "https://update-stage.sonos.com/firmware/Prod/57.3-79200-v11.2.2-vjulqe-GA-1/update.upm",
-      "advertised_by": "https://update-stage.sonos.com/firmware/swgen/1/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=4&cmin=1&cbld=1&subm=1420&rev=1&reg=2",
+      "advertised_by": "https://update-stage.sonos.com/firmware/swgen/1/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=4&cmin=1&cbld=2085&subm=100&rev=1&reg=2",
       "publications": {
         "BookCatKid/sonos-firmware-archive": {
           "status": "verified",
@@ -3321,7 +3321,7 @@
       "sha256": "9cb9145e9e276706d2ba0cde06548b2dfbf8e433d9eb551982b66dd06fc58888",
       "bytes": 5654,
       "source_url": "https://update-stage.sonos.com/firmware/QAtest/70.1-12345-v12.0-SWGen1-FakeRelease1/update.upm",
-      "advertised_by": "https://update-stage.sonos.com/firmware/swgen/2/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=4&cmin=1&cbld=1&subm=1420&rev=1&reg=2",
+      "advertised_by": "https://update-stage.sonos.com/firmware/swgen/2/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=4&cmin=1&cbld=2085&subm=100&rev=1&reg=2",
       "publications": {
         "BookCatKid/sonos-firmware-archive": {
           "status": "verified",
@@ -3374,7 +3374,7 @@
       "sha256": "2524e17d818e3764a7e2c7c4bf7c7202a6e87e962b3167626713ba8aab69efce",
       "bytes": 14366,
       "source_url": "https://update-test.sonos.com/releases/alpha/c6f38e9f884349afba786f630ead94ca/update.upm",
-      "advertised_by": "https://update-test.sonos.com/firmware/swgen/2/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=4&cmin=1&cbld=1&subm=1420&rev=1&reg=2",
+      "advertised_by": "https://update-test.sonos.com/firmware/swgen/2/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=4&cmin=1&cbld=1&subm=1769&rev=1&reg=2",
       "publications": {
         "BookCatKid/sonos-firmware-archive": {
           "status": "verified",
@@ -6338,9 +6338,9 @@
         "ReverseTelnet/sonos-firmware-archive": {
           "status": "verified",
           "repository": "ReverseTelnet/sonos-firmware-archive",
-          "release_tag": "manifest-history-20190915",
+          "release_tag": "manifest-history-20190815",
           "release_asset": "manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
-          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-history-20190915/manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-history-20190815/manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
           "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
           "bytes": 4423
         }
@@ -6349,14 +6349,14 @@
       "default_version": null,
       "revision": "1517240516",
       "filename": "manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
-      "release_tag": "manifest-history-20190915",
+      "release_tag": "manifest-history-20190815",
       "release_asset": "manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
       "publication": {
         "status": "verified",
         "repository": "ReverseTelnet/sonos-firmware-archive",
-        "release_tag": "manifest-history-20190915",
+        "release_tag": "manifest-history-20190815",
         "release_asset": "manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
-        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-history-20190915/manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-history-20190815/manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
         "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
         "bytes": 4423
       },
@@ -6840,6 +6840,60 @@
           "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-history-20180505/manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
           "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
           "bytes": 4423
+        },
+        {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-history-20190915",
+          "release_asset": "manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-history-20190915/manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
+          "bytes": 4423
+        },
+        {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-history-20180404",
+          "release_asset": "manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-history-20180404/manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
+          "bytes": 4423
+        },
+        {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-history-20180705",
+          "release_asset": "manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-history-20180705/manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
+          "bytes": 4423
+        },
+        {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-history-20180906",
+          "release_asset": "manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-history-20180906/manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
+          "bytes": 4423
+        },
+        {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-history-20190107",
+          "release_asset": "manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-history-20190107/manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
+          "bytes": 4423
+        },
+        {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-history-20190510",
+          "release_asset": "manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-history-20190510/manifest-00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09-cd8eaf2c4046ed9b14c32c839353ac15764138ec546ee096644f692f40173b2b.upm",
+          "sha256": "00b44d75ead86957762eeb0ea33de701db10f8451fe73c31aee8c285f4dbdc09",
+          "bytes": 4423
         }
       ]
     },
@@ -6847,7 +6901,7 @@
       "sha256": "5697de63074999fdc8c0b70208f1b6fa75d117e2fd7cdef705860731eafe818a",
       "bytes": 14217,
       "source_url": "https://update.sonos.com/releases/ga1/364081f68d074ebdae86729c21a9efe4/update.upm",
-      "advertised_by": "https://update.sonos.com/firmware/swgen/2/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=98&cmin=1&cbld=83231&subm=100&rev=1&reg=2",
+      "advertised_by": "https://update.sonos.com/firmware/swgen/2/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=81&cmin=0&cbld=52",
       "publications": {
         "BookCatKid/sonos-firmware-archive": {
           "status": "verified",
@@ -106209,6 +106263,191 @@
       "retrievals": [
         {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1461.apk"
+        }
+      ],
+      "extraction_policy": "all-sections"
+    },
+    {
+      "id": "SonosAndroidController512.apk",
+      "version": "unknown",
+      "advertised_versions": [
+        "unknown"
+      ],
+      "package_model": null,
+      "product": null,
+      "model_number": null,
+      "filename": "SonosAndroidController512.apk",
+      "advertised_filenames": [
+        "SonosAndroidController512.apk"
+      ],
+      "artifact_type": "apk",
+      "bytes": 8847654,
+      "sha256": "600f085b3ab168e5caae12e074882ef9c38ed02bdc6aefa3e6fe8b0ccc06da5a",
+      "artifact_status": "preserved",
+      "raw_status": "not-applicable",
+      "source_url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
+      "source_urls": [
+        "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController512.apk",
+        "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk"
+      ],
+      "release_tag": "firmware-unknown",
+      "release_asset": "SonosAndroidController512--600f085b3ab168e5caae12e074882ef9c38ed02bdc6aefa3e6fe8b0ccc06da5a.apk",
+      "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/firmware-unknown/SonosAndroidController512--600f085b3ab168e5caae12e074882ef9c38ed02bdc6aefa3e6fe8b0ccc06da5a.apk",
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "retrievals": [
+        {
+          "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController512.apk"
+        }
+      ],
+      "extraction_policy": "all-sections"
+    },
+    {
+      "id": "SonosAndroidController52.apk",
+      "version": "unknown",
+      "advertised_versions": [
+        "unknown"
+      ],
+      "package_model": null,
+      "product": null,
+      "model_number": null,
+      "filename": "SonosAndroidController52.apk",
+      "advertised_filenames": [
+        "SonosAndroidController52.apk"
+      ],
+      "artifact_type": "apk",
+      "bytes": 7113665,
+      "sha256": "35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09",
+      "artifact_status": "preserved",
+      "raw_status": "not-applicable",
+      "source_url": "https://update.sonos.com/software/android/acr/SonosAndroidController52.apk",
+      "source_urls": [
+        "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController52.apk",
+        "https://update.sonos.com/software/android/acr/SonosAndroidController52.apk"
+      ],
+      "release_tag": "firmware-unknown",
+      "release_asset": "SonosAndroidController52--35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09.apk",
+      "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/firmware-unknown/SonosAndroidController52--35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09.apk",
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "retrievals": [
+        {
+          "url": "https://update.sonos.com/software/android/acr/SonosAndroidController52.apk"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController52.apk"
+        }
+      ],
+      "extraction_policy": "all-sections"
+    },
+    {
+      "id": "SonosAndroidController62.apk",
+      "version": "unknown",
+      "advertised_versions": [
+        "unknown"
+      ],
+      "package_model": null,
+      "product": null,
+      "model_number": null,
+      "filename": "SonosAndroidController62.apk",
+      "advertised_filenames": [
+        "SonosAndroidController62.apk"
+      ],
+      "artifact_type": "apk",
+      "bytes": 13745153,
+      "sha256": "3a1fc30ab4a6fab399647ea466b2014d3efa931bbcefcefa2023ec43d3781c8e",
+      "artifact_status": "preserved",
+      "raw_status": "not-applicable",
+      "source_url": "https://update.sonos.com/software/android/acr/SonosAndroidController62.apk",
+      "source_urls": [
+        "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController62.apk",
+        "https://update.sonos.com/software/android/acr/SonosAndroidController62.apk"
+      ],
+      "release_tag": "firmware-unknown",
+      "release_asset": "SonosAndroidController62--3a1fc30ab4a6fab399647ea466b2014d3efa931bbcefcefa2023ec43d3781c8e.apk",
+      "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/firmware-unknown/SonosAndroidController62--3a1fc30ab4a6fab399647ea466b2014d3efa931bbcefcefa2023ec43d3781c8e.apk",
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "retrievals": [
+        {
+          "url": "https://update.sonos.com/software/android/acr/SonosAndroidController62.apk"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController62.apk"
+        }
+      ],
+      "extraction_policy": "all-sections"
+    },
+    {
+      "id": "SonosAndroidController622.apk",
+      "version": "unknown",
+      "advertised_versions": [
+        "unknown"
+      ],
+      "package_model": null,
+      "product": null,
+      "model_number": null,
+      "filename": "SonosAndroidController622.apk",
+      "advertised_filenames": [
+        "SonosAndroidController622.apk"
+      ],
+      "artifact_type": "apk",
+      "bytes": 13760910,
+      "sha256": "9e99ea9ad750b72d5073edef114c7e31114de4004e00a565a3458a9d14b76aef",
+      "artifact_status": "preserved",
+      "raw_status": "not-applicable",
+      "source_url": "https://update.sonos.com/software/android/acr/SonosAndroidController622.apk",
+      "source_urls": [
+        "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController622.apk",
+        "https://update.sonos.com/software/android/acr/SonosAndroidController622.apk"
+      ],
+      "release_tag": "firmware-unknown",
+      "release_asset": "SonosAndroidController622--9e99ea9ad750b72d5073edef114c7e31114de4004e00a565a3458a9d14b76aef.apk",
+      "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/firmware-unknown/SonosAndroidController622--9e99ea9ad750b72d5073edef114c7e31114de4004e00a565a3458a9d14b76aef.apk",
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "retrievals": [
+        {
+          "url": "https://update.sonos.com/software/android/acr/SonosAndroidController622.apk"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController622.apk"
+        }
+      ],
+      "extraction_policy": "all-sections"
+    },
+    {
+      "id": "SonosAndroidController74.apk",
+      "version": "unknown",
+      "advertised_versions": [
+        "unknown"
+      ],
+      "package_model": null,
+      "product": null,
+      "model_number": null,
+      "filename": "SonosAndroidController74.apk",
+      "advertised_filenames": [
+        "SonosAndroidController74.apk"
+      ],
+      "artifact_type": "apk",
+      "bytes": 29460976,
+      "sha256": "5f84cffa631ad40133e8c7ab58cbd7c2fd4df93352ad8668e9c5b86a0237163d",
+      "artifact_status": "preserved",
+      "raw_status": "not-applicable",
+      "source_url": "https://update.sonos.com/software/android/acr/SonosAndroidController74.apk",
+      "source_urls": [
+        "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController74.apk",
+        "https://update.sonos.com/software/android/acr/SonosAndroidController74.apk"
+      ],
+      "release_tag": "firmware-unknown",
+      "release_asset": "SonosAndroidController74--5f84cffa631ad40133e8c7ab58cbd7c2fd4df93352ad8668e9c5b86a0237163d.apk",
+      "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/firmware-unknown/SonosAndroidController74--5f84cffa631ad40133e8c7ab58cbd7c2fd4df93352ad8668e9c5b86a0237163d.apk",
+      "repository": "ReverseTelnet/sonos-firmware-archive",
+      "retrievals": [
+        {
+          "url": "https://update.sonos.com/software/android/acr/SonosAndroidController74.apk"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController74.apk"
         }
       ],
       "extraction_policy": "all-sections"
