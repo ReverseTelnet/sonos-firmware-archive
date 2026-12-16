@@ -229534,9 +229534,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/fenway.upd": {
-        "checked_at": "2026-12-16T06:38:59.716692+00:00",
+        "checked_at": "2026-12-16T16:44:23.119422+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-16T12:38:59.716692+00:00",
+        "next_attempt_at": "2026-12-16T22:44:23.119422+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": 8,
@@ -229551,7 +229551,7 @@
           "resolved_url": "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/fenway.upd",
           "etag": null,
           "last_modified": null,
-          "attempt_sequence": 49504
+          "attempt_sequence": 52850
         },
         "revision": {
           "version": "unknown",
@@ -229564,9 +229564,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/fillmore.upd": {
-        "checked_at": "2026-12-16T06:39:00.966907+00:00",
+        "checked_at": "2026-12-16T16:44:25.235198+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-16T12:39:00.966907+00:00",
+        "next_attempt_at": "2026-12-16T22:44:25.235198+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": 12,
@@ -229581,7 +229581,7 @@
           "resolved_url": "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/fillmore.upd",
           "etag": null,
           "last_modified": null,
-          "attempt_sequence": 49505
+          "attempt_sequence": 52851
         },
         "revision": {
           "version": "unknown",
@@ -242468,9 +242468,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/connectx.upd": {
-        "checked_at": "2026-12-16T06:42:06.876927+00:00",
+        "checked_at": "2026-12-16T16:48:42.988568+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-16T12:42:06.876927+00:00",
+        "next_attempt_at": "2026-12-16T22:48:42.988568+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": 17,
@@ -242485,7 +242485,7 @@
           "resolved_url": "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/connectx.upd",
           "etag": null,
           "last_modified": null,
-          "attempt_sequence": 49949
+          "attempt_sequence": 53295
         },
         "revision": {
           "version": "unknown",
@@ -250437,6 +250437,35 @@
         "sha256": "5f84cffa631ad40133e8c7ab58cbd7c2fd4df93352ad8668e9c5b86a0237163d",
         "package_id": "SonosAndroidController74.apk",
         "status": "preserved"
+      },
+      "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk": {
+        "checked_at": "2026-12-16T16:22:30.723870+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:22:30.723870+00:00",
+        "candidate": {
+          "url": "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk",
+          "filename": "Sonos_92.01.7.apk",
+          "version": "unknown",
+          "package_model": null,
+          "source": "archive-observation:data/apps/mobile-archive.json",
+          "advertised_by": null,
+          "available": true,
+          "http_status": 200,
+          "bytes": 262852911,
+          "resolved_url": "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk",
+          "etag": "\"fb9dd9111dc6dc63e56aa707daf33289-32\"",
+          "last_modified": null,
+          "attempt_sequence": 50214
+        },
+        "revision": {
+          "version": "unknown",
+          "bytes": 262852911,
+          "etag": "\"fb9dd9111dc6dc63e56aa707daf33289-32\"",
+          "http_status": 200
+        },
+        "sha256": "b041b7f3fa5e88b2937bcdc635d8306972fc62b7486524706b1d626a33c31a6e",
+        "package_id": "Sonos_92.01.7.apk",
+        "status": "preserved"
       }
     }
   },
@@ -250445,6 +250474,6 @@
     "ReverseTelnet/sonos-firmware-archive": {}
   },
   "unpublished_captures": [],
-  "updated": "2026-12-16T08:20:11.744011+00:00",
+  "updated": "2026-12-16T19:58:49.155113+00:00",
   "last_job_kind": "source"
 }
