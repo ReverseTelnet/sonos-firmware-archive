@@ -4,13 +4,13 @@
   "provider": "android-history",
   "status": "partial",
   "executed": true,
-  "started_at": "2026-12-16T16:00:03.714156+00:00",
+  "started_at": "2026-12-16T23:03:58.517281+00:00",
   "steps": [
     {
       "name": "sweep_android_store_history",
       "status": "partial",
       "exit_code": 0,
-      "output_tail": "archived com.sonos.acr2@92.01.7-release+20261209.fe0834b\narchived com.sonos.acr2@20261209.fe0834b\n",
+      "output_tail": "",
       "source_status": "partial"
     }
   ],
@@ -21,6 +21,6 @@
       "reason": "source reports incomplete work"
     }
   ],
-  "finished_at": "2026-12-16T16:02:03.137483+00:00",
-  "next_due": "2026-12-16T17:02:03.137483+00:00"
+  "finished_at": "2026-12-16T23:03:59.103186+00:00",
+  "next_due": "2026-12-17T00:03:59.103186+00:00"
 }
