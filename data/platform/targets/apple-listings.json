@@ -4,14 +4,14 @@
   "provider": "apple-listings",
   "status": "ok",
   "executed": true,
-  "started_at": "2026-12-16T04:20:28.635616+00:00",
+  "started_at": "2026-12-16T15:59:07.624333+00:00",
   "steps": [
     {
       "name": "check_new_apple_apps",
       "status": "ok",
       "exit_code": 0,
-      "output_tail": "Apple App Store: status=change-detected\n",
-      "source_status": "change-detected"
+      "output_tail": "Apple App Store: status=ok\n",
+      "source_status": "ok"
     },
     {
       "name": "store-apple-metadata",
@@ -22,6 +22,6 @@
   ],
   "errors": [],
   "pending": [],
-  "finished_at": "2026-12-16T04:20:29.230607+00:00",
-  "next_due": "2026-12-16T10:20:29.230607+00:00"
+  "finished_at": "2026-12-16T15:59:08.234651+00:00",
+  "next_due": "2026-12-16T21:59:08.234651+00:00"
 }
