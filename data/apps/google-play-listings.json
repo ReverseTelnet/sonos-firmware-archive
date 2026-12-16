@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-16T15:59:04.033156+00:00",
+  "checked": "2026-12-16T23:04:01.561639+00:00",
   "scope": "official-public-google-play-listing-metadata",
   "listings": [
     {
@@ -9,7 +9,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.sonos.acr2&hl=en_US&gl=US",
       "http_status": 200,
       "updated_on": "Dec 14, 2026",
-      "page_sha256": "a17faf54cbdfc98edcafdf072607cfacd76b077cd061bc4db3754fcf27357bea"
+      "page_sha256": "c951663fae055e59c0c700448d50bdbdd73312d4f1953b195aa4009ebea9feee"
     },
     {
       "package": "com.sonos.acr",
@@ -17,7 +17,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.sonos.acr&hl=en_US&gl=US",
       "http_status": 200,
       "updated_on": "Nov 12, 2026",
-      "page_sha256": "1276abce275cdd63769ac0735302a9186e9a4c5905d45c8bbe250081c4466110"
+      "page_sha256": "fd0cbc0d39b26b272e4a34c073ce3c23d4ca5919cf7e97a394a4378cb0406407"
     }
   ],
   "status": "ok",
