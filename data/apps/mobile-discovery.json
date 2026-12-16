@@ -2,7 +2,7 @@
   "status": "ok",
   "errors": [],
   "schema_version": 1,
-  "checked": "2026-12-16T04:20:30.008281+00:00",
+  "checked": "2026-12-16T15:59:08.723977+00:00",
   "current_only": false,
   "official_redirect": {
     "url": "https://www.sonos.com/redir/controller_software_android2",
@@ -13,7 +13,7 @@
   "wayback": {
     "provider": "shared-installer-history"
   },
-  "candidate_total": 68,
+  "candidate_total": 75,
   "available_live_total": 63,
   "candidates": [
     {
@@ -984,6 +984,97 @@
       "http_status": 200,
       "content_length": 262852911,
       "etag": "\"fb9dd9111dc6dc63e56aa707daf33289-32\""
+    },
+    {
+      "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "unknown",
+      "sources": [
+        "public-archive-index"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
+    },
+    {
+      "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "unknown",
+      "sources": [
+        "public-archive-index"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
+    },
+    {
+      "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-86171-v5.3-rposda-RC1/28.1-86171-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "unknown",
+      "sources": [
+        "public-archive-index"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
+    },
+    {
+      "url": "https://update-firmware.sonos.com/firmware/beta/28-1-85100-v5.3-avkojr-Beta1/28.1-85100-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "unknown",
+      "sources": [
+        "public-archive-index"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
+    },
+    {
+      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "unknown",
+      "sources": [
+        "public-archive-index"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
+    },
+    {
+      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85100-v5.3-hiifeb-Beta1/28.1-85100-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "unknown",
+      "sources": [
+        "public-archive-index"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
+    },
+    {
+      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "unknown",
+      "sources": [
+        "public-archive-index"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
     },
     {
       "url": "https://update-stage.sonos.com/firmware/swgen/2/latest/70.1-12345-1-11-arm64-v8a.apk",

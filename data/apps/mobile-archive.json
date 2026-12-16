@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16T05:31:42.269592+00:00",
+  "updated": "2026-12-16T16:11:07.261899+00:00",
   "discovery": "data/apps/mobile-history-index.json",
-  "artifact_total": 106,
-  "gap_total": 76,
+  "artifact_total": 110,
+  "gap_total": 63,
   "gaps": [
     {
       "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
@@ -23,7 +23,7 @@
       "wayback_timestamp": "20141122210125",
       "wayback_digest": "ETNDRJJBRIYOAZGPH5PLRYUFUX6FSR62",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:54.159190+00:00"
+      "checked_at": "2026-12-16T16:07:41.063515+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
@@ -42,28 +42,8 @@
       },
       "wayback_timestamp": "20141223102946",
       "wayback_digest": "ETNDRJJBRIYOAZGPH5PLRYUFUX6FSR62",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:54.310879+00:00"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
-      "family": "s2",
-      "platform": "fireos-android-apk",
-      "version": "unknown",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:55e76d0b787a30c4909e41fb063776b84ee7f9b53e8dc09217a5408ddb1290a4",
-      "archive_capture": {
-        "timestamp": "20150124023437",
-        "digest": "ETNDRJJBRIYOAZGPH5PLRYUFUX6FSR62",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk"
-      },
-      "wayback_timestamp": "20150124023437",
-      "wayback_digest": "ETNDRJJBRIYOAZGPH5PLRYUFUX6FSR62",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:54.392761+00:00"
+      "reason": "replay selected another capture or rewriting mode",
+      "checked_at": "2026-12-16T16:08:00.617484+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
@@ -83,47 +63,7 @@
       "wayback_timestamp": "20141204010818",
       "wayback_digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:54.473159+00:00"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
-      "family": "s2",
-      "platform": "fireos-android-apk",
-      "version": "unknown",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:f9568ce884cabcde761e7efd5846404d30362b98e068c4e1f19c7620538558a2",
-      "archive_capture": {
-        "timestamp": "20150103095030",
-        "digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk"
-      },
-      "wayback_timestamp": "20150103095030",
-      "wayback_digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:54.619701+00:00"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
-      "family": "s2",
-      "platform": "fireos-android-apk",
-      "version": "unknown",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:04a7488ffe163bd49b737b0b2fd014afd85dca940c748fd77b9154b48cb920a6",
-      "archive_capture": {
-        "timestamp": "20150203010812",
-        "digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk"
-      },
-      "wayback_timestamp": "20150203010812",
-      "wayback_digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E",
-      "reason": "<urlopen error [Errno 110] Connection timed out>",
-      "checked_at": "2026-12-16T05:20:07.195472+00:00"
+      "checked_at": "2026-12-16T16:09:01.924730+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-86171-v5.3-rposda-RC1/28.1-86171-1-11.apk",
@@ -142,8 +82,8 @@
       },
       "wayback_timestamp": "20151119160312",
       "wayback_digest": "PUXYSAW4ED6XLUXDG2EZCEM5FW26IM4H",
-      "reason": "<urlopen error [Errno 104] Connection reset by peer>",
-      "checked_at": "2026-12-16T05:29:40.702863+00:00"
+      "reason": "<urlopen error [Errno 111] Connection refused>",
+      "checked_at": "2026-12-16T16:10:09.084837+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28-1-85100-v5.3-avkojr-Beta1/28.1-85100-1-11.apk",
@@ -163,27 +103,7 @@
       "wayback_timestamp": "20150130020905",
       "wayback_digest": "FDVBVV3SSMD3DXHXBVO5HILXBCOAMPYE",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:51.351688+00:00"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk",
-      "family": "s2",
-      "platform": "fireos-android-apk",
-      "version": "unknown",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:fea362b2cb014d07a4978d5b11f979570c3eaa40196088ac7f1b4936146cd8dd",
-      "archive_capture": {
-        "timestamp": "20141106152537",
-        "digest": "VXWR7F6RQAI227GRFMGRVD2RQE5B5AQQ",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk"
-      },
-      "wayback_timestamp": "20141106152537",
-      "wayback_digest": "VXWR7F6RQAI227GRFMGRVD2RQE5B5AQQ",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:51.503497+00:00"
+      "checked_at": "2026-12-16T16:00:23.779263+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk",
@@ -203,7 +123,7 @@
       "wayback_timestamp": "20141207021013",
       "wayback_digest": "VXWR7F6RQAI227GRFMGRVD2RQE5B5AQQ",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:51.661134+00:00"
+      "checked_at": "2026-12-16T16:01:20.212906+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85100-v5.3-hiifeb-Beta1/28.1-85100-1-11.apk",
@@ -223,47 +143,7 @@
       "wayback_timestamp": "20150123060759",
       "wayback_digest": "FDVBVV3SSMD3DXHXBVO5HILXBCOAMPYE",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:51.810477+00:00"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "family": "s2",
-      "platform": "fireos-android-apk",
-      "version": "unknown",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:005041deadc664f02360039f0811722bdfa9774a939d61520d1db5a6a3c49f06",
-      "archive_capture": {
-        "timestamp": "20150210081343",
-        "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
-      },
-      "wayback_timestamp": "20150210081343",
-      "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:51.889864+00:00"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "family": "s2",
-      "platform": "fireos-android-apk",
-      "version": "unknown",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:3161c1639bf5c90e7b0f22035459d4b081d1a9d146adad21b539ad1f182d9b94",
-      "archive_capture": {
-        "timestamp": "20150313062918",
-        "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
-      },
-      "wayback_timestamp": "20150313062918",
-      "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:51.970619+00:00"
+      "checked_at": "2026-12-16T16:01:44.305366+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
@@ -283,27 +163,7 @@
       "wayback_timestamp": "20150415051756",
       "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:52.050694+00:00"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "family": "s2",
-      "platform": "fireos-android-apk",
-      "version": "unknown",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:54296d44e7236f26b668f39e271ef94088ab187e513d152f6d8b96098efb6ff2",
-      "archive_capture": {
-        "timestamp": "20150416161009",
-        "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
-      },
-      "wayback_timestamp": "20150416161009",
-      "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:53.181641+00:00"
+      "checked_at": "2026-12-16T16:02:49.785922+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
@@ -323,7 +183,7 @@
       "wayback_timestamp": "20150519052526",
       "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:53.268487+00:00"
+      "checked_at": "2026-12-16T16:03:42.558421+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
@@ -343,47 +203,7 @@
       "wayback_timestamp": "20150619055609",
       "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:53.348413+00:00"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "family": "s2",
-      "platform": "fireos-android-apk",
-      "version": "unknown",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:a8a5cce7f3aecb749d29f829279afc17401daadaa81a6aec224f4da4ab57f750",
-      "archive_capture": {
-        "timestamp": "20150719214840",
-        "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
-      },
-      "wayback_timestamp": "20150719214840",
-      "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:53.441421+00:00"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "family": "s2",
-      "platform": "fireos-android-apk",
-      "version": "unknown",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:f9fc70c0fcb0a648e5d97cc4910026b9acd102fc2a41438ca0d1a3fe9893ed62",
-      "archive_capture": {
-        "timestamp": "20150821072317",
-        "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
-      },
-      "wayback_timestamp": "20150821072317",
-      "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:53.525334+00:00"
+      "checked_at": "2026-12-16T16:04:06.584618+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
@@ -403,7 +223,7 @@
       "wayback_timestamp": "20150921024405",
       "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:53.676354+00:00"
+      "checked_at": "2026-12-16T16:05:04.426623+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
@@ -423,27 +243,7 @@
       "wayback_timestamp": "20151117172210",
       "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:53.757389+00:00"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "family": "s2",
-      "platform": "fireos-android-apk",
-      "version": "unknown",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:aa7f37dea9cab13d8119ca3cd3117cd05127c6f6160de280cb657cfa2f9c7e98",
-      "archive_capture": {
-        "timestamp": "20160322051455",
-        "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
-      },
-      "wayback_timestamp": "20160322051455",
-      "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:53.838459+00:00"
+      "checked_at": "2026-12-16T16:05:28.453039+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
@@ -463,47 +263,7 @@
       "wayback_timestamp": "20160422031544",
       "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:53.918283+00:00"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "family": "s2",
-      "platform": "fireos-android-apk",
-      "version": "unknown",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:863a166be386fd4dfc1c83961b6e781627951ca06bd6e21f7e242f56dc89c64a",
-      "archive_capture": {
-        "timestamp": "20160524001114",
-        "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
-      },
-      "wayback_timestamp": "20160524001114",
-      "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:54.000177+00:00"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "family": "s2",
-      "platform": "fireos-android-apk",
-      "version": "unknown",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:9e745bae9f9b93080863c0f9b3d4253b64c28669142c8244903723d0257a3b6f",
-      "archive_capture": {
-        "timestamp": "20160525113731",
-        "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
-      },
-      "wayback_timestamp": "20160525113731",
-      "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-16T05:17:54.078787+00:00"
+      "checked_at": "2026-12-16T16:06:28.921472+00:00"
     },
     {
       "url": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController512.apk",
@@ -518,8 +278,8 @@
       "http_status": 200,
       "content_length": 8847654,
       "etag": "\"1079a96d195e1f6e5181eca9f962363e-2\"",
-      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-rkncxpap/sonos-app-archive-anrzqci6/tmpzip16ff9/SonosAndroidController512.apk']' returned non-zero exit status 1.",
-      "checked_at": "2026-12-16T04:35:54.675659+00:00"
+      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-j6usalvk/sonos-app-archive-8ynkdv59/tmp_86qn_ky/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+      "checked_at": "2026-12-16T15:59:53.840076+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1201.apk",
@@ -583,7 +343,7 @@
         "length": "1045173"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:20:30.837963+00:00"
+      "checked_at": "2026-12-16T15:59:09.391471+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1221.apk",
@@ -625,7 +385,7 @@
         "length": "1045320"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:20:31.049518+00:00"
+      "checked_at": "2026-12-16T15:59:09.595996+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1303.apk",
@@ -667,7 +427,7 @@
         "length": "1043580"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:20:31.373288+00:00"
+      "checked_at": "2026-12-16T15:59:09.806329+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1305.apk",
@@ -709,7 +469,7 @@
         "length": "1043573"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:20:31.593551+00:00"
+      "checked_at": "2026-12-16T15:59:09.977230+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
@@ -771,7 +531,7 @@
         "length": "1043131"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:49.047601+00:00"
+      "checked_at": "2026-12-16T15:59:46.367022+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
@@ -793,7 +553,7 @@
         "length": "1043134"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:49.258451+00:00"
+      "checked_at": "2026-12-16T15:59:46.701751+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1322.apk",
@@ -835,7 +595,7 @@
         "length": "1043130"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:49.440686+00:00"
+      "checked_at": "2026-12-16T15:59:47.358260+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1332.apk",
@@ -877,7 +637,7 @@
         "length": "1042893"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:49.895145+00:00"
+      "checked_at": "2026-12-16T15:59:47.817833+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController134.apk",
@@ -919,7 +679,7 @@
         "length": "1033540"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:50.155449+00:00"
+      "checked_at": "2026-12-16T15:59:48.253105+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
@@ -981,7 +741,7 @@
         "length": "1033540"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:50.381761+00:00"
+      "checked_at": "2026-12-16T15:59:48.559752+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
@@ -1003,7 +763,7 @@
         "length": "1033541"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:50.652082+00:00"
+      "checked_at": "2026-12-16T15:59:48.817656+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1461.apk",
@@ -1045,7 +805,7 @@
         "length": "1043533"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:50.936222+00:00"
+      "checked_at": "2026-12-16T15:59:49.138096+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/fgiespzv/Sonos_70.4-36090_32bit.apk",
@@ -1087,7 +847,7 @@
         "length": "1044678"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:51.168780+00:00"
+      "checked_at": "2026-12-16T15:59:49.442466+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/flfowmpo/Sonos_69.1-31120_32bit.apk",
@@ -1129,7 +889,7 @@
         "length": "1043498"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:51.369569+00:00"
+      "checked_at": "2026-12-16T15:59:49.727888+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
@@ -1211,7 +971,7 @@
         "length": "1043509"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:51.577324+00:00"
+      "checked_at": "2026-12-16T15:59:50.028721+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
@@ -1233,7 +993,7 @@
         "length": "1043519"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:51.798611+00:00"
+      "checked_at": "2026-12-16T15:59:50.373503+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
@@ -1255,7 +1015,7 @@
         "length": "1043514"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:51.991363+00:00"
+      "checked_at": "2026-12-16T15:59:51.134312+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/vgnciqkn/Sonos_72.2-39150_32bit.apk",
@@ -1297,7 +1057,7 @@
         "length": "1044517"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:52.208197+00:00"
+      "checked_at": "2026-12-16T15:59:51.439846+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/wfdshdmg/Sonos_76.2-46300_32bit.apk",
@@ -1339,7 +1099,7 @@
         "length": "1044461"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:52.417480+00:00"
+      "checked_at": "2026-12-16T15:59:51.778693+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
@@ -1421,7 +1181,7 @@
         "length": "1044668"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:52.734723+00:00"
+      "checked_at": "2026-12-16T15:59:52.048601+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
@@ -1443,7 +1203,7 @@
         "length": "1044669"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:53.014718+00:00"
+      "checked_at": "2026-12-16T15:59:52.352211+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
@@ -1465,7 +1225,7 @@
         "length": "1044671"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:53.301485+00:00"
+      "checked_at": "2026-12-16T15:59:52.675032+00:00"
     },
     {
       "url": "https://update.sonos.com/software/android/acr/SonosAndroidController104.apk",
@@ -1479,13 +1239,13 @@
       "archive_capture": {
         "timestamp": "20190917234101",
         "digest": "Y4V63J24FL3AIIHRMIE3FPIVGU7P6FP5",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+        "index_url": "https://web.archive.org/cdx/search/cdx?url=update.sonos.com%2Fsoftware%2Fandroid%2Facr%2FSonosAndroidController104.apk&matchType=exact&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
         "original_url": "https://update.sonos.com/software/android/acr/SonosAndroidController104.apk"
       },
       "wayback_timestamp": "20190917234101",
       "wayback_digest": "Y4V63J24FL3AIIHRMIE3FPIVGU7P6FP5",
       "reason": "Wayback capture is truncated: saved response is shorter than the original crawler length",
-      "checked_at": "2026-12-16T04:31:19.780704+00:00"
+      "checked_at": "2026-12-16T15:59:16.159331+00:00"
     },
     {
       "url": "https://update.sonos.com/software/android/acr/SonosAndroidController104.apk",
@@ -1507,7 +1267,7 @@
         "length": "1046402"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-16T04:35:53.543436+00:00"
+      "checked_at": "2026-12-16T15:59:52.969468+00:00"
     },
     {
       "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
@@ -1526,8 +1286,8 @@
       },
       "wayback_timestamp": "20141030162531",
       "wayback_digest": "SWCNWHGVG5K2PNHSQNWTRLEFBB5GWH4E",
-      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-rkncxpap/sonos-app-archive-anrzqci6/tmpv8_xqohy/SonosAndroidController512.apk']' returned non-zero exit status 1.",
-      "checked_at": "2026-12-16T04:31:39.752466+00:00"
+      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-j6usalvk/sonos-app-archive-8ynkdv59/tmpfgsoaf21/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+      "checked_at": "2026-12-16T15:59:29.643295+00:00"
     },
     {
       "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
@@ -1543,28 +1303,8 @@
       "http_status": 200,
       "content_length": 8847654,
       "etag": "\"1079a96d195e1f6e5181eca9f962363e-2\"",
-      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-rkncxpap/sonos-app-archive-anrzqci6/tmp91p_2zis/SonosAndroidController512.apk']' returned non-zero exit status 1.",
-      "checked_at": "2026-12-16T04:35:48.802188+00:00"
-    },
-    {
-      "url": "https://update.sonos.com/software/android/acr/SonosAndroidController52.apk",
-      "family": "legacy",
-      "platform": "fireos-android-apk",
-      "version": "52",
-      "sources": [
-        "public-archive-index"
-      ],
-      "acquisition_id": "wayback:e13b69e94a8cab500841650ec3dbee13ff6831b65de9b084ec275912ae4e3f0e",
-      "archive_capture": {
-        "timestamp": "20141231194432",
-        "digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E",
-        "index_url": "https://web.archive.org/cdx/search/cdx?url=update.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
-        "original_url": "http://update.sonos.com:80/software/android/acr/SonosAndroidController52.apk"
-      },
-      "wayback_timestamp": "20141231194432",
-      "wayback_digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E",
-      "reason": "<urlopen error [Errno 110] Connection timed out>",
-      "checked_at": "2026-12-16T04:33:54.203455+00:00"
+      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-j6usalvk/sonos-app-archive-8ynkdv59/tmpkemtihow/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+      "checked_at": "2026-12-16T15:59:46.006446+00:00"
     }
   ],
   "artifacts": [
@@ -3306,7 +3046,7 @@
       "release_asset": "SonosAndroidController52--35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09.apk",
       "acquired_at": "2026-12-15T08:50:08.672822+00:00",
       "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-fireos-legacy/SonosAndroidController52--35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09.apk",
-      "fetched_from": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController52.apk",
+      "fetched_from": "https://web.archive.org/web/20141231194432id_/http://update.sonos.com:80/software/android/acr/SonosAndroidController52.apk",
       "versions": [
         "52"
       ],
@@ -3337,6 +3077,24 @@
           "http_status": 200,
           "content_length": 7113665,
           "etag": "\"d9f2ce8ad282b8d62bc6631bd566e274\""
+        },
+        {
+          "url": "https://update.sonos.com/software/android/acr/SonosAndroidController52.apk",
+          "family": "legacy",
+          "platform": "fireos-android-apk",
+          "version": "52",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:e13b69e94a8cab500841650ec3dbee13ff6831b65de9b084ec275912ae4e3f0e",
+          "archive_capture": {
+            "timestamp": "20141231194432",
+            "digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update.sonos.com:80/software/android/acr/SonosAndroidController52.apk"
+          },
+          "wayback_timestamp": "20141231194432",
+          "wayback_digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E"
         }
       ],
       "verification": {
@@ -9033,6 +8791,197 @@
       "family": "s2",
       "platform": "fireos-android-apk",
       "version": "unknown",
+      "wayback_timestamp": "20150210081343",
+      "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
+      "original_filename": "28.1-85280-1-11.apk",
+      "bytes": 7563978,
+      "sha256": "08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617",
+      "source_urls": [
+        "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
+      ],
+      "sources": [
+        "public-archive-index"
+      ],
+      "release_tag": "apps-fireos-s2",
+      "release_asset": "28.1-85280-1-11--08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617.apk",
+      "acquired_at": "2026-12-16T16:01:56.553888+00:00",
+      "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-fireos-s2/28.1-85280-1-11--08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617.apk",
+      "fetched_from": "https://web.archive.org/web/20160525113731id_/http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+      "versions": [
+        "unknown"
+      ],
+      "acquisitions": [
+        {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:005041deadc664f02360039f0811722bdfa9774a939d61520d1db5a6a3c49f06",
+          "archive_capture": {
+            "timestamp": "20150210081343",
+            "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
+          },
+          "wayback_timestamp": "20150210081343",
+          "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:3161c1639bf5c90e7b0f22035459d4b081d1a9d146adad21b539ad1f182d9b94",
+          "archive_capture": {
+            "timestamp": "20150313062918",
+            "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
+          },
+          "wayback_timestamp": "20150313062918",
+          "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:54296d44e7236f26b668f39e271ef94088ab187e513d152f6d8b96098efb6ff2",
+          "archive_capture": {
+            "timestamp": "20150416161009",
+            "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
+          },
+          "wayback_timestamp": "20150416161009",
+          "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:a8a5cce7f3aecb749d29f829279afc17401daadaa81a6aec224f4da4ab57f750",
+          "archive_capture": {
+            "timestamp": "20150719214840",
+            "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
+          },
+          "wayback_timestamp": "20150719214840",
+          "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:f9fc70c0fcb0a648e5d97cc4910026b9acd102fc2a41438ca0d1a3fe9893ed62",
+          "archive_capture": {
+            "timestamp": "20150821072317",
+            "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
+          },
+          "wayback_timestamp": "20150821072317",
+          "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:aa7f37dea9cab13d8119ca3cd3117cd05127c6f6160de280cb657cfa2f9c7e98",
+          "archive_capture": {
+            "timestamp": "20160322051455",
+            "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
+          },
+          "wayback_timestamp": "20160322051455",
+          "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:863a166be386fd4dfc1c83961b6e781627951ca06bd6e21f7e242f56dc89c64a",
+          "archive_capture": {
+            "timestamp": "20160524001114",
+            "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
+          },
+          "wayback_timestamp": "20160524001114",
+          "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:9e745bae9f9b93080863c0f9b3d4253b64c28669142c8244903723d0257a3b6f",
+          "archive_capture": {
+            "timestamp": "20160525113731",
+            "digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk"
+          },
+          "wayback_timestamp": "20160525113731",
+          "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
+        }
+      ],
+      "verification": {
+        "verified": true,
+        "signer_sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+        "signer_subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+        "signers": [
+          {
+            "sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+            "subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+          }
+        ],
+        "schemes": [
+          "v1"
+        ],
+        "package": "com.sonos.acr",
+        "version_code": "28185280",
+        "version_name": "5.3",
+        "split": null,
+        "advertised_version": "unknown",
+        "matches_store_signer": true
+      },
+      "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
+    },
+    {
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "unknown",
       "wayback_timestamp": "20150221193936",
       "wayback_digest": "PUXYSAW4ED6XLUXDG2EZCEM5FW26IM4H",
       "original_filename": "28.1-86171-1-11.apk",
@@ -9322,6 +9271,219 @@
         "package": "com.sonos.acr",
         "version_code": "28186171",
         "version_name": "5.3",
+        "split": null,
+        "advertised_version": "unknown",
+        "matches_store_signer": true
+      },
+      "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
+    },
+    {
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "unknown",
+      "wayback_timestamp": "20150103095030",
+      "wayback_digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E",
+      "original_filename": "28.1-83050-1-11.apk",
+      "bytes": 7113665,
+      "sha256": "35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09",
+      "source_urls": [
+        "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk"
+      ],
+      "sources": [
+        "public-archive-index"
+      ],
+      "release_tag": "apps-fireos-s2",
+      "release_asset": "28.1-83050-1-11--35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09.apk",
+      "acquired_at": "2026-12-16T16:09:13.494705+00:00",
+      "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-fireos-s2/28.1-83050-1-11--35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09.apk",
+      "fetched_from": "https://web.archive.org/web/20150203010812id_/http://update-firmware.sonos.com:80/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
+      "versions": [
+        "unknown"
+      ],
+      "acquisitions": [
+        {
+          "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:f9568ce884cabcde761e7efd5846404d30362b98e068c4e1f19c7620538558a2",
+          "archive_capture": {
+            "timestamp": "20150103095030",
+            "digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk"
+          },
+          "wayback_timestamp": "20150103095030",
+          "wayback_digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E"
+        },
+        {
+          "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:04a7488ffe163bd49b737b0b2fd014afd85dca940c748fd77b9154b48cb920a6",
+          "archive_capture": {
+            "timestamp": "20150203010812",
+            "digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk"
+          },
+          "wayback_timestamp": "20150203010812",
+          "wayback_digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E"
+        }
+      ],
+      "verification": {
+        "verified": true,
+        "signer_sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+        "signer_subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+        "signers": [
+          {
+            "sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+            "subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+          }
+        ],
+        "schemes": [
+          "v1"
+        ],
+        "package": "com.sonos.acr",
+        "version_code": "28183050",
+        "version_name": "5.2",
+        "split": null,
+        "advertised_version": "unknown",
+        "matches_store_signer": true
+      },
+      "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
+    },
+    {
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "unknown",
+      "wayback_timestamp": "20141106152537",
+      "wayback_digest": "VXWR7F6RQAI227GRFMGRVD2RQE5B5AQQ",
+      "original_filename": "28.1-82291-1-11.apk",
+      "bytes": 7113821,
+      "sha256": "52da6cd8ed1602ff3af4f61d570b6d60703767d27976fd1a811f1fb211c902e8",
+      "source_urls": [
+        "https://update-firmware.sonos.com/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk"
+      ],
+      "sources": [
+        "public-archive-index"
+      ],
+      "release_tag": "apps-fireos-s2",
+      "release_asset": "28.1-82291-1-11--52da6cd8ed1602ff3af4f61d570b6d60703767d27976fd1a811f1fb211c902e8.apk",
+      "acquired_at": "2026-12-16T16:00:53.997657+00:00",
+      "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-fireos-s2/28.1-82291-1-11--52da6cd8ed1602ff3af4f61d570b6d60703767d27976fd1a811f1fb211c902e8.apk",
+      "fetched_from": "https://web.archive.org/web/20141106152537id_/http://update-firmware.sonos.com:80/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk",
+      "versions": [
+        "unknown"
+      ],
+      "acquisitions": [
+        {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:fea362b2cb014d07a4978d5b11f979570c3eaa40196088ac7f1b4936146cd8dd",
+          "archive_capture": {
+            "timestamp": "20141106152537",
+            "digest": "VXWR7F6RQAI227GRFMGRVD2RQE5B5AQQ",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk"
+          },
+          "wayback_timestamp": "20141106152537",
+          "wayback_digest": "VXWR7F6RQAI227GRFMGRVD2RQE5B5AQQ"
+        }
+      ],
+      "verification": {
+        "verified": true,
+        "signer_sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+        "signer_subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+        "signers": [
+          {
+            "sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+            "subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+          }
+        ],
+        "schemes": [
+          "v1"
+        ],
+        "package": "com.sonos.acr",
+        "version_code": "28182291",
+        "version_name": "5.2",
+        "split": null,
+        "advertised_version": "unknown",
+        "matches_store_signer": true
+      },
+      "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
+    },
+    {
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "unknown",
+      "wayback_timestamp": "20150124023437",
+      "wayback_digest": "ETNDRJJBRIYOAZGPH5PLRYUFUX6FSR62",
+      "original_filename": "28.1-83040-1-11.apk",
+      "bytes": 7113660,
+      "sha256": "bb2c669084267a9401e8bff216166ffe8c122d70cd7c458ed50d0b50a257eb52",
+      "source_urls": [
+        "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk"
+      ],
+      "sources": [
+        "public-archive-index"
+      ],
+      "release_tag": "apps-fireos-s2",
+      "release_asset": "28.1-83040-1-11--bb2c669084267a9401e8bff216166ffe8c122d70cd7c458ed50d0b50a257eb52.apk",
+      "acquired_at": "2026-12-16T16:08:35.523364+00:00",
+      "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-fireos-s2/28.1-83040-1-11--bb2c669084267a9401e8bff216166ffe8c122d70cd7c458ed50d0b50a257eb52.apk",
+      "fetched_from": "https://web.archive.org/web/20150124023437id_/http://update-firmware.sonos.com:80/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
+      "versions": [
+        "unknown"
+      ],
+      "acquisitions": [
+        {
+          "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "acquisition_id": "wayback:55e76d0b787a30c4909e41fb063776b84ee7f9b53e8dc09217a5408ddb1290a4",
+          "archive_capture": {
+            "timestamp": "20150124023437",
+            "digest": "ETNDRJJBRIYOAZGPH5PLRYUFUX6FSR62",
+            "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
+            "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk"
+          },
+          "wayback_timestamp": "20150124023437",
+          "wayback_digest": "ETNDRJJBRIYOAZGPH5PLRYUFUX6FSR62"
+        }
+      ],
+      "verification": {
+        "verified": true,
+        "signer_sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+        "signer_subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US",
+        "signers": [
+          {
+            "sha256": "4f1cb188a01ef0f7c763bb2d4bd0cd52b52a830cc852bfc4e4191af83c4cd196",
+            "subject": "CN=Sonos Inc.,OU=Unknown,O=Sonos\\, Inc.,L=Santa Barbara,ST=CA,C=US"
+          }
+        ],
+        "schemes": [
+          "v1"
+        ],
+        "package": "com.sonos.acr",
+        "version_code": "28183040",
+        "version_name": "5.2",
         "split": null,
         "advertised_version": "unknown",
         "matches_store_signer": true
@@ -13153,9 +13315,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:710ae74846f122073119c3f1819d95685fd4e30107e2895f1c34ff0d46943851": {
-        "checked_at": "2026-12-16T04:20:30.837963+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-16T08:20:30.837963+00:00",
+        "checked_at": "2026-12-16T15:59:09.391471+00:00",
+        "consecutive_failures": 4,
+        "next_attempt_at": "2026-12-16T23:59:09.391471+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1206.apk",
           "family": "legacy",
@@ -13217,9 +13379,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:0a87f1282ffbffc01b6a59c7346109eeaac012a0f68e56345821ec9e66242b89": {
-        "checked_at": "2026-12-16T04:20:31.049518+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-16T08:20:31.049518+00:00",
+        "checked_at": "2026-12-16T15:59:09.595996+00:00",
+        "consecutive_failures": 4,
+        "next_attempt_at": "2026-12-16T23:59:09.595996+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1221.apk",
           "family": "legacy",
@@ -13281,9 +13443,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:be5e5bbf4eb766ade32e519f4c702ad7fce72d4947798f81a592f91925cad811": {
-        "checked_at": "2026-12-16T04:20:31.373288+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-16T08:20:31.373288+00:00",
+        "checked_at": "2026-12-16T15:59:09.806329+00:00",
+        "consecutive_failures": 4,
+        "next_attempt_at": "2026-12-16T23:59:09.806329+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1303.apk",
           "family": "legacy",
@@ -13345,9 +13507,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:b87630ef0710c51622c9ad9a0a581a4374203bf47041724a1bd1b606eacff3ef": {
-        "checked_at": "2026-12-16T04:20:31.593551+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-16T08:20:31.593551+00:00",
+        "checked_at": "2026-12-16T15:59:09.977230+00:00",
+        "consecutive_failures": 4,
+        "next_attempt_at": "2026-12-16T23:59:09.977230+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1305.apk",
           "family": "legacy",
@@ -13441,9 +13603,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:09ed6c24735535f425181c6442e6405a3c962bdb6e69284e9e2d1439f7c344d4": {
-        "checked_at": "2026-12-16T04:35:49.047601+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:49.047601+00:00",
+        "checked_at": "2026-12-16T15:59:46.367022+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:46.367022+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
           "family": "legacy",
@@ -13473,9 +13635,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:aa445f305224b240b8a466d2c3612983f385229c1d99b91a05aed0ad211675fe": {
-        "checked_at": "2026-12-16T04:35:49.258451+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:49.258451+00:00",
+        "checked_at": "2026-12-16T15:59:46.701751+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:46.701751+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
           "family": "legacy",
@@ -13537,9 +13699,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:b3eb579a665f1cf554d69dcab4f04944a3961c641fd6b50bc94a1730735ee45d": {
-        "checked_at": "2026-12-16T04:35:49.440686+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:49.440686+00:00",
+        "checked_at": "2026-12-16T15:59:47.358260+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:47.358260+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1322.apk",
           "family": "legacy",
@@ -13601,9 +13763,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:ff43870711a2be399e87e102b6ac79add71e9d855f099624678289f6733f189f": {
-        "checked_at": "2026-12-16T04:35:49.895145+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:49.895145+00:00",
+        "checked_at": "2026-12-16T15:59:47.817833+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:47.817833+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1332.apk",
           "family": "legacy",
@@ -13665,9 +13827,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:e430991a4c2fb5d4ccf6b8fdc18c2f89035794055b3e975b2f35fa3c371fccad": {
-        "checked_at": "2026-12-16T04:35:50.155449+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:50.155449+00:00",
+        "checked_at": "2026-12-16T15:59:48.253105+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:48.253105+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController134.apk",
           "family": "legacy",
@@ -13761,9 +13923,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:b65edb2340cfbb6fdecb69795bd56f85df8c46ef9659cdb78be0fb223f83249a": {
-        "checked_at": "2026-12-16T04:35:50.381761+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:50.381761+00:00",
+        "checked_at": "2026-12-16T15:59:48.559752+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:48.559752+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
           "family": "legacy",
@@ -13793,9 +13955,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:99a865ff2a4cc9e1d86e9d17db52a7458d1f8b910526c1233f669d08565ee076": {
-        "checked_at": "2026-12-16T04:35:50.652082+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:50.652082+00:00",
+        "checked_at": "2026-12-16T15:59:48.817656+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:48.817656+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
           "family": "legacy",
@@ -13857,9 +14019,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:474cbef84bc728fc005752bd4f06bb563a8c2bb8f953a8f7db852ff7f25e5463": {
-        "checked_at": "2026-12-16T04:35:50.936222+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:50.936222+00:00",
+        "checked_at": "2026-12-16T15:59:49.138096+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:49.138096+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1461.apk",
           "family": "legacy",
@@ -13921,9 +14083,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:7f4e6fab6d696ac3f321240cc81c9a6a8e327ebd7bfebaecbdbf349e17d3b22c": {
-        "checked_at": "2026-12-16T04:35:51.168780+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:51.168780+00:00",
+        "checked_at": "2026-12-16T15:59:49.442466+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:49.442466+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/fgiespzv/Sonos_70.4-36090_32bit.apk",
           "family": "s2",
@@ -13985,9 +14147,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:d3d4b9766abd01a751d96c80aa5c9575080f5e5a6fbe26548be5b72648727ffb": {
-        "checked_at": "2026-12-16T04:35:51.369569+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:51.369569+00:00",
+        "checked_at": "2026-12-16T15:59:49.727888+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:49.727888+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/flfowmpo/Sonos_69.1-31120_32bit.apk",
           "family": "s2",
@@ -14113,9 +14275,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:7c98425b7eb91abe0796b6b83b193c4ad0d50d527efe2b432a42ed12a3e4d408": {
-        "checked_at": "2026-12-16T04:35:51.577324+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:51.577324+00:00",
+        "checked_at": "2026-12-16T15:59:50.028721+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:50.028721+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
           "family": "s2",
@@ -14145,9 +14307,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:442e365e4c183c52aca2edeaa371c3830507d0e116724c48f6baa6eff16e70b0": {
-        "checked_at": "2026-12-16T04:35:51.798611+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:51.798611+00:00",
+        "checked_at": "2026-12-16T15:59:50.373503+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:50.373503+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
           "family": "s2",
@@ -14177,9 +14339,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:cbcf66b299eadef4c9d567016014b22b583cfe9e96910b151f92e8f2603d8743": {
-        "checked_at": "2026-12-16T04:35:51.991363+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:51.991363+00:00",
+        "checked_at": "2026-12-16T15:59:51.134312+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:51.134312+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
           "family": "s2",
@@ -14241,9 +14403,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:f54e92f05dd4e5df3a044d809841ebf042a765a8a171f0f70020d478991f5b6d": {
-        "checked_at": "2026-12-16T04:35:52.208197+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:52.208197+00:00",
+        "checked_at": "2026-12-16T15:59:51.439846+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:51.439846+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/vgnciqkn/Sonos_72.2-39150_32bit.apk",
           "family": "s2",
@@ -14305,9 +14467,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:96f1c9051c9aa927574a2b65b571a4b69448f56de97633764598d798433a86d0": {
-        "checked_at": "2026-12-16T04:35:52.417480+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:52.417480+00:00",
+        "checked_at": "2026-12-16T15:59:51.778693+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:51.778693+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/wfdshdmg/Sonos_76.2-46300_32bit.apk",
           "family": "s2",
@@ -14433,9 +14595,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:360d875e1a9d6bd43fdecf204152a2ca904957c264bf09105721cd20113fa3f6": {
-        "checked_at": "2026-12-16T04:35:52.734723+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:52.734723+00:00",
+        "checked_at": "2026-12-16T15:59:52.048601+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:52.048601+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
           "family": "s2",
@@ -14465,9 +14627,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:c04733b78ccd99ad04bc6facd73fc8243eacd6a3cc8266a1ad041ba0945f801d": {
-        "checked_at": "2026-12-16T04:35:53.014718+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:53.014718+00:00",
+        "checked_at": "2026-12-16T15:59:52.352211+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:52.352211+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
           "family": "s2",
@@ -14497,9 +14659,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:53aefb9c3e8629a0e7c0a0abf7a0f1cee818a0deabbcd14482d431e686c842d7": {
-        "checked_at": "2026-12-16T04:35:53.301485+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:53.301485+00:00",
+        "checked_at": "2026-12-16T15:59:52.675032+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:52.675032+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
           "family": "s2",
@@ -16906,9 +17068,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:5f674d8bc442ab4e216f0b60bf87e172876e4f907b2911ab224eb4236e883845": {
-        "checked_at": "2026-12-16T04:35:53.543436+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:53.543436+00:00",
+        "checked_at": "2026-12-16T15:59:52.969468+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:52.969468+00:00",
         "candidate": {
           "url": "https://update.sonos.com/software/android/acr/SonosAndroidController104.apk",
           "family": "legacy",
@@ -16969,9 +17131,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:cf5aca5b69682a0276d9a2b65ac75a9b86fdd0fa7c08411502e5d50172a61910": {
-        "checked_at": "2026-12-16T04:31:19.780704+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-16T08:31:19.780704+00:00",
+        "checked_at": "2026-12-16T15:59:16.159331+00:00",
+        "consecutive_failures": 4,
+        "next_attempt_at": "2026-12-16T23:59:16.159331+00:00",
         "candidate": {
           "url": "https://update.sonos.com/software/android/acr/SonosAndroidController104.apk",
           "family": "legacy",
@@ -17001,9 +17163,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:6d0eb2e383f7a0cecbcdf647bb76f1414d59a35152a5c76e07efcf739c74a4da": {
-        "checked_at": "2026-12-16T04:31:39.752466+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-16T08:31:39.752466+00:00",
+        "checked_at": "2026-12-16T15:59:29.643295+00:00",
+        "consecutive_failures": 4,
+        "next_attempt_at": "2026-12-16T23:59:29.643295+00:00",
         "candidate": {
           "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
           "family": "legacy",
@@ -17029,13 +17191,13 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-rkncxpap/sonos-app-archive-anrzqci6/tmpv8_xqohy/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-j6usalvk/sonos-app-archive-8ynkdv59/tmpfgsoaf21/SonosAndroidController512.apk']' returned non-zero exit status 1.",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:e13b69e94a8cab500841650ec3dbee13ff6831b65de9b084ec275912ae4e3f0e": {
-        "checked_at": "2026-12-16T04:33:54.203455+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-16T08:33:54.203455+00:00",
+        "checked_at": "2026-12-16T15:59:45.112516+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T15:59:45.112516+00:00",
         "candidate": {
           "url": "https://update.sonos.com/software/android/acr/SonosAndroidController52.apk",
           "family": "legacy",
@@ -17059,9 +17221,10 @@
           "wayback_timestamp": "20141231194432",
           "wayback_digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 110] Connection timed out>",
+        "status": "preserved",
+        "sha256": "35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09",
+        "fetched_from": "https://web.archive.org/web/20141231194432id_/http://update.sonos.com:80/software/android/acr/SonosAndroidController52.apk",
+        "release_asset": "SonosAndroidController52--35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:cc1ccbfc234d67df5d4ae8a1fce37b2b83dcd658aa4d95d30fa988c05909ee76": {
@@ -17227,9 +17390,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk": {
-        "checked_at": "2026-12-16T04:35:48.802188+00:00",
-        "consecutive_failures": 2,
-        "next_attempt_at": "2026-12-16T06:35:48.802188+00:00",
+        "checked_at": "2026-12-16T15:59:46.006446+00:00",
+        "consecutive_failures": 3,
+        "next_attempt_at": "2026-12-16T19:59:46.006446+00:00",
         "candidate": {
           "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
           "family": "legacy",
@@ -17253,7 +17416,7 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-rkncxpap/sonos-app-archive-anrzqci6/tmp91p_2zis/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-j6usalvk/sonos-app-archive-8ynkdv59/tmpkemtihow/SonosAndroidController512.apk']' returned non-zero exit status 1.",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update.sonos.com/software/android/acr/SonosAndroidController52.apk": {
@@ -17381,9 +17544,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController512.apk": {
-        "checked_at": "2026-12-16T04:35:54.675659+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T05:35:54.675659+00:00",
+        "checked_at": "2026-12-16T15:59:53.840076+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T17:59:53.840076+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController512.apk",
           "family": "legacy",
@@ -17406,7 +17569,7 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-rkncxpap/sonos-app-archive-anrzqci6/tmpzip16ff9/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-j6usalvk/sonos-app-archive-8ynkdv59/tmp_86qn_ky/SonosAndroidController512.apk']' returned non-zero exit status 1.",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController52.apk": {
@@ -17530,9 +17693,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk": {
-        "checked_at": "2026-12-16T04:36:25.764450+00:00",
+        "checked_at": "2026-12-16T16:00:00.090630+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-16T10:36:25.764450+00:00",
+        "next_attempt_at": "2026-12-16T22:00:00.090630+00:00",
         "candidate": {
           "family": "s2",
           "platform": "fireos-android-apk",
@@ -17560,9 +17723,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:f9b385d82c04113ab5165d40f3ac54909d0fc83a424a9e5bfe165c79561efbb5": {
-        "checked_at": "2026-12-16T05:17:51.351688+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:51.351688+00:00",
+        "checked_at": "2026-12-16T16:00:23.779263+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:00:23.779263+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28-1-85100-v5.3-avkojr-Beta1/28.1-85100-1-11.apk",
           "family": "s2",
@@ -17592,9 +17755,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:fea362b2cb014d07a4978d5b11f979570c3eaa40196088ac7f1b4936146cd8dd": {
-        "checked_at": "2026-12-16T05:17:51.503497+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:51.503497+00:00",
+        "checked_at": "2026-12-16T16:00:56.360225+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:00:56.360225+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk",
           "family": "s2",
@@ -17618,15 +17781,16 @@
           "wayback_timestamp": "20141106152537",
           "wayback_digest": "VXWR7F6RQAI227GRFMGRVD2RQE5B5AQQ"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "status": "preserved",
+        "sha256": "52da6cd8ed1602ff3af4f61d570b6d60703767d27976fd1a811f1fb211c902e8",
+        "fetched_from": "https://web.archive.org/web/20141106152537id_/http://update-firmware.sonos.com:80/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk",
+        "release_asset": "28.1-82291-1-11--52da6cd8ed1602ff3af4f61d570b6d60703767d27976fd1a811f1fb211c902e8.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:7fd9401ce413d56606343a1625f04435d5d4a575dbdcb094fdba4d771205f4f0": {
-        "checked_at": "2026-12-16T05:17:51.661134+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:51.661134+00:00",
+        "checked_at": "2026-12-16T16:01:20.212906+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:01:20.212906+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk",
           "family": "s2",
@@ -17656,9 +17820,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:79eedc3203bb51938a43f96ad95e4f292fbafeaf1976986d39741be4788fdd49": {
-        "checked_at": "2026-12-16T05:17:51.810477+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:51.810477+00:00",
+        "checked_at": "2026-12-16T16:01:44.305366+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:01:44.305366+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85100-v5.3-hiifeb-Beta1/28.1-85100-1-11.apk",
           "family": "s2",
@@ -17688,9 +17852,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:005041deadc664f02360039f0811722bdfa9774a939d61520d1db5a6a3c49f06": {
-        "checked_at": "2026-12-16T05:17:51.889864+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:51.889864+00:00",
+        "checked_at": "2026-12-16T16:01:58.799490+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:01:58.799490+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -17714,15 +17878,16 @@
           "wayback_timestamp": "20150210081343",
           "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "status": "preserved",
+        "sha256": "08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617",
+        "fetched_from": "https://web.archive.org/web/20150210081343id_/http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+        "release_asset": "28.1-85280-1-11--08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:3161c1639bf5c90e7b0f22035459d4b081d1a9d146adad21b539ad1f182d9b94": {
-        "checked_at": "2026-12-16T05:17:51.970619+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:51.970619+00:00",
+        "checked_at": "2026-12-16T16:02:09.733474+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:02:09.733474+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -17746,15 +17911,16 @@
           "wayback_timestamp": "20150313062918",
           "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "status": "preserved",
+        "sha256": "08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617",
+        "fetched_from": "https://web.archive.org/web/20150313062918id_/http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+        "release_asset": "28.1-85280-1-11--08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:dae67f8e7efdb0c37eaf38c4eef18fe67c95139e10e5608fe8fc486b6db319ef": {
-        "checked_at": "2026-12-16T05:17:52.050694+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:52.050694+00:00",
+        "checked_at": "2026-12-16T16:02:49.785922+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:02:49.785922+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -17784,9 +17950,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:54296d44e7236f26b668f39e271ef94088ab187e513d152f6d8b96098efb6ff2": {
-        "checked_at": "2026-12-16T05:17:53.181641+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:53.181641+00:00",
+        "checked_at": "2026-12-16T16:03:18.826797+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:03:18.826797+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -17810,15 +17976,16 @@
           "wayback_timestamp": "20150416161009",
           "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "status": "preserved",
+        "sha256": "08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617",
+        "fetched_from": "https://web.archive.org/web/20150416161009id_/http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+        "release_asset": "28.1-85280-1-11--08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:ba2795ebb52a740fd500d24982f24e77b7e44bf7387210bf15e3b4e6b3e28271": {
-        "checked_at": "2026-12-16T05:17:53.268487+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:53.268487+00:00",
+        "checked_at": "2026-12-16T16:03:42.558421+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:03:42.558421+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -17848,9 +18015,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:ceeb9510dfb62429eee497fd6893a89ba89322fd4d6450c8dd08dfd96bf59ff3": {
-        "checked_at": "2026-12-16T05:17:53.348413+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:53.348413+00:00",
+        "checked_at": "2026-12-16T16:04:06.584618+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:04:06.584618+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -17880,9 +18047,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:a8a5cce7f3aecb749d29f829279afc17401daadaa81a6aec224f4da4ab57f750": {
-        "checked_at": "2026-12-16T05:17:53.441421+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:53.441421+00:00",
+        "checked_at": "2026-12-16T16:04:25.855331+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:04:25.855331+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -17906,15 +18073,16 @@
           "wayback_timestamp": "20150719214840",
           "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "status": "preserved",
+        "sha256": "08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617",
+        "fetched_from": "https://web.archive.org/web/20150719214840id_/http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+        "release_asset": "28.1-85280-1-11--08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:f9fc70c0fcb0a648e5d97cc4910026b9acd102fc2a41438ca0d1a3fe9893ed62": {
-        "checked_at": "2026-12-16T05:17:53.525334+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:53.525334+00:00",
+        "checked_at": "2026-12-16T16:04:40.575596+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:04:40.575596+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -17938,15 +18106,16 @@
           "wayback_timestamp": "20150821072317",
           "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "status": "preserved",
+        "sha256": "08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617",
+        "fetched_from": "https://web.archive.org/web/20150821072317id_/http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+        "release_asset": "28.1-85280-1-11--08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:56ddc89943cbcfc6b1e21dcd8fcce0eba736f45ae4233eae25d83cf435be0923": {
-        "checked_at": "2026-12-16T05:17:53.676354+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:53.676354+00:00",
+        "checked_at": "2026-12-16T16:05:04.426623+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:05:04.426623+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -17976,9 +18145,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:affc4baedfe85632c671aef45d237220d680a567b831e5c63733a64c920a05e0": {
-        "checked_at": "2026-12-16T05:17:53.757389+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:53.757389+00:00",
+        "checked_at": "2026-12-16T16:05:28.453039+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:05:28.453039+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -18008,9 +18177,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:aa7f37dea9cab13d8119ca3cd3117cd05127c6f6160de280cb657cfa2f9c7e98": {
-        "checked_at": "2026-12-16T05:17:53.838459+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:53.838459+00:00",
+        "checked_at": "2026-12-16T16:06:05.083630+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:06:05.083630+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -18034,15 +18203,16 @@
           "wayback_timestamp": "20160322051455",
           "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "status": "preserved",
+        "sha256": "08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617",
+        "fetched_from": "https://web.archive.org/web/20160322051455id_/http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+        "release_asset": "28.1-85280-1-11--08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:fe75a88a1d2879b86c42c90ef28a13a03e84226a9c705579d673f2257752b1e8": {
-        "checked_at": "2026-12-16T05:17:53.918283+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:53.918283+00:00",
+        "checked_at": "2026-12-16T16:06:28.921472+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:06:28.921472+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -18072,9 +18242,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:863a166be386fd4dfc1c83961b6e781627951ca06bd6e21f7e242f56dc89c64a": {
-        "checked_at": "2026-12-16T05:17:54.000177+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:54.000177+00:00",
+        "checked_at": "2026-12-16T16:06:46.478404+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:06:46.478404+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -18098,15 +18268,16 @@
           "wayback_timestamp": "20160524001114",
           "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "status": "preserved",
+        "sha256": "08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617",
+        "fetched_from": "https://web.archive.org/web/20160524001114id_/http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+        "release_asset": "28.1-85280-1-11--08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:9e745bae9f9b93080863c0f9b3d4253b64c28669142c8244903723d0257a3b6f": {
-        "checked_at": "2026-12-16T05:17:54.078787+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:54.078787+00:00",
+        "checked_at": "2026-12-16T16:07:17.197012+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:07:17.197012+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
           "family": "s2",
@@ -18130,15 +18301,16 @@
           "wayback_timestamp": "20160525113731",
           "wayback_digest": "X4XHI6Q4APAGYUNCEYE4LTRKKMVFWZ3K"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "status": "preserved",
+        "sha256": "08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617",
+        "fetched_from": "https://web.archive.org/web/20160525113731id_/http://update-firmware.sonos.com:80/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+        "release_asset": "28.1-85280-1-11--08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:ff40a6cb8eebe0d77b16b83db1bb25afd6b14de75e862021445d654bcac12b41": {
-        "checked_at": "2026-12-16T05:17:54.159190+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:54.159190+00:00",
+        "checked_at": "2026-12-16T16:07:41.063515+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:07:41.063515+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
           "family": "s2",
@@ -18168,9 +18340,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:d15c84ef6468d115c98670d2191eb9f161ffd896875325d9e7fff3e6e83cffd9": {
-        "checked_at": "2026-12-16T05:17:54.310879+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:54.310879+00:00",
+        "checked_at": "2026-12-16T16:08:00.617484+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:08:00.617484+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
           "family": "s2",
@@ -18196,13 +18368,13 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "error": "replay selected another capture or rewriting mode",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:55e76d0b787a30c4909e41fb063776b84ee7f9b53e8dc09217a5408ddb1290a4": {
-        "checked_at": "2026-12-16T05:17:54.392761+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:54.392761+00:00",
+        "checked_at": "2026-12-16T16:08:38.200222+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:08:38.200222+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
           "family": "s2",
@@ -18226,15 +18398,16 @@
           "wayback_timestamp": "20150124023437",
           "wayback_digest": "ETNDRJJBRIYOAZGPH5PLRYUFUX6FSR62"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "status": "preserved",
+        "sha256": "bb2c669084267a9401e8bff216166ffe8c122d70cd7c458ed50d0b50a257eb52",
+        "fetched_from": "https://web.archive.org/web/20150124023437id_/http://update-firmware.sonos.com:80/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
+        "release_asset": "28.1-83040-1-11--bb2c669084267a9401e8bff216166ffe8c122d70cd7c458ed50d0b50a257eb52.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:265e69a703e9e84dee536a3880fb5519e329d1671071620b12714f6aaaeccaf7": {
-        "checked_at": "2026-12-16T05:17:54.473159+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:54.473159+00:00",
+        "checked_at": "2026-12-16T16:09:01.924730+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:09:01.924730+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
           "family": "s2",
@@ -18264,9 +18437,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:f9568ce884cabcde761e7efd5846404d30362b98e068c4e1f19c7620538558a2": {
-        "checked_at": "2026-12-16T05:17:54.619701+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:17:54.619701+00:00",
+        "checked_at": "2026-12-16T16:09:16.709587+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:09:16.709587+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
           "family": "s2",
@@ -18290,15 +18463,16 @@
           "wayback_timestamp": "20150103095030",
           "wayback_digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "status": "preserved",
+        "sha256": "35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09",
+        "fetched_from": "https://web.archive.org/web/20150103095030id_/http://update-firmware.sonos.com:80/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
+        "release_asset": "28.1-83050-1-11--35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:04a7488ffe163bd49b737b0b2fd014afd85dca940c748fd77b9154b48cb920a6": {
-        "checked_at": "2026-12-16T05:20:07.195472+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:20:07.195472+00:00",
+        "checked_at": "2026-12-16T16:09:45.128224+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-23T16:09:45.128224+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
           "family": "s2",
@@ -18322,9 +18496,10 @@
           "wayback_timestamp": "20150203010812",
           "wayback_digest": "ITZB77ECSCTZMWYDLZWXUXY5VLEJAJ5E"
         },
-        "status": "failed",
-        "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 110] Connection timed out>",
+        "status": "preserved",
+        "sha256": "35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09",
+        "fetched_from": "https://web.archive.org/web/20150203010812id_/http://update-firmware.sonos.com:80/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
+        "release_asset": "28.1-83050-1-11--35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09.apk",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:cc7cfd4f390c587301d419e98e17bb1583f518e7adc87f0ee45d02858d52aa51": {
@@ -18625,9 +18800,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:c0fe3a5f493de9ac34caf9fa84732a245df297be7db831510d221fb10fc6da8e": {
-        "checked_at": "2026-12-16T05:29:40.702863+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-16T06:29:40.702863+00:00",
+        "checked_at": "2026-12-16T16:10:09.084837+00:00",
+        "consecutive_failures": 2,
+        "next_attempt_at": "2026-12-16T18:10:09.084837+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-86171-v5.3-rposda-RC1/28.1-86171-1-11.apk",
           "family": "s2",
@@ -18653,7 +18828,7 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 104] Connection reset by peer>",
+        "error": "<urlopen error [Errno 111] Connection refused>",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:298d4ac51a31adc8f484f6386aa7daee14e157d79f5fbface80420638e344356": {
@@ -18819,6 +18994,188 @@
         "sha256": "13f78fd49935fc28af91e1947389e487d44862c009991b34a6948da1aeb04551",
         "fetched_from": "https://web.archive.org/web/20160714101831id_/http://update-firmware.sonos.com:80/firmware/Gold/28.1-86171-v5.3-rposda-RC1/28.1-86171-1-11.apk",
         "release_asset": "28.1-86171-1-11--13f78fd49935fc28af91e1947389e487d44862c009991b34a6948da1aeb04551.apk",
+        "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
+      },
+      "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk": {
+        "checked_at": "2026-12-16T16:10:09.633373+00:00",
+        "consecutive_failures": 1,
+        "next_attempt_at": "2026-12-23T16:10:09.633373+00:00",
+        "candidate": {
+          "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "current": false,
+          "http_status": 404,
+          "content_length": null,
+          "etag": null
+        },
+        "revision": {
+          "version": "unknown",
+          "http_status": 404
+        },
+        "status": "not-found",
+        "failure_phase": "acquisition",
+        "http_status": 404,
+        "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
+      },
+      "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk": {
+        "checked_at": "2026-12-16T16:10:10.074702+00:00",
+        "consecutive_failures": 1,
+        "next_attempt_at": "2026-12-23T16:10:10.074702+00:00",
+        "candidate": {
+          "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "current": false,
+          "http_status": 404,
+          "content_length": null,
+          "etag": null
+        },
+        "revision": {
+          "version": "unknown",
+          "http_status": 404
+        },
+        "status": "not-found",
+        "failure_phase": "acquisition",
+        "http_status": 404,
+        "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
+      },
+      "https://update-firmware.sonos.com/firmware/Gold/28.1-86171-v5.3-rposda-RC1/28.1-86171-1-11.apk": {
+        "checked_at": "2026-12-16T16:10:10.563104+00:00",
+        "consecutive_failures": 1,
+        "next_attempt_at": "2026-12-23T16:10:10.563104+00:00",
+        "candidate": {
+          "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-86171-v5.3-rposda-RC1/28.1-86171-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "current": false,
+          "http_status": 404,
+          "content_length": null,
+          "etag": null
+        },
+        "revision": {
+          "version": "unknown",
+          "http_status": 404
+        },
+        "status": "not-found",
+        "failure_phase": "acquisition",
+        "http_status": 404,
+        "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
+      },
+      "https://update-firmware.sonos.com/firmware/beta/28-1-85100-v5.3-avkojr-Beta1/28.1-85100-1-11.apk": {
+        "checked_at": "2026-12-16T16:10:10.829678+00:00",
+        "consecutive_failures": 1,
+        "next_attempt_at": "2026-12-23T16:10:10.829678+00:00",
+        "candidate": {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28-1-85100-v5.3-avkojr-Beta1/28.1-85100-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "current": false,
+          "http_status": 404,
+          "content_length": null,
+          "etag": null
+        },
+        "revision": {
+          "version": "unknown",
+          "http_status": 404
+        },
+        "status": "not-found",
+        "failure_phase": "acquisition",
+        "http_status": 404,
+        "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
+      },
+      "https://update-firmware.sonos.com/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk": {
+        "checked_at": "2026-12-16T16:10:11.151213+00:00",
+        "consecutive_failures": 1,
+        "next_attempt_at": "2026-12-23T16:10:11.151213+00:00",
+        "candidate": {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "current": false,
+          "http_status": 404,
+          "content_length": null,
+          "etag": null
+        },
+        "revision": {
+          "version": "unknown",
+          "http_status": 404
+        },
+        "status": "not-found",
+        "failure_phase": "acquisition",
+        "http_status": 404,
+        "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
+      },
+      "https://update-firmware.sonos.com/firmware/beta/28.1-85100-v5.3-hiifeb-Beta1/28.1-85100-1-11.apk": {
+        "checked_at": "2026-12-16T16:10:11.517007+00:00",
+        "consecutive_failures": 1,
+        "next_attempt_at": "2026-12-23T16:10:11.517007+00:00",
+        "candidate": {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85100-v5.3-hiifeb-Beta1/28.1-85100-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "current": false,
+          "http_status": 404,
+          "content_length": null,
+          "etag": null
+        },
+        "revision": {
+          "version": "unknown",
+          "http_status": 404
+        },
+        "status": "not-found",
+        "failure_phase": "acquisition",
+        "http_status": 404,
+        "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
+      },
+      "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk": {
+        "checked_at": "2026-12-16T16:10:11.697041+00:00",
+        "consecutive_failures": 1,
+        "next_attempt_at": "2026-12-23T16:10:11.697041+00:00",
+        "candidate": {
+          "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+          "family": "s2",
+          "platform": "fireos-android-apk",
+          "version": "unknown",
+          "sources": [
+            "public-archive-index"
+          ],
+          "current": false,
+          "http_status": 404,
+          "content_length": null,
+          "etag": null
+        },
+        "revision": {
+          "version": "unknown",
+          "http_status": 404
+        },
+        "status": "not-found",
+        "failure_phase": "acquisition",
+        "http_status": 404,
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       }
     }
@@ -19081,31 +19438,21 @@
     },
     {
       "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
-      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-rkncxpap/sonos-app-archive-anrzqci6/tmpv8_xqohy/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-j6usalvk/sonos-app-archive-8ynkdv59/tmpfgsoaf21/SonosAndroidController512.apk']' returned non-zero exit status 1.",
       "acquisition_id": "wayback:6d0eb2e383f7a0cecbcdf647bb76f1414d59a35152a5c76e07efcf739c74a4da"
     },
     {
-      "url": "https://update.sonos.com/software/android/acr/SonosAndroidController52.apk",
-      "error": "<urlopen error [Errno 110] Connection timed out>",
-      "acquisition_id": "wayback:e13b69e94a8cab500841650ec3dbee13ff6831b65de9b084ec275912ae4e3f0e"
-    },
-    {
       "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
-      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-rkncxpap/sonos-app-archive-anrzqci6/tmp91p_2zis/SonosAndroidController512.apk']' returned non-zero exit status 1."
+      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-j6usalvk/sonos-app-archive-8ynkdv59/tmpkemtihow/SonosAndroidController512.apk']' returned non-zero exit status 1."
     },
     {
       "url": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController512.apk",
-      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-rkncxpap/sonos-app-archive-anrzqci6/tmpzip16ff9/SonosAndroidController512.apk']' returned non-zero exit status 1."
+      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-j6usalvk/sonos-app-archive-8ynkdv59/tmp_86qn_ky/SonosAndroidController512.apk']' returned non-zero exit status 1."
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28-1-85100-v5.3-avkojr-Beta1/28.1-85100-1-11.apk",
       "error": "<urlopen error [Errno 111] Connection refused>",
       "acquisition_id": "wayback:f9b385d82c04113ab5165d40f3ac54909d0fc83a424a9e5bfe165c79561efbb5"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "acquisition_id": "wayback:fea362b2cb014d07a4978d5b11f979570c3eaa40196088ac7f1b4936146cd8dd"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk",
@@ -19120,22 +19467,7 @@
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
       "error": "<urlopen error [Errno 111] Connection refused>",
-      "acquisition_id": "wayback:005041deadc664f02360039f0811722bdfa9774a939d61520d1db5a6a3c49f06"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "acquisition_id": "wayback:3161c1639bf5c90e7b0f22035459d4b081d1a9d146adad21b539ad1f182d9b94"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
       "acquisition_id": "wayback:dae67f8e7efdb0c37eaf38c4eef18fe67c95139e10e5608fe8fc486b6db319ef"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "acquisition_id": "wayback:54296d44e7236f26b668f39e271ef94088ab187e513d152f6d8b96098efb6ff2"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
@@ -19150,16 +19482,6 @@
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
       "error": "<urlopen error [Errno 111] Connection refused>",
-      "acquisition_id": "wayback:a8a5cce7f3aecb749d29f829279afc17401daadaa81a6aec224f4da4ab57f750"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "acquisition_id": "wayback:f9fc70c0fcb0a648e5d97cc4910026b9acd102fc2a41438ca0d1a3fe9893ed62"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
       "acquisition_id": "wayback:56ddc89943cbcfc6b1e21dcd8fcce0eba736f45ae4233eae25d83cf435be0923"
     },
     {
@@ -19170,22 +19492,7 @@
     {
       "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
       "error": "<urlopen error [Errno 111] Connection refused>",
-      "acquisition_id": "wayback:aa7f37dea9cab13d8119ca3cd3117cd05127c6f6160de280cb657cfa2f9c7e98"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
       "acquisition_id": "wayback:fe75a88a1d2879b86c42c90ef28a13a03e84226a9c705579d673f2257752b1e8"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "acquisition_id": "wayback:863a166be386fd4dfc1c83961b6e781627951ca06bd6e21f7e242f56dc89c64a"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "acquisition_id": "wayback:9e745bae9f9b93080863c0f9b3d4253b64c28669142c8244903723d0257a3b6f"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
@@ -19194,13 +19501,8 @@
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "replay selected another capture or rewriting mode",
       "acquisition_id": "wayback:d15c84ef6468d115c98670d2191eb9f161ffd896875325d9e7fff3e6e83cffd9"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "acquisition_id": "wayback:55e76d0b787a30c4909e41fb063776b84ee7f9b53e8dc09217a5408ddb1290a4"
     },
     {
       "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
@@ -19208,27 +19510,17 @@
       "acquisition_id": "wayback:265e69a703e9e84dee536a3880fb5519e329d1671071620b12714f6aaaeccaf7"
     },
     {
-      "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "acquisition_id": "wayback:f9568ce884cabcde761e7efd5846404d30362b98e068c4e1f19c7620538558a2"
-    },
-    {
-      "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
-      "error": "<urlopen error [Errno 110] Connection timed out>",
-      "acquisition_id": "wayback:04a7488ffe163bd49b737b0b2fd014afd85dca940c748fd77b9154b48cb920a6"
-    },
-    {
       "url": "https://update-firmware.sonos.com/firmware/Gold/28.1-86171-v5.3-rposda-RC1/28.1-86171-1-11.apk",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "error": "<urlopen error [Errno 111] Connection refused>",
       "acquisition_id": "wayback:c0fe3a5f493de9ac34caf9fa84732a245df297be7db831510d221fb10fc6da8e"
     }
   ],
   "pending_total": 0,
   "discovery_status": "partial",
-  "attempted_this_run": 39,
-  "added_this_run": 1,
+  "attempted_this_run": 0,
+  "added_this_run": 0,
   "unpublished_captures": [],
   "last_job_kind": "source",
-  "not_found_total": 6,
-  "discovery_error_total": 200
+  "not_found_total": 13,
+  "discovery_error_total": 201
 }
