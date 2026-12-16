@@ -4,7 +4,7 @@
   "provider": "desktop",
   "status": "partial",
   "executed": true,
-  "started_at": "2026-12-15T08:41:26.482505+00:00",
+  "started_at": "2026-12-16T04:20:27.503440+00:00",
   "steps": [
     {
       "name": "discover_desktop_installers",
@@ -39,6 +39,6 @@
       "reason": "source reports incomplete work"
     }
   ],
-  "finished_at": "2026-12-15T08:45:56.504291+00:00",
-  "next_due": "2026-12-15T09:45:56.504291+00:00"
+  "finished_at": "2026-12-16T04:22:00.956675+00:00",
+  "next_due": "2026-12-16T05:22:00.956675+00:00"
 }
