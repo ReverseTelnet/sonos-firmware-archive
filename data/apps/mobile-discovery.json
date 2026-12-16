@@ -2,7 +2,7 @@
   "status": "ok",
   "errors": [],
   "schema_version": 1,
-  "checked": "2026-12-16T15:59:08.723977+00:00",
+  "checked": "2026-12-16T23:03:58.341216+00:00",
   "current_only": false,
   "official_redirect": {
     "url": "https://www.sonos.com/redir/controller_software_android2",
@@ -13,7 +13,7 @@
   "wayback": {
     "provider": "shared-installer-history"
   },
-  "candidate_total": 75,
+  "candidate_total": 82,
   "available_live_total": 63,
   "candidates": [
     {
@@ -428,6 +428,97 @@
       "http_status": 200,
       "content_length": 57377553,
       "etag": "\"9b7188fba64d03fbaad0c021067f1336-7\""
+    },
+    {
+      "url": "https://update.sonos.com/firmware/beta/28.1-82291-v5.2-zskrfi-RC2/28.1-82291-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "28.1-82291",
+      "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
+    },
+    {
+      "url": "https://update.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83040-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "28.1-83040",
+      "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
+    },
+    {
+      "url": "https://update.sonos.com/firmware/Gold/28.1-83040-v5.2-pcyakr-RC3/28.1-83050-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "28.1-83050",
+      "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
+    },
+    {
+      "url": "https://update.sonos.com/firmware/beta/28-1-85100-v5.3-avkojr-Beta1/28.1-85100-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "28.1-85100",
+      "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
+    },
+    {
+      "url": "https://update.sonos.com/firmware/beta/28.1-85100-v5.3-hiifeb-Beta1/28.1-85100-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "28.1-85100",
+      "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
+    },
+    {
+      "url": "https://update.sonos.com/firmware/beta/28.1-85281-v5.3-dagnqy-Beta2/28.1-85280-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "28.1-85280",
+      "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
+    },
+    {
+      "url": "https://update.sonos.com/firmware/Gold/28.1-86171-v5.3-rposda-RC1/28.1-86171-1-11.apk",
+      "family": "s2",
+      "platform": "fireos-android-apk",
+      "version": "28.1-86171",
+      "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json"
+      ],
+      "current": false,
+      "http_status": 404,
+      "content_length": null,
+      "etag": null
     },
     {
       "url": "https://update-software.sonos.com/software/dpnugadm/Sonos_68.3-30100_32bit.apk",
@@ -972,11 +1063,13 @@
       "etag": "\"aed3736ae6d8f3d2f94587489b822cfe-32\""
     },
     {
+      "url": "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk",
       "family": "s2",
       "platform": "fireos-android-apk",
       "version": "92.01.7",
-      "url": "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk",
       "sources": [
+        "firmware-observation:data/catalog.json",
+        "firmware-observation:data/discovery/firmware-frontier.json",
         "official-current-fireos-redirect"
       ],
       "advertised_by": "https://www.sonos.com/redir/controller_software_android2",
@@ -991,6 +1084,7 @@
       "platform": "fireos-android-apk",
       "version": "unknown",
       "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json",
         "public-archive-index"
       ],
       "current": false,
@@ -1004,6 +1098,7 @@
       "platform": "fireos-android-apk",
       "version": "unknown",
       "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json",
         "public-archive-index"
       ],
       "current": false,
@@ -1017,6 +1112,7 @@
       "platform": "fireos-android-apk",
       "version": "unknown",
       "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json",
         "public-archive-index"
       ],
       "current": false,
@@ -1030,6 +1126,7 @@
       "platform": "fireos-android-apk",
       "version": "unknown",
       "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json",
         "public-archive-index"
       ],
       "current": false,
@@ -1043,6 +1140,7 @@
       "platform": "fireos-android-apk",
       "version": "unknown",
       "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json",
         "public-archive-index"
       ],
       "current": false,
@@ -1056,6 +1154,7 @@
       "platform": "fireos-android-apk",
       "version": "unknown",
       "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json",
         "public-archive-index"
       ],
       "current": false,
@@ -1069,6 +1168,7 @@
       "platform": "fireos-android-apk",
       "version": "unknown",
       "sources": [
+        "firmware-observation:data/discovery/firmware-frontier.json",
         "public-archive-index"
       ],
       "current": false,
