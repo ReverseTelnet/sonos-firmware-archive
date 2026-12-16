@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16T04:20:34.966726+00:00",
+  "updated": "2026-12-16T16:02:03.117503+00:00",
   "scope": "apkpure-recovery",
-  "attempt_total": 129,
-  "archived_total": 71,
+  "attempt_total": 131,
+  "archived_total": 73,
   "failed_total": 58,
   "attempts": [
     {
@@ -2858,14 +2858,60 @@
       "checked": "2026-12-12T17:51:07.647041+00:00",
       "exit_code": 0,
       "status": "archived"
+    },
+    {
+      "package": "com.sonos.acr2",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "version_selector": "92.01.7-release+20261209.fe0834b",
+      "arch": "armeabi-v7a",
+      "version_id": "96558378fe75fd1153cf688cedae3592",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDYwMTAwN182MDkwNTFiMw?filename=Sonos.xapk&is_hot=false&k=7e374158e134b347f0deeb4723c19bd76b25588c&package_name=com.sonos.acr2&token=1797436812-cc3910a7f8-0-80c0ae054614cd8528bb450066774875",
+      "asset_type": "XAPK",
+      "rank": 0,
+      "discovered_from": "apkpure-api",
+      "sdk_context": 37,
+      "sdk_version": "29",
+      "target_sdk_version": "37",
+      "variant": "96558378fe75fd1153cf688cedae3592-95a33326c8444ba17298957e0d0985e328cbe33d7002fbe2e91ad5a1b8c0980e",
+      "asset_identity": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDYwMTAwN182MDkwNTFiMw?filename=Sonos.xapk&is_hot=false&package_name=com.sonos.acr2",
+      "sdk_contexts": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "checked_at": "2026-12-16T16:01:37.006639+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T16:01:37.006639+00:00",
+      "checked": "2026-12-16T16:01:37.006664+00:00",
+      "exit_code": 0,
+      "status": "archived"
+    },
+    {
+      "package": "com.sonos.acr2",
+      "metadata_source": "apkeep",
+      "version_selector": "20261209.fe0834b",
+      "rank": 29,
+      "checked_at": "2026-12-16T16:02:03.115774+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T16:02:03.115774+00:00",
+      "checked": "2026-12-16T16:02:03.115799+00:00",
+      "exit_code": 0,
+      "status": "archived"
     }
   ],
   "repository": "ReverseTelnet/sonos-firmware-archive",
   "discovery": {
     "com.sonos.acr2|||apkeep": {
-      "checked_at": "2026-12-15T08:42:31.611832+00:00",
+      "checked_at": "2026-12-16T16:00:04.453710+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:31.611832+00:00",
+      "next_attempt_at": "2026-12-17T16:00:04.453710+00:00",
       "versions": [
         {
           "package": "com.sonos.acr2",
@@ -2876,183 +2922,183 @@
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20251125.f280948",
+          "version_selector": "20251204.7b798cc",
           "rank": 1
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20251204.7b798cc",
+          "version_selector": "20260107.173a4e7",
           "rank": 2
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260107.173a4e7",
+          "version_selector": "20260121.977d6e9",
           "rank": 3
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260121.977d6e9",
+          "version_selector": "20260211.43a29eb",
           "rank": 4
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260211.43a29eb",
+          "version_selector": "20260303.72b6033",
           "rank": 5
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260303.72b6033",
+          "version_selector": "20260312.1b00530",
           "rank": 6
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260312.1b00530",
+          "version_selector": "20260325.53ab526",
           "rank": 7
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260325.53ab526",
+          "version_selector": "20260330.ec7c77f",
           "rank": 8
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260330.ec7c77f",
+          "version_selector": "20260331.956a750",
           "rank": 9
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260331.956a750",
+          "version_selector": "20260430.7033fa4",
           "rank": 10
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260430.7033fa4",
+          "version_selector": "20260430.8ff9f30",
           "rank": 11
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260430.8ff9f30",
+          "version_selector": "20260519.46a8cb1",
           "rank": 12
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260519.46a8cb1",
+          "version_selector": "20260603.01dafe1",
           "rank": 13
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260603.01dafe1",
+          "version_selector": "20260610.d4401d2",
           "rank": 14
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260610.d4401d2",
+          "version_selector": "20260627.07d7f5f",
           "rank": 15
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260627.07d7f5f",
+          "version_selector": "20260715.c25fd00",
           "rank": 16
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260715.c25fd00",
+          "version_selector": "20260717.8187969",
           "rank": 17
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260717.8187969",
+          "version_selector": "20260804.fcdf713",
           "rank": 18
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260804.fcdf713",
+          "version_selector": "20260820.6b5fa78",
           "rank": 19
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260820.6b5fa78",
+          "version_selector": "20260831.6cdc927",
           "rank": 20
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260831.6cdc927",
+          "version_selector": "20260911.1d6af27",
           "rank": 21
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260911.1d6af27",
+          "version_selector": "20260917.7f4c363",
           "rank": 22
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20260917.7f4c363",
+          "version_selector": "20261006.65c4a1e",
           "rank": 23
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20261006.65c4a1e",
+          "version_selector": "20261015.ec5ada6",
           "rank": 24
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20261015.ec5ada6",
+          "version_selector": "20261023.590619d",
           "rank": 25
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20261023.590619d",
+          "version_selector": "20261103.afb484e",
           "rank": 26
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20261103.afb484e",
+          "version_selector": "20261110.b463dd1",
           "rank": 27
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20261110.b463dd1",
+          "version_selector": "20261120.530dc72",
           "rank": 28
         },
         {
           "package": "com.sonos.acr2",
           "metadata_source": "apkeep",
-          "version_selector": "20261120.530dc72",
+          "version_selector": "20261209.fe0834b",
           "rank": 29
         }
       ]
     },
     "com.sonos.acr|||apkeep": {
-      "checked_at": "2026-12-15T08:42:32.026000+00:00",
+      "checked_at": "2026-12-16T16:00:05.352957+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:32.026000+00:00",
+      "next_attempt_at": "2026-12-17T16:00:05.352957+00:00",
       "versions": [
         {
           "package": "com.sonos.acr",
@@ -3237,10 +3283,11 @@
       ]
     },
     "com.sonos.acr2|||apkpure-api|sdk=29": {
-      "checked_at": "2026-12-15T08:42:32.428567+00:00",
+      "checked_at": "2026-12-16T16:00:05.789290+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:32.428567+00:00",
+      "next_attempt_at": "2026-12-17T16:00:05.789290+00:00",
       "variants": [
+        "com.sonos.acr2:96558378fe75fd1153cf688cedae3592-95a33326c8444ba17298957e0d0985e328cbe33d7002fbe2e91ad5a1b8c0980e",
         "com.sonos.acr2:d2ad97b89eac157a669152953b2dd716-e4b6e08a24e3a6950d9f93713df9e5e24164c672269836f392898dc67fcfdfd6",
         "com.sonos.acr2:da1f25777b1ce37bf72fdd132203e531-5273bcbeca2a791b567ffba3a15a9e118532c72dc408978b197e9224380c38e8",
         "com.sonos.acr2:d6570dcce420447e0bddcb4be4d10c17-11112757302f21296d3866fe9f6fbf0d1ede4be34339854aff17cec655757889",
@@ -3259,8 +3306,7 @@
         "com.sonos.acr2:bc375b9c1ea26b93dba2f2bb6756ae6d-0fb4bb1c59867bc9b65b8290286f705b194bc49a5def093d81d4967132d4bfea",
         "com.sonos.acr2:98361d8694e819514618c22da2ffabf8-648cd816cc2497e93f337594992b2683e17ef139c4a937e77d49bfb002d76f76",
         "com.sonos.acr2:1e824cf4506f614dad4b6478ae927b26-27dc441c76e5e25efab2865cce1bba6fb80c01dc96afb72174eb60d7ecefa6b1",
-        "com.sonos.acr2:8680513bb0453f4b7fa263f658c84cae-62455b59b0dc0f720883196476679715da3c0d55c8877c08012fdec18b233feb",
-        "com.sonos.acr2:ebd58c81ae2201ea9c9b3edfe9262573-7373a9431d7d6dfee2a4f2835bbd088b7b5c8b1bf89acd94a57ee63d707e0cbe"
+        "com.sonos.acr2:8680513bb0453f4b7fa263f658c84cae-62455b59b0dc0f720883196476679715da3c0d55c8877c08012fdec18b233feb"
       ],
       "sdk_hints": [
         29,
@@ -3270,9 +3316,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr|||apkpure-api|sdk=29": {
-      "checked_at": "2026-12-15T08:42:32.834933+00:00",
+      "checked_at": "2026-12-16T16:00:06.107505+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:32.834933+00:00",
+      "next_attempt_at": "2026-12-17T16:00:06.107505+00:00",
       "variants": [
         "com.sonos.acr:adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
         "com.sonos.acr:7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -3305,10 +3351,11 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr2|||apkpure-api|sdk=36": {
-      "checked_at": "2026-12-15T08:42:33.252598+00:00",
+      "checked_at": "2026-12-16T16:00:06.454362+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:33.252598+00:00",
+      "next_attempt_at": "2026-12-17T16:00:06.454362+00:00",
       "variants": [
+        "com.sonos.acr2:96558378fe75fd1153cf688cedae3592-95a33326c8444ba17298957e0d0985e328cbe33d7002fbe2e91ad5a1b8c0980e",
         "com.sonos.acr2:d2ad97b89eac157a669152953b2dd716-e4b6e08a24e3a6950d9f93713df9e5e24164c672269836f392898dc67fcfdfd6",
         "com.sonos.acr2:da1f25777b1ce37bf72fdd132203e531-5273bcbeca2a791b567ffba3a15a9e118532c72dc408978b197e9224380c38e8",
         "com.sonos.acr2:d6570dcce420447e0bddcb4be4d10c17-11112757302f21296d3866fe9f6fbf0d1ede4be34339854aff17cec655757889",
@@ -3327,8 +3374,7 @@
         "com.sonos.acr2:335ee3837c72877f2743b4388af9a829-1f988ff43aa819d99bc640e69b0725c1bec9ebfd633e16e53fd2468af4b9e99e",
         "com.sonos.acr2:fddda97a5e00d5650886e50aa1cc45f6-1a924d6e1261ca77500cee5f398ff7fb85e097f2897ed450559e68c71d05c511",
         "com.sonos.acr2:7d6ec8ffa0805747f32600118d38e614-b5551d60a55d10e77e28d62a78edc40ac104f2c2ebdaa348ca2a5783de3308c9",
-        "com.sonos.acr2:c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c",
-        "com.sonos.acr2:a3bfdc2682d2c5f235bdbba1fb348f42-5ebba4649cac2b5e07db70c6b13b64120738c15c7a9c6bfe912ee1d4d758a59d"
+        "com.sonos.acr2:c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c"
       ],
       "sdk_hints": [
         29,
@@ -3339,9 +3385,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr|||apkpure-api|sdk=36": {
-      "checked_at": "2026-12-15T08:42:33.596185+00:00",
+      "checked_at": "2026-12-16T16:00:06.755915+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:33.596185+00:00",
+      "next_attempt_at": "2026-12-17T16:00:06.755915+00:00",
       "variants": [
         "com.sonos.acr:adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
         "com.sonos.acr:7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -3374,10 +3420,11 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr2|||apkpure-api|sdk=35": {
-      "checked_at": "2026-12-15T08:42:33.940981+00:00",
+      "checked_at": "2026-12-16T16:00:07.081062+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:33.940981+00:00",
+      "next_attempt_at": "2026-12-17T16:00:07.081062+00:00",
       "variants": [
+        "com.sonos.acr2:96558378fe75fd1153cf688cedae3592-95a33326c8444ba17298957e0d0985e328cbe33d7002fbe2e91ad5a1b8c0980e",
         "com.sonos.acr2:d2ad97b89eac157a669152953b2dd716-e4b6e08a24e3a6950d9f93713df9e5e24164c672269836f392898dc67fcfdfd6",
         "com.sonos.acr2:da1f25777b1ce37bf72fdd132203e531-5273bcbeca2a791b567ffba3a15a9e118532c72dc408978b197e9224380c38e8",
         "com.sonos.acr2:d6570dcce420447e0bddcb4be4d10c17-11112757302f21296d3866fe9f6fbf0d1ede4be34339854aff17cec655757889",
@@ -3396,8 +3443,7 @@
         "com.sonos.acr2:335ee3837c72877f2743b4388af9a829-1f988ff43aa819d99bc640e69b0725c1bec9ebfd633e16e53fd2468af4b9e99e",
         "com.sonos.acr2:fddda97a5e00d5650886e50aa1cc45f6-1a924d6e1261ca77500cee5f398ff7fb85e097f2897ed450559e68c71d05c511",
         "com.sonos.acr2:7d6ec8ffa0805747f32600118d38e614-b5551d60a55d10e77e28d62a78edc40ac104f2c2ebdaa348ca2a5783de3308c9",
-        "com.sonos.acr2:c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c",
-        "com.sonos.acr2:a3bfdc2682d2c5f235bdbba1fb348f42-5ebba4649cac2b5e07db70c6b13b64120738c15c7a9c6bfe912ee1d4d758a59d"
+        "com.sonos.acr2:c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c"
       ],
       "sdk_hints": [
         29,
@@ -3408,9 +3454,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr|||apkpure-api|sdk=35": {
-      "checked_at": "2026-12-15T08:42:34.303480+00:00",
+      "checked_at": "2026-12-16T16:00:07.422642+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:34.303480+00:00",
+      "next_attempt_at": "2026-12-17T16:00:07.422642+00:00",
       "variants": [
         "com.sonos.acr:adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
         "com.sonos.acr:7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -3443,10 +3489,11 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr2|||apkpure-api|sdk=34": {
-      "checked_at": "2026-12-15T08:42:34.931717+00:00",
+      "checked_at": "2026-12-16T16:00:07.778953+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:34.931717+00:00",
+      "next_attempt_at": "2026-12-17T16:00:07.778953+00:00",
       "variants": [
+        "com.sonos.acr2:96558378fe75fd1153cf688cedae3592-95a33326c8444ba17298957e0d0985e328cbe33d7002fbe2e91ad5a1b8c0980e",
         "com.sonos.acr2:d2ad97b89eac157a669152953b2dd716-e4b6e08a24e3a6950d9f93713df9e5e24164c672269836f392898dc67fcfdfd6",
         "com.sonos.acr2:da1f25777b1ce37bf72fdd132203e531-5273bcbeca2a791b567ffba3a15a9e118532c72dc408978b197e9224380c38e8",
         "com.sonos.acr2:d6570dcce420447e0bddcb4be4d10c17-11112757302f21296d3866fe9f6fbf0d1ede4be34339854aff17cec655757889",
@@ -3465,8 +3512,7 @@
         "com.sonos.acr2:335ee3837c72877f2743b4388af9a829-1f988ff43aa819d99bc640e69b0725c1bec9ebfd633e16e53fd2468af4b9e99e",
         "com.sonos.acr2:fddda97a5e00d5650886e50aa1cc45f6-1a924d6e1261ca77500cee5f398ff7fb85e097f2897ed450559e68c71d05c511",
         "com.sonos.acr2:7d6ec8ffa0805747f32600118d38e614-b5551d60a55d10e77e28d62a78edc40ac104f2c2ebdaa348ca2a5783de3308c9",
-        "com.sonos.acr2:c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c",
-        "com.sonos.acr2:a3bfdc2682d2c5f235bdbba1fb348f42-5ebba4649cac2b5e07db70c6b13b64120738c15c7a9c6bfe912ee1d4d758a59d"
+        "com.sonos.acr2:c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c"
       ],
       "sdk_hints": [
         29,
@@ -3477,9 +3523,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr|||apkpure-api|sdk=34": {
-      "checked_at": "2026-12-15T08:42:35.280241+00:00",
+      "checked_at": "2026-12-16T16:00:08.077721+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:35.280241+00:00",
+      "next_attempt_at": "2026-12-17T16:00:08.077721+00:00",
       "variants": [
         "com.sonos.acr:adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
         "com.sonos.acr:7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -3512,10 +3558,11 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr2|||apkpure-api|sdk=33": {
-      "checked_at": "2026-12-15T08:42:35.678557+00:00",
+      "checked_at": "2026-12-16T16:00:08.418391+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:35.678557+00:00",
+      "next_attempt_at": "2026-12-17T16:00:08.418391+00:00",
       "variants": [
+        "com.sonos.acr2:96558378fe75fd1153cf688cedae3592-95a33326c8444ba17298957e0d0985e328cbe33d7002fbe2e91ad5a1b8c0980e",
         "com.sonos.acr2:d2ad97b89eac157a669152953b2dd716-e4b6e08a24e3a6950d9f93713df9e5e24164c672269836f392898dc67fcfdfd6",
         "com.sonos.acr2:da1f25777b1ce37bf72fdd132203e531-5273bcbeca2a791b567ffba3a15a9e118532c72dc408978b197e9224380c38e8",
         "com.sonos.acr2:d6570dcce420447e0bddcb4be4d10c17-11112757302f21296d3866fe9f6fbf0d1ede4be34339854aff17cec655757889",
@@ -3534,8 +3581,7 @@
         "com.sonos.acr2:335ee3837c72877f2743b4388af9a829-1f988ff43aa819d99bc640e69b0725c1bec9ebfd633e16e53fd2468af4b9e99e",
         "com.sonos.acr2:fddda97a5e00d5650886e50aa1cc45f6-1a924d6e1261ca77500cee5f398ff7fb85e097f2897ed450559e68c71d05c511",
         "com.sonos.acr2:7d6ec8ffa0805747f32600118d38e614-b5551d60a55d10e77e28d62a78edc40ac104f2c2ebdaa348ca2a5783de3308c9",
-        "com.sonos.acr2:c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c",
-        "com.sonos.acr2:a3bfdc2682d2c5f235bdbba1fb348f42-5ebba4649cac2b5e07db70c6b13b64120738c15c7a9c6bfe912ee1d4d758a59d"
+        "com.sonos.acr2:c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c"
       ],
       "sdk_hints": [
         29,
@@ -3546,9 +3592,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr|||apkpure-api|sdk=33": {
-      "checked_at": "2026-12-15T08:42:36.036632+00:00",
+      "checked_at": "2026-12-16T16:00:08.913230+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:36.036632+00:00",
+      "next_attempt_at": "2026-12-17T16:00:08.913230+00:00",
       "variants": [
         "com.sonos.acr:adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
         "com.sonos.acr:7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -3581,10 +3627,11 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr2|||apkpure-api|sdk=32": {
-      "checked_at": "2026-12-15T08:42:36.436109+00:00",
+      "checked_at": "2026-12-16T16:00:09.201811+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:36.436109+00:00",
+      "next_attempt_at": "2026-12-17T16:00:09.201811+00:00",
       "variants": [
+        "com.sonos.acr2:96558378fe75fd1153cf688cedae3592-95a33326c8444ba17298957e0d0985e328cbe33d7002fbe2e91ad5a1b8c0980e",
         "com.sonos.acr2:d2ad97b89eac157a669152953b2dd716-e4b6e08a24e3a6950d9f93713df9e5e24164c672269836f392898dc67fcfdfd6",
         "com.sonos.acr2:da1f25777b1ce37bf72fdd132203e531-5273bcbeca2a791b567ffba3a15a9e118532c72dc408978b197e9224380c38e8",
         "com.sonos.acr2:d6570dcce420447e0bddcb4be4d10c17-11112757302f21296d3866fe9f6fbf0d1ede4be34339854aff17cec655757889",
@@ -3603,8 +3650,7 @@
         "com.sonos.acr2:335ee3837c72877f2743b4388af9a829-1f988ff43aa819d99bc640e69b0725c1bec9ebfd633e16e53fd2468af4b9e99e",
         "com.sonos.acr2:fddda97a5e00d5650886e50aa1cc45f6-1a924d6e1261ca77500cee5f398ff7fb85e097f2897ed450559e68c71d05c511",
         "com.sonos.acr2:7d6ec8ffa0805747f32600118d38e614-b5551d60a55d10e77e28d62a78edc40ac104f2c2ebdaa348ca2a5783de3308c9",
-        "com.sonos.acr2:c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c",
-        "com.sonos.acr2:a3bfdc2682d2c5f235bdbba1fb348f42-5ebba4649cac2b5e07db70c6b13b64120738c15c7a9c6bfe912ee1d4d758a59d"
+        "com.sonos.acr2:c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c"
       ],
       "sdk_hints": [
         29,
@@ -3615,9 +3661,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr|||apkpure-api|sdk=32": {
-      "checked_at": "2026-12-15T08:42:36.833084+00:00",
+      "checked_at": "2026-12-16T16:00:09.499483+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:36.833084+00:00",
+      "next_attempt_at": "2026-12-17T16:00:09.499483+00:00",
       "variants": [
         "com.sonos.acr:adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
         "com.sonos.acr:7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -3650,10 +3696,11 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr2|||apkpure-api|sdk=31": {
-      "checked_at": "2026-12-15T08:42:37.158546+00:00",
+      "checked_at": "2026-12-16T16:00:09.891797+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:37.158546+00:00",
+      "next_attempt_at": "2026-12-17T16:00:09.891797+00:00",
       "variants": [
+        "com.sonos.acr2:96558378fe75fd1153cf688cedae3592-95a33326c8444ba17298957e0d0985e328cbe33d7002fbe2e91ad5a1b8c0980e",
         "com.sonos.acr2:d2ad97b89eac157a669152953b2dd716-e4b6e08a24e3a6950d9f93713df9e5e24164c672269836f392898dc67fcfdfd6",
         "com.sonos.acr2:da1f25777b1ce37bf72fdd132203e531-5273bcbeca2a791b567ffba3a15a9e118532c72dc408978b197e9224380c38e8",
         "com.sonos.acr2:d6570dcce420447e0bddcb4be4d10c17-11112757302f21296d3866fe9f6fbf0d1ede4be34339854aff17cec655757889",
@@ -3672,8 +3719,7 @@
         "com.sonos.acr2:bc375b9c1ea26b93dba2f2bb6756ae6d-0fb4bb1c59867bc9b65b8290286f705b194bc49a5def093d81d4967132d4bfea",
         "com.sonos.acr2:98361d8694e819514618c22da2ffabf8-648cd816cc2497e93f337594992b2683e17ef139c4a937e77d49bfb002d76f76",
         "com.sonos.acr2:1e824cf4506f614dad4b6478ae927b26-27dc441c76e5e25efab2865cce1bba6fb80c01dc96afb72174eb60d7ecefa6b1",
-        "com.sonos.acr2:8680513bb0453f4b7fa263f658c84cae-62455b59b0dc0f720883196476679715da3c0d55c8877c08012fdec18b233feb",
-        "com.sonos.acr2:ebd58c81ae2201ea9c9b3edfe9262573-7373a9431d7d6dfee2a4f2835bbd088b7b5c8b1bf89acd94a57ee63d707e0cbe"
+        "com.sonos.acr2:8680513bb0453f4b7fa263f658c84cae-62455b59b0dc0f720883196476679715da3c0d55c8877c08012fdec18b233feb"
       ],
       "sdk_hints": [
         29,
@@ -3683,9 +3729,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr|||apkpure-api|sdk=31": {
-      "checked_at": "2026-12-15T08:42:37.524060+00:00",
+      "checked_at": "2026-12-16T16:00:10.201691+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:37.524060+00:00",
+      "next_attempt_at": "2026-12-17T16:00:10.201691+00:00",
       "variants": [
         "com.sonos.acr:adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
         "com.sonos.acr:7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -3718,10 +3764,11 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr2|||apkpure-api|sdk=30": {
-      "checked_at": "2026-12-15T08:42:37.869355+00:00",
+      "checked_at": "2026-12-16T16:00:10.488609+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:37.869355+00:00",
+      "next_attempt_at": "2026-12-17T16:00:10.488609+00:00",
       "variants": [
+        "com.sonos.acr2:96558378fe75fd1153cf688cedae3592-95a33326c8444ba17298957e0d0985e328cbe33d7002fbe2e91ad5a1b8c0980e",
         "com.sonos.acr2:d2ad97b89eac157a669152953b2dd716-e4b6e08a24e3a6950d9f93713df9e5e24164c672269836f392898dc67fcfdfd6",
         "com.sonos.acr2:da1f25777b1ce37bf72fdd132203e531-5273bcbeca2a791b567ffba3a15a9e118532c72dc408978b197e9224380c38e8",
         "com.sonos.acr2:d6570dcce420447e0bddcb4be4d10c17-11112757302f21296d3866fe9f6fbf0d1ede4be34339854aff17cec655757889",
@@ -3740,8 +3787,7 @@
         "com.sonos.acr2:bc375b9c1ea26b93dba2f2bb6756ae6d-0fb4bb1c59867bc9b65b8290286f705b194bc49a5def093d81d4967132d4bfea",
         "com.sonos.acr2:98361d8694e819514618c22da2ffabf8-648cd816cc2497e93f337594992b2683e17ef139c4a937e77d49bfb002d76f76",
         "com.sonos.acr2:1e824cf4506f614dad4b6478ae927b26-27dc441c76e5e25efab2865cce1bba6fb80c01dc96afb72174eb60d7ecefa6b1",
-        "com.sonos.acr2:8680513bb0453f4b7fa263f658c84cae-62455b59b0dc0f720883196476679715da3c0d55c8877c08012fdec18b233feb",
-        "com.sonos.acr2:ebd58c81ae2201ea9c9b3edfe9262573-7373a9431d7d6dfee2a4f2835bbd088b7b5c8b1bf89acd94a57ee63d707e0cbe"
+        "com.sonos.acr2:8680513bb0453f4b7fa263f658c84cae-62455b59b0dc0f720883196476679715da3c0d55c8877c08012fdec18b233feb"
       ],
       "sdk_hints": [
         29,
@@ -3751,9 +3797,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr|||apkpure-api|sdk=30": {
-      "checked_at": "2026-12-15T08:42:38.286469+00:00",
+      "checked_at": "2026-12-16T16:00:10.784313+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:38.286469+00:00",
+      "next_attempt_at": "2026-12-17T16:00:10.784313+00:00",
       "variants": [
         "com.sonos.acr:adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
         "com.sonos.acr:7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -3786,9 +3832,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr2|||apkpure-api|sdk=28": {
-      "checked_at": "2026-12-15T08:42:38.594469+00:00",
+      "checked_at": "2026-12-16T16:00:11.030081+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:38.594469+00:00",
+      "next_attempt_at": "2026-12-17T16:00:11.030081+00:00",
       "variants": [
         "com.sonos.acr2:6fd8e7cfcba4e54f7725a19a46f3a2d2-538f250b7dbb37d55285f0e9f87af6dd373f3cb78e7ead9e34e62ae727342bf5"
       ],
@@ -3799,9 +3845,9 @@
       "compatible_variant_count": 1
     },
     "com.sonos.acr|||apkpure-api|sdk=28": {
-      "checked_at": "2026-12-15T08:42:38.972921+00:00",
+      "checked_at": "2026-12-16T16:00:11.306167+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:38.972921+00:00",
+      "next_attempt_at": "2026-12-17T16:00:11.306167+00:00",
       "variants": [
         "com.sonos.acr:adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
         "com.sonos.acr:7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -3834,9 +3880,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr2|||apkpure-api|sdk=27": {
-      "checked_at": "2026-12-15T08:42:39.261096+00:00",
+      "checked_at": "2026-12-16T16:00:11.540637+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:39.261096+00:00",
+      "next_attempt_at": "2026-12-17T16:00:11.540637+00:00",
       "variants": [
         "com.sonos.acr2:6fd8e7cfcba4e54f7725a19a46f3a2d2-538f250b7dbb37d55285f0e9f87af6dd373f3cb78e7ead9e34e62ae727342bf5"
       ],
@@ -3847,9 +3893,9 @@
       "compatible_variant_count": 1
     },
     "com.sonos.acr|||apkpure-api|sdk=27": {
-      "checked_at": "2026-12-15T08:42:39.581612+00:00",
+      "checked_at": "2026-12-16T16:00:11.841967+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:39.581612+00:00",
+      "next_attempt_at": "2026-12-17T16:00:11.841967+00:00",
       "variants": [
         "com.sonos.acr:adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
         "com.sonos.acr:7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -3882,9 +3928,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr2|||apkpure-api|sdk=26": {
-      "checked_at": "2026-12-15T08:42:39.871528+00:00",
+      "checked_at": "2026-12-16T16:00:12.095644+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:39.871528+00:00",
+      "next_attempt_at": "2026-12-17T16:00:12.095644+00:00",
       "variants": [
         "com.sonos.acr2:6fd8e7cfcba4e54f7725a19a46f3a2d2-538f250b7dbb37d55285f0e9f87af6dd373f3cb78e7ead9e34e62ae727342bf5"
       ],
@@ -3895,9 +3941,9 @@
       "compatible_variant_count": 1
     },
     "com.sonos.acr|||apkpure-api|sdk=26": {
-      "checked_at": "2026-12-15T08:42:40.318138+00:00",
+      "checked_at": "2026-12-16T16:00:12.376129+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:40.318138+00:00",
+      "next_attempt_at": "2026-12-17T16:00:12.376129+00:00",
       "variants": [
         "com.sonos.acr:adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
         "com.sonos.acr:7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -3930,10 +3976,11 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr2|||apkpure-api|sdk=37": {
-      "checked_at": "2026-12-15T08:42:40.768568+00:00",
+      "checked_at": "2026-12-16T16:00:12.787097+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:40.768568+00:00",
+      "next_attempt_at": "2026-12-17T16:00:12.787097+00:00",
       "variants": [
+        "com.sonos.acr2:96558378fe75fd1153cf688cedae3592-95a33326c8444ba17298957e0d0985e328cbe33d7002fbe2e91ad5a1b8c0980e",
         "com.sonos.acr2:d2ad97b89eac157a669152953b2dd716-e4b6e08a24e3a6950d9f93713df9e5e24164c672269836f392898dc67fcfdfd6",
         "com.sonos.acr2:da1f25777b1ce37bf72fdd132203e531-5273bcbeca2a791b567ffba3a15a9e118532c72dc408978b197e9224380c38e8",
         "com.sonos.acr2:d6570dcce420447e0bddcb4be4d10c17-11112757302f21296d3866fe9f6fbf0d1ede4be34339854aff17cec655757889",
@@ -3952,8 +3999,7 @@
         "com.sonos.acr2:335ee3837c72877f2743b4388af9a829-1f988ff43aa819d99bc640e69b0725c1bec9ebfd633e16e53fd2468af4b9e99e",
         "com.sonos.acr2:fddda97a5e00d5650886e50aa1cc45f6-1a924d6e1261ca77500cee5f398ff7fb85e097f2897ed450559e68c71d05c511",
         "com.sonos.acr2:7d6ec8ffa0805747f32600118d38e614-b5551d60a55d10e77e28d62a78edc40ac104f2c2ebdaa348ca2a5783de3308c9",
-        "com.sonos.acr2:c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c",
-        "com.sonos.acr2:a3bfdc2682d2c5f235bdbba1fb348f42-5ebba4649cac2b5e07db70c6b13b64120738c15c7a9c6bfe912ee1d4d758a59d"
+        "com.sonos.acr2:c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c"
       ],
       "sdk_hints": [
         29,
@@ -3964,9 +4010,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr|||apkpure-api|sdk=37": {
-      "checked_at": "2026-12-15T08:42:41.104779+00:00",
+      "checked_at": "2026-12-16T16:00:13.334105+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:41.104779+00:00",
+      "next_attempt_at": "2026-12-17T16:00:13.334105+00:00",
       "variants": [
         "com.sonos.acr:adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
         "com.sonos.acr:7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -4007,9 +4053,9 @@
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=25": {
-      "checked_at": "2026-12-15T08:42:41.406186+00:00",
+      "checked_at": "2026-12-16T16:00:13.743274+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:41.406186+00:00",
+      "next_attempt_at": "2026-12-17T16:00:13.743274+00:00",
       "variants": [
         "com.sonos.acr:89ad7359e3265fff295b6a87fdd68df0-4e1c098bb2d0c3a5cea1e73707a4ffd12cd68b0c8f9473683ab730a75df9dbe0",
         "com.sonos.acr:115883c7e368cc80090a869e91e2c7eb-c329a623adc7cd1240d56f740ba18466aa0166cb8a8795f359bf146f5a680e47",
@@ -4041,9 +4087,9 @@
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=24": {
-      "checked_at": "2026-12-15T08:42:41.702481+00:00",
+      "checked_at": "2026-12-16T16:00:14.164318+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:41.702481+00:00",
+      "next_attempt_at": "2026-12-17T16:00:14.164318+00:00",
       "variants": [
         "com.sonos.acr:89ad7359e3265fff295b6a87fdd68df0-4e1c098bb2d0c3a5cea1e73707a4ffd12cd68b0c8f9473683ab730a75df9dbe0",
         "com.sonos.acr:115883c7e368cc80090a869e91e2c7eb-c329a623adc7cd1240d56f740ba18466aa0166cb8a8795f359bf146f5a680e47",
@@ -4075,9 +4121,9 @@
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=23": {
-      "checked_at": "2026-12-15T08:42:41.993939+00:00",
+      "checked_at": "2026-12-16T16:00:14.450756+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:41.993939+00:00",
+      "next_attempt_at": "2026-12-17T16:00:14.450756+00:00",
       "variants": [
         "com.sonos.acr:04eba3c5d96d02c3d0d2ed5b711d81d0-2a08f28c391db85c8c55518245776072aa207c420027900db23d54da581f85b0",
         "com.sonos.acr:6ef9e7ce5574598db092ab89d95bb5f0-e769c1b0def57b780f02d4cb04d33db4dd684ae05645f920740790d873ff3103"
@@ -4099,9 +4145,9 @@
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=22": {
-      "checked_at": "2026-12-15T08:42:42.280877+00:00",
+      "checked_at": "2026-12-16T16:00:14.726590+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:42.280877+00:00",
+      "next_attempt_at": "2026-12-17T16:00:14.726590+00:00",
       "variants": [
         "com.sonos.acr:04eba3c5d96d02c3d0d2ed5b711d81d0-2a08f28c391db85c8c55518245776072aa207c420027900db23d54da581f85b0",
         "com.sonos.acr:6ef9e7ce5574598db092ab89d95bb5f0-e769c1b0def57b780f02d4cb04d33db4dd684ae05645f920740790d873ff3103"
@@ -4123,9 +4169,9 @@
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=21": {
-      "checked_at": "2026-12-15T08:42:42.587272+00:00",
+      "checked_at": "2026-12-16T16:00:14.953910+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:42.587272+00:00",
+      "next_attempt_at": "2026-12-17T16:00:14.953910+00:00",
       "variants": [
         "com.sonos.acr:04eba3c5d96d02c3d0d2ed5b711d81d0-2a08f28c391db85c8c55518245776072aa207c420027900db23d54da581f85b0",
         "com.sonos.acr:6ef9e7ce5574598db092ab89d95bb5f0-e769c1b0def57b780f02d4cb04d33db4dd684ae05645f920740790d873ff3103"
@@ -4147,9 +4193,9 @@
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=20": {
-      "checked_at": "2026-12-15T08:42:42.874947+00:00",
+      "checked_at": "2026-12-16T16:00:15.227153+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:42.874947+00:00",
+      "next_attempt_at": "2026-12-17T16:00:15.227153+00:00",
       "variants": [
         "com.sonos.acr:6ef9e7ce5574598db092ab89d95bb5f0-e769c1b0def57b780f02d4cb04d33db4dd684ae05645f920740790d873ff3103"
       ],
@@ -4168,9 +4214,9 @@
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=19": {
-      "checked_at": "2026-12-15T08:42:43.172733+00:00",
+      "checked_at": "2026-12-16T16:00:15.446536+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:43.172733+00:00",
+      "next_attempt_at": "2026-12-17T16:00:15.446536+00:00",
       "variants": [
         "com.sonos.acr:6ef9e7ce5574598db092ab89d95bb5f0-e769c1b0def57b780f02d4cb04d33db4dd684ae05645f920740790d873ff3103"
       ],
@@ -4189,9 +4235,9 @@
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=18": {
-      "checked_at": "2026-12-15T08:42:43.456774+00:00",
+      "checked_at": "2026-12-16T16:00:15.686072+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-16T08:42:43.456774+00:00",
+      "next_attempt_at": "2026-12-17T16:00:15.686072+00:00",
       "variants": [
         "com.sonos.acr:6ef9e7ce5574598db092ab89d95bb5f0-e769c1b0def57b780f02d4cb04d33db4dd684ae05645f920740790d873ff3103"
       ],
@@ -4466,11 +4512,11 @@
       "version_selector": "91.01.11-release+20261110.b463dd1",
       "arch": "armeabi-v7a",
       "version_id": "da1f25777b1ce37bf72fdd132203e531",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDQwMTAxMV83YWNlNmI0OA?filename=Sonos.xapk&is_hot=false&k=1328750b27ab1fcbda72bb98e3bf58db6b23a07d&package_name=com.sonos.acr2&token=1797324157-d25887b1a0-0-aeaf0007f8f255fba3a9bd13f3558619",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDQwMTAxMV83YWNlNmI0OA?filename=Sonos.xapk&is_hot=false&k=2c032963615534f22a9a5bebe3be56386b25588c&package_name=com.sonos.acr2&token=1797436812-c6eee04a13-0-4fc7d7934b2a41a88f5f9b974ae9a6c5",
       "asset_type": "XAPK",
-      "rank": 1,
+      "rank": 2,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "da1f25777b1ce37bf72fdd132203e531-5273bcbeca2a791b567ffba3a15a9e118532c72dc408978b197e9224380c38e8",
@@ -4494,11 +4540,11 @@
       "version_selector": "91.01.11-release+20261110.b463dd1",
       "arch": "arm64-v8a",
       "version_id": "d6570dcce420447e0bddcb4be4d10c17",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDQwMTAxMV8zZmFkZDRkNw?filename=Sonos.xapk&is_hot=false&k=fbee186aad966749032ac114ee046ace6b23a07d&package_name=com.sonos.acr2&token=1797324157-0d258f2da2-0-1303783c3f8b6e49bac863bd5034ae01",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDQwMTAxMV8zZmFkZDRkNw?filename=Sonos.xapk&is_hot=false&k=6449819dcf9be170a8fea357942a64266b25588c&package_name=com.sonos.acr2&token=1797436812-5262ec060c-0-929e36bd89ac80c96cb6873ae79ed0ce",
       "asset_type": "XAPK",
-      "rank": 2,
+      "rank": 3,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "d6570dcce420447e0bddcb4be4d10c17-11112757302f21296d3866fe9f6fbf0d1ede4be34339854aff17cec655757889",
@@ -4522,11 +4568,11 @@
       "version_selector": "91.01.7-release+20261103.afb484e",
       "arch": "armeabi-v7a",
       "version_id": "fce43d5714d8a3eabb166b227b289f74",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDQwMTAwN19jOWI5YjFmZQ?filename=Sonos.xapk&is_hot=false&k=e829b59be1db0f4bd9488faa48ae66ae6b23a07d&package_name=com.sonos.acr2&token=1797324157-7be61ad29c-0-e49d5e87353a96dd0f45016a1374473b",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDQwMTAwN19jOWI5YjFmZQ?filename=Sonos.xapk&is_hot=false&k=3effa79025d4d6beeb0420f7818ff5a56b25588c&package_name=com.sonos.acr2&token=1797436812-5f7ac4adb5-0-168dc323197dc51f0a4516e34f98e315",
       "asset_type": "XAPK",
-      "rank": 3,
+      "rank": 4,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "fce43d5714d8a3eabb166b227b289f74-9dd3e4017d4dbd0eb67ce673f47b93fdede30c6222e2a05b2834b40d248bf745",
@@ -4550,11 +4596,11 @@
       "version_selector": "91.00.33-release+20261023.590619d",
       "arch": "armeabi-v7a",
       "version_id": "9d14bac7ab4db153322b944db1acce56",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDMwMDAzM19kOWY2ZmQ3NA?filename=Sonos.xapk&is_hot=false&k=464e4c5c0dcc0d3896cb033d9ee324e66b23a07d&package_name=com.sonos.acr2&token=1797324157-a14ee32177-0-9c1357efb24e38b5ea1d270d10befae8",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDMwMDAzM19kOWY2ZmQ3NA?filename=Sonos.xapk&is_hot=false&k=1f97022c5ebb92e962732a4e68419efc6b25588c&package_name=com.sonos.acr2&token=1797436812-17139b0027-0-10d169999771f92a0df891db4c0427ff",
       "asset_type": "XAPK",
-      "rank": 4,
+      "rank": 6,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "9d14bac7ab4db153322b944db1acce56-6e2e2159c09e6c00226467d519ba1c8e934fbad4e7da5eddca2ba9af57cd1480",
@@ -4578,11 +4624,11 @@
       "version_selector": "90.01.9-release+20261015.ec5ada6",
       "arch": "armeabi-v7a",
       "version_id": "f562ce1d8340a69465768f6f22855e1f",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDIwMTAwOV85OGM0NDQzOA?filename=Sonos.xapk&is_hot=false&k=8c3da8deecb940105c13259ed21022216b23a07d&package_name=com.sonos.acr2&token=1797324157-d39ad18f48-0-dd91802e0e3a89c7a1d86ebc57b06bdc",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDIwMTAwOV85OGM0NDQzOA?filename=Sonos.xapk&is_hot=false&k=80b4d94dff207bc647c2e16bc6e0428b6b25588c&package_name=com.sonos.acr2&token=1797436812-605f6bd9d2-0-208ebf6cddf01c129f3bb3a98ea9ec9c",
       "asset_type": "XAPK",
-      "rank": 5,
+      "rank": 7,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "f562ce1d8340a69465768f6f22855e1f-879dcc3f61410cb88f864a1ed0aea905bc573950764b8da56d3ee38d7e05c662",
@@ -4606,11 +4652,11 @@
       "version_selector": "90.00.43-release+20261006.65c4a1e",
       "arch": "armeabi-v7a",
       "version_id": "07c6685d986dac9893f1d6355c789455",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDEwMDA0M181Yjc4MGRlNA?filename=Sonos.xapk&is_hot=false&k=b94ddec790f196aa159e028370d0be666b23a07d&package_name=com.sonos.acr2&token=1797324157-e827095ec8-0-aea9fe0e64b59d322c707bdb808f795c",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDEwMDA0M181Yjc4MGRlNA?filename=Sonos.xapk&is_hot=false&k=49eb0b12c98b94bb722628c895cbdcd76b25588c&package_name=com.sonos.acr2&token=1797436812-eaed30190d-0-eb2f8f8f83af2faf847c997c63e905ed",
       "asset_type": "XAPK",
-      "rank": 6,
+      "rank": 8,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "07c6685d986dac9893f1d6355c789455-a64a4e5096c9b001d275bc40788a56363638586c6cec1b7014c2acd879d431a8",
@@ -4634,11 +4680,11 @@
       "version_selector": "89.01.11-release+20260917.7f4c363",
       "arch": "armeabi-v7a",
       "version_id": "61b962c83c03cd9332292907587e1104",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDAwMTAxMV8xZmNjYmUwMg?filename=Sonos.xapk&is_hot=false&k=ce010caae5580d9844f84f24db9bbb576b23a07d&package_name=com.sonos.acr2&token=1797324157-d54adf6e84-0-62015b2d40e662c620b1876adaee786d",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDAwMTAxMV8xZmNjYmUwMg?filename=Sonos.xapk&is_hot=false&k=50256df55d85dc4938f99ed6a54b11b36b25588c&package_name=com.sonos.acr2&token=1797436812-9866519fad-0-23e9540c4451bc0e14f922e0cb69543b",
       "asset_type": "XAPK",
-      "rank": 7,
+      "rank": 10,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "61b962c83c03cd9332292907587e1104-53a49b2790327d149cd86e7c40548551f17167acad7390261b958b634c9124db",
@@ -4662,11 +4708,11 @@
       "version_selector": "89.00.51-release+20260911.1d6af27",
       "arch": "armeabi-v7a",
       "version_id": "c1a7b187a7ab15fe6f288705fa4ccc2a",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODkwMDAwMDUxXzJmNTNkZjAy?filename=Sonos.xapk&is_hot=false&k=857de5aae3f97ad33e3bcb653d31cdd76b23a07d&package_name=com.sonos.acr2&token=1797324157-6650e4010c-0-2c6a8c2395fcec5efd1f425559c14d77",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODkwMDAwMDUxXzJmNTNkZjAy?filename=Sonos.xapk&is_hot=false&k=f29a85f09571c4f57dfc1ee512cc72726b25588c&package_name=com.sonos.acr2&token=1797436812-ac2b791ec5-0-6bb90a20b264b2eb2b02a3a16fe30cd3",
       "asset_type": "XAPK",
-      "rank": 8,
+      "rank": 12,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "c1a7b187a7ab15fe6f288705fa4ccc2a-ccd7add0c2cd295d6dcc4b5dc6dc2c5d4f53f44f5a55e7b42e83a87051829854",
@@ -4690,11 +4736,11 @@
       "version_selector": "89.00.49-release+20260831.6cdc927",
       "arch": "armeabi-v7a",
       "version_id": "8091f5a58c80dd94ccb18350b47f61ec",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODkwMDAwMDQ5XzIzZGY5Nzlk?filename=Sonos.xapk&is_hot=false&k=a9af38f47cb9b149e2c70b44001e08926b23a07d&package_name=com.sonos.acr2&token=1797324157-b694612139-0-a88dd802de24ccdc3bd2e81bd85bbe32",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODkwMDAwMDQ5XzIzZGY5Nzlk?filename=Sonos.xapk&is_hot=false&k=037a6198800babbaad82d618ada56e896b25588c&package_name=com.sonos.acr2&token=1797436812-a3ce5c7297-0-bbf7c0e5524d2c9dd60696f78b28a3be",
       "asset_type": "XAPK",
-      "rank": 9,
+      "rank": 13,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "8091f5a58c80dd94ccb18350b47f61ec-282e7de7c1dac310e461b029099c8aad5b9e3babf1e607218358f9c6b9be5191",
@@ -4718,11 +4764,11 @@
       "version_selector": "88.01.10-release+20260820.6b5fa78",
       "arch": "armeabi-v7a",
       "version_id": "c09f987d0af2abd257cc32c86550b3a3",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODgwMTAwMDEwXzdlNzdhMDcy?filename=Sonos.xapk&is_hot=false&k=e2918fdfa9940265ea79c929a57bd3216b23a07d&package_name=com.sonos.acr2&token=1797324157-0495fa6fff-0-ce0bcb1cc13bb34132d305c1b7b3927c",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODgwMTAwMDEwXzdlNzdhMDcy?filename=Sonos.xapk&is_hot=false&k=2fb9be58af8b472183950a3ca5080a166b25588c&package_name=com.sonos.acr2&token=1797436812-8253b8bac1-0-fe4db92f5a20199975646335a211fe76",
       "asset_type": "XAPK",
-      "rank": 10,
+      "rank": 15,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "c09f987d0af2abd257cc32c86550b3a3-2a871a20eea04198552cc96695be6ee2daff90314f4e68573d92f0491fa8bc02",
@@ -4746,11 +4792,11 @@
       "version_selector": "88.00.43-release+20260804.fcdf713",
       "arch": "armeabi-v7a",
       "version_id": "335ee3837c72877f2743b4388af9a829",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODgwMDAwMDQzXzE0ZWFjNjVm?filename=Sonos.xapk&is_hot=false&k=a157197402ba77ecbc3ef01360b90a556b23a07d&package_name=com.sonos.acr2&token=1797324157-45ed9ca64d-0-117358585c550f9eecda9ad64eee7ac3",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODgwMDAwMDQzXzE0ZWFjNjVm?filename=Sonos.xapk&is_hot=false&k=26f7244ebd7c1ac8cc9bbed852066dbe6b25588c&package_name=com.sonos.acr2&token=1797436812-79850ba793-0-23b72e86b9bcd6f49a12d17dd4b643af",
       "asset_type": "XAPK",
-      "rank": 11,
+      "rank": 16,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "335ee3837c72877f2743b4388af9a829-1f988ff43aa819d99bc640e69b0725c1bec9ebfd633e16e53fd2468af4b9e99e",
@@ -4774,11 +4820,11 @@
       "version_selector": "87.01.8-release+20260717.8187969",
       "arch": "armeabi-v7a",
       "version_id": "7d6ec8ffa0805747f32600118d38e614",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODcwMTAwMDA4X2NlYjAwMDAx?filename=Sonos.xapk&is_hot=false&k=1a0661cd5c298e469b0dc6a36b3563d16b23a07d&package_name=com.sonos.acr2&token=1797324157-8f7c56a1eb-0-3477f137be81cfa3aa30024e6eef93d5",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODcwMTAwMDA4X2NlYjAwMDAx?filename=Sonos.xapk&is_hot=false&k=5facc09dd1d728d01749b553de8128096b25588c&package_name=com.sonos.acr2&token=1797436812-df115e1092-0-2ba21b394f3145ead921db1fe7a46c19",
       "asset_type": "XAPK",
-      "rank": 12,
+      "rank": 18,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "7d6ec8ffa0805747f32600118d38e614-b5551d60a55d10e77e28d62a78edc40ac104f2c2ebdaa348ca2a5783de3308c9",
@@ -4802,11 +4848,11 @@
       "version_selector": "87.00.38-release+20260715.c25fd00",
       "arch": "armeabi-v7a",
       "version_id": "c2ad33bd5d1ae6ff1772c7460ccfc934",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODcwMDAwMDM4XzJkNzExN2I2?filename=Sonos.xapk&is_hot=false&k=dc716bd3e66668c3cc74a69ae5b229306b23a07d&package_name=com.sonos.acr2&token=1797324157-69f5147c7a-0-fd7b7f11a9bc2777f025c60b581e6b34",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODcwMDAwMDM4XzJkNzExN2I2?filename=Sonos.xapk&is_hot=false&k=08973502f1700803d1127422b455ac236b25588c&package_name=com.sonos.acr2&token=1797436812-0e78cf6b32-0-fbe1a734a4dbc42ac4f629119e78ce2b",
       "asset_type": "XAPK",
-      "rank": 13,
+      "rank": 19,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "36",
       "variant": "c2ad33bd5d1ae6ff1772c7460ccfc934-2b0981a4aa77bd9b67f2f0813764e52a3ad3dfcd3c1994e6fd8b8a28469bc85c",
@@ -4830,9 +4876,9 @@
       "version_selector": "87.00.35-release+20260627.07d7f5f",
       "arch": "armeabi-v7a",
       "version_id": "44feeb6b921bd1434bd79c538c27612d",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODcwMDAwMDM1XzE1MjI0ZWY1?filename=Sonos.xapk&is_hot=false&k=615ee9f298e8bd2fdee3334ae1c95e856b23a07d&package_name=com.sonos.acr2&token=1797324157-2b3568f27b-0-09cdd7633bf4f8658e75e40b295d6ee7",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODcwMDAwMDM1XzE1MjI0ZWY1?filename=Sonos.xapk&is_hot=false&k=ebe1f5bf74ebc61467fba7514da3f4306b25588a&package_name=com.sonos.acr2&token=1797436810-050e1490d9-0-aab550e4b24c73536eae96e9287d929b",
       "asset_type": "XAPK",
-      "rank": 14,
+      "rank": 15,
       "discovered_from": "apkpure-api",
       "sdk_context": 30,
       "sdk_version": "29",
@@ -4858,9 +4904,9 @@
       "version_selector": "86.01.5-release+20260610.d4401d2",
       "arch": "armeabi-v7a",
       "version_id": "bc375b9c1ea26b93dba2f2bb6756ae6d",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODYwMTAwMDA1XzE5YmE4OWQx?filename=Sonos.xapk&is_hot=false&k=35a010a24aa989f5f9d598324e0e304c6b23a07d&package_name=com.sonos.acr2&token=1797324157-0f1eb19d25-0-454ef3092c8ca09d123117e905a9117c",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODYwMTAwMDA1XzE5YmE4OWQx?filename=Sonos.xapk&is_hot=false&k=a9fdb40ccb2de4891e0514ebb08615686b25588a&package_name=com.sonos.acr2&token=1797436810-828c8f650e-0-dc56ae9d35ee0be079684ef5ac33c564",
       "asset_type": "XAPK",
-      "rank": 15,
+      "rank": 16,
       "discovered_from": "apkpure-api",
       "sdk_context": 30,
       "sdk_version": "29",
@@ -4880,9 +4926,9 @@
       "version_selector": "86.01.5-release+20260610.d4401d2",
       "arch": "arm64-v8a",
       "version_id": "98361d8694e819514618c22da2ffabf8",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODYwMTAwMDA1X2YzYThlZDQw?filename=Sonos.xapk&is_hot=false&k=387f82886eb64c61e678da92aa82ca3e6b23a07d&package_name=com.sonos.acr2&token=1797324157-e757d28282-0-97ca9cbf41e523ada6cc388c17e43f56",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODYwMTAwMDA1X2YzYThlZDQw?filename=Sonos.xapk&is_hot=false&k=9c496ac9f7c757d8f19bfd316af7a3cd6b25588a&package_name=com.sonos.acr2&token=1797436810-f41217b22d-0-07b282f92e4e9d3b8a766691b7b1f145",
       "asset_type": "XAPK",
-      "rank": 16,
+      "rank": 17,
       "discovered_from": "apkpure-api",
       "sdk_context": 30,
       "sdk_version": "29",
@@ -4902,9 +4948,9 @@
       "version_selector": "86.00.35-release+20260603.01dafe1",
       "arch": "armeabi-v7a",
       "version_id": "1e824cf4506f614dad4b6478ae927b26",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODYwMDAwMDM1XzMxOWYxODgy?filename=Sonos.xapk&is_hot=false&k=ea957bf8ce906690d2b073fed63e6a096b23a07d&package_name=com.sonos.acr2&token=1797324157-75a5c70ea5-0-349b30afb7db9691e7292dedaf84dc89",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODYwMDAwMDM1XzMxOWYxODgy?filename=Sonos.xapk&is_hot=false&k=1847cad0b9af06294c1f90b539cc802c6b25588a&package_name=com.sonos.acr2&token=1797436810-fa6d9f08d9-0-0092198ea415b7da3451668937e9639a",
       "asset_type": "XAPK",
-      "rank": 17,
+      "rank": 18,
       "discovered_from": "apkpure-api",
       "sdk_context": 30,
       "sdk_version": "29",
@@ -4924,9 +4970,9 @@
       "version_selector": "86.00.35-release+20260603.01dafe1",
       "arch": "arm64-v8a",
       "version_id": "8680513bb0453f4b7fa263f658c84cae",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODYwMDAwMDM1XzdiZGVmYTkx?filename=Sonos.xapk&is_hot=false&k=013298cccc8cd61b09ee01c06c9e2c146b23a07d&package_name=com.sonos.acr2&token=1797324157-a309a076cd-0-2b55e90607e351325c49feae803ff72a",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODYwMDAwMDM1XzdiZGVmYTkx?filename=Sonos.xapk&is_hot=false&k=1cd0e816e3c3e74f31d2463e6408b0296b25588a&package_name=com.sonos.acr2&token=1797436810-2b3e1d3da9-0-015b95eb38f717e4a5a28c4d61d423a0",
       "asset_type": "XAPK",
-      "rank": 18,
+      "rank": 19,
       "discovered_from": "apkpure-api",
       "sdk_context": 30,
       "sdk_version": "29",
@@ -4990,11 +5036,11 @@
       "version_selector": "11.16.2",
       "arch": "arm64-v8a",
       "version_id": "adee31c6160c6424f8b9f1ba6b84fc9f",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIzODMxMjJfN2RjMjhiMTA?filename=Sonos+S1+Controller.apk&is_hot=false&k=59795a81bba3f5c8bf78faba7b26a2c46b23a080&package_name=com.sonos.acr&token=1797324160-e6c04cd43c-0-3cb02f00f165418f16ea6134ce84fc52",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIzODMxMjJfN2RjMjhiMTA?filename=Sonos+S1+Controller.apk&is_hot=false&k=0295ca35b8bc6fde83cb2069ff5de05e6b25588d&package_name=com.sonos.acr&token=1797436813-89d89f1367-0-ff50dd9850fad3577a753f185a5f82db",
       "asset_type": "APK",
       "rank": 0,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "37",
       "variant": "adee31c6160c6424f8b9f1ba6b84fc9f-ca8a7562a4146709af779f7b0e131be2b3ff7b5d214c3603b93fc428a8cd4901",
@@ -5021,11 +5067,11 @@
       "version_selector": "11.16.1",
       "arch": "arm64-v8a",
       "version_id": "7b5168c2553c98d2f72eb314fc89e572",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIzNzQxNzFfZWQzNDRiMzY?filename=Sonos+S1+Controller.apk&is_hot=false&k=93dd1e909fb8f27362c8c29eea6d32976b23a080&package_name=com.sonos.acr&token=1797324160-4e2fcdc18e-0-b850ed15b1bff7a2661861a855a64542",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIzNzQxNzFfZWQzNDRiMzY?filename=Sonos+S1+Controller.apk&is_hot=false&k=f823aad933d50bd375aeb316a56844a46b25588d&package_name=com.sonos.acr&token=1797436813-88be6530f2-0-85232a162720f71f4e6e6f1d9ceb5f64",
       "asset_type": "APK",
       "rank": 1,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "36",
       "variant": "7b5168c2553c98d2f72eb314fc89e572-bd2c7ccd6c1905137346b63a65e9415f3372c1e14c08f9a4dd3efb05a59dcbdc",
@@ -5052,11 +5098,11 @@
       "version_selector": "11.16.1",
       "arch": "armeabi-v7a",
       "version_id": "7f7e4d797a140daf3e23d853286ee45b",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIzNzQxNzBfM2RhMTNhYTk?filename=Sonos+S1+Controller.apk&is_hot=false&k=9e26e0924a8a3b7673ca58d09c4245736b23a080&package_name=com.sonos.acr&token=1797324160-66b3be30c7-0-6bb46c2625cf536e2c5b618beb5e24a4",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIzNzQxNzBfM2RhMTNhYTk?filename=Sonos+S1+Controller.apk&is_hot=false&k=172c82a21e6d3894c3a20fc2dbb14bbb6b25588d&package_name=com.sonos.acr&token=1797436813-e577cc8326-0-9c8dba40caf88a67893775d7b8152ca5",
       "asset_type": "APK",
       "rank": 2,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "36",
       "variant": "7f7e4d797a140daf3e23d853286ee45b-af3df08920db43aa8bce70a4be68ca8a2e901e549502e5685b06f5f3c905c577",
@@ -5083,11 +5129,11 @@
       "version_selector": "11.16",
       "arch": "arm64-v8a",
       "version_id": "d83ff5057069ccf8e33ff2513821950e",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNzExOTFfNGJhODI2ODE?filename=Sonos+S1+Controller.apk&is_hot=false&k=199cc5c65b307842dd1f7b946a7985a36b23a080&package_name=com.sonos.acr&token=1797324160-214c2e5f36-0-e069978089a3b89ee557ac6ef6c381c0",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNzExOTFfNGJhODI2ODE?filename=Sonos+S1+Controller.apk&is_hot=false&k=c2900131fba402160c41e0dabe84c63c6b25588d&package_name=com.sonos.acr&token=1797436813-7e6ad4b659-0-5a70254e0eccd8a410a3e45b61890f98",
       "asset_type": "APK",
       "rank": 3,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "36",
       "variant": "d83ff5057069ccf8e33ff2513821950e-24345b0ff3f56c896b1d420008f24e5e1a6a4f37de73d8da3d5249bdae29b77a",
@@ -5114,11 +5160,11 @@
       "version_selector": "11.16",
       "arch": "arm64-v8a",
       "version_id": "9eb6e74cb205075b44fa024be7b8367d",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNzExOTFfNGJhODI2ODE?filename=Sonos+S1+Controller.apk&is_hot=false&k=199cc5c65b307842dd1f7b946a7985a36b23a080&package_name=com.sonos.acr&token=1797324160-f323b49566-0-720a6db7e4f16002ccfe042f49997a43",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNzExOTFfNGJhODI2ODE?filename=Sonos+S1+Controller.apk&is_hot=false&k=c2900131fba402160c41e0dabe84c63c6b25588d&package_name=com.sonos.acr&token=1797436813-bb8fc81178-0-8a116453ed73b75e9a810d85a95427d4",
       "asset_type": "APK",
       "rank": 4,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "36",
       "variant": "9eb6e74cb205075b44fa024be7b8367d-24345b0ff3f56c896b1d420008f24e5e1a6a4f37de73d8da3d5249bdae29b77a",
@@ -5145,11 +5191,11 @@
       "version_selector": "11.16",
       "arch": "armeabi-v7a",
       "version_id": "7cd7c390a9e15f86a10cdb0bd9d58614",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNzExOTBfMTY0MTU0MWI?filename=Sonos+S1+Controller.apk&is_hot=false&k=421b96b6c44077678134a7b69bf321b16b23a080&package_name=com.sonos.acr&token=1797324160-f28419c632-0-0caddf8d8e61df67f29147286dfe9d5f",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNzExOTBfMTY0MTU0MWI?filename=Sonos+S1+Controller.apk&is_hot=false&k=140bcd11c4cdb4407193a0e2ea9963bd6b25588d&package_name=com.sonos.acr&token=1797436813-922c31dd4f-0-caa751662f5ebdf4b60f644ad31b16a9",
       "asset_type": "APK",
       "rank": 5,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "36",
       "variant": "7cd7c390a9e15f86a10cdb0bd9d58614-406ce14516ef13aee6872075b534611c58d08de2e9b89526b7e53e026535efa9",
@@ -5176,11 +5222,11 @@
       "version_selector": "11.15.4",
       "arch": "arm64-v8a",
       "version_id": "385a20d8ccea7b139e357134553c6650",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNjcwODFfZjVhOWRkYTk?filename=Sonos+S1+Controller.apk&is_hot=false&k=7ee50e5749c23bbc36b6f33a27b000926b23a080&package_name=com.sonos.acr&token=1797324160-905e6f78a5-0-e34e7fb44e6ec7554bd1becf113ea29e",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNjcwODFfZjVhOWRkYTk?filename=Sonos+S1+Controller.apk&is_hot=false&k=6ef7264ea2b5b70f8912bd005a07bf8e6b25588d&package_name=com.sonos.acr&token=1797436813-53cccbd08e-0-58d9679a1dd008722f6e3384b825d47d",
       "asset_type": "APK",
       "rank": 6,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "34",
       "variant": "385a20d8ccea7b139e357134553c6650-ccb4cc3282507b1228f4552c1cfdcfdeb6df03cb2f6a0e604ff5bf8653000d2f",
@@ -5207,11 +5253,11 @@
       "version_selector": "11.15.4",
       "arch": "armeabi-v7a",
       "version_id": "d15b7e49a5565371c02bf3fe383abb30",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNjcwODBfYjVhZTJlMDk?filename=Sonos+S1+Controller.apk&is_hot=false&k=2472d5f3f00c3573a6c9d2508f30956f6b23a080&package_name=com.sonos.acr&token=1797324160-47eb3639b2-0-c77f1856901add7d0a168c3e9fba7e63",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNjcwODBfYjVhZTJlMDk?filename=Sonos+S1+Controller.apk&is_hot=false&k=b1758fd5e8bda8d06a72c29731c859e66b25588d&package_name=com.sonos.acr&token=1797436813-78d14e6fce-0-9e2c636798ad2a098818e238dfb7cb09",
       "asset_type": "APK",
       "rank": 7,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "34",
       "variant": "d15b7e49a5565371c02bf3fe383abb30-f0231bbec19cd5e8efde73fd841ab7290ddc03b07aa23908594c3a97028ab386",
@@ -5238,11 +5284,11 @@
       "version_selector": "11.15.2",
       "arch": "arm64-v8a",
       "version_id": "71b6644e77af8ff36a082337b4b7e9ec",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNjEzMDFfZTg0N2IzOGY?filename=Sonos+S1+Controller.apk&is_hot=false&k=350de11d7f60adfad0388d4f960ce8306b23a080&package_name=com.sonos.acr&token=1797324160-4d48e8c6a3-0-b51c681a3bf5530929e6a4741b29d52f",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNjEzMDFfZTg0N2IzOGY?filename=Sonos+S1+Controller.apk&is_hot=false&k=a0e7a599f9acdb21ede6d64a90e054d86b25588d&package_name=com.sonos.acr&token=1797436813-6ae871772d-0-42b070b3d8e55b7a78d5ec75878e43fa",
       "asset_type": "APK",
       "rank": 8,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "34",
       "variant": "71b6644e77af8ff36a082337b4b7e9ec-4e369cc2dbc77316f1736fd0484809e9062ae501e046137efcf57e919140c906",
@@ -5269,11 +5315,11 @@
       "version_selector": "11.15.2",
       "arch": "armeabi-v7a",
       "version_id": "239c41a755801d209c5a62179ed14911",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNjEzMDBfZDBkM2Q3ZGY?filename=Sonos+S1+Controller.apk&is_hot=false&k=37b55345c8984aa18b0ddc53aa312d486b23a080&package_name=com.sonos.acr&token=1797324160-e9465e0930-0-a01069a90059c9b5f4e475beed08886c",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNjEzMDBfZDBkM2Q3ZGY?filename=Sonos+S1+Controller.apk&is_hot=false&k=6977838928b57d6ed9b0cd1365c6dfc56b25588d&package_name=com.sonos.acr&token=1797436813-4c5223b961-0-f80ed42d0b9dbbcfef8de0e2d773f205",
       "asset_type": "APK",
       "rank": 9,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "34",
       "variant": "239c41a755801d209c5a62179ed14911-003ece221f087955538a7a611bf88d023cbb195443dc370473ed906958cd2618",
@@ -5300,11 +5346,11 @@
       "version_selector": "11.15.1",
       "arch": "arm64-v8a",
       "version_id": "23ec8ca292cee347309e6515763f364d",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNjExNjFfZWQ1MjlhMzY?filename=Sonos+S1+Controller.apk&is_hot=false&k=7dfa3baf0d148f1cca9d1f5c01d1a0bf6b23a080&package_name=com.sonos.acr&token=1797324160-a666396c6e-0-5a1fad61e69a82b4837e42d15cbb9cc0",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNjExNjFfZWQ1MjlhMzY?filename=Sonos+S1+Controller.apk&is_hot=false&k=9c0c3fb798d57abd09dca9d859cca3716b25588d&package_name=com.sonos.acr&token=1797436813-5c74346d4d-0-b122a07a9990c3e5b48ee71c84c8f76a",
       "asset_type": "APK",
       "rank": 10,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "34",
       "variant": "23ec8ca292cee347309e6515763f364d-92208866210cad610d68022055f311d7078b251997fee4073d6facdba7679131",
@@ -5331,11 +5377,11 @@
       "version_selector": "11.15.1",
       "arch": "armeabi-v7a",
       "version_id": "4e6d2c96ff32d572c4a41ea3d5bb6293",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNjExNjBfYWFlOTYxZjE?filename=Sonos+S1+Controller.apk&is_hot=false&k=d6b737a0289032e0ad15140355207faf6b23a080&package_name=com.sonos.acr&token=1797324160-312795e15b-0-c88973b936ed8b0c2d7e38c33fb8ffff",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNjExNjBfYWFlOTYxZjE?filename=Sonos+S1+Controller.apk&is_hot=false&k=9a8ce876956be327e5c7bdd600a405696b25588d&package_name=com.sonos.acr&token=1797436813-2b951c45a7-0-a8b66fc68f89860542ce9d910bf03cd4",
       "asset_type": "APK",
       "rank": 11,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "34",
       "variant": "4e6d2c96ff32d572c4a41ea3d5bb6293-8a75f3b10b66f87190aa541172356a76fab5b5b2683babc46a1bfd5b02dc787c",
@@ -5362,11 +5408,11 @@
       "version_selector": "11.15",
       "arch": "arm64-v8a",
       "version_id": "549c0793dd4b828c09193e6e77eadc6b",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNTkxMzFfZWU4ZDg0MmI?filename=Sonos+S1+Controller.apk&is_hot=false&k=553636dbc847015f038c955123f449946b23a080&package_name=com.sonos.acr&token=1797324160-0f0856f446-0-0a24b826466ebc93d6678523c1377df7",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNTkxMzFfZWU4ZDg0MmI?filename=Sonos+S1+Controller.apk&is_hot=false&k=23e9998256c57d1ebb0ba31154bb57dc6b25588d&package_name=com.sonos.acr&token=1797436813-426bce77eb-0-1b4f0d25cfb5eaf97593028951881abc",
       "asset_type": "APK",
       "rank": 12,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "34",
       "variant": "549c0793dd4b828c09193e6e77eadc6b-7c50a4d1bb8b5876645b1aac45b8246380462af5076ef690722141098601bdee",
@@ -5393,11 +5439,11 @@
       "version_selector": "11.15",
       "arch": "armeabi-v7a",
       "version_id": "6fb6fef2ecfbde058921fd6414043e27",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNTkxMzBfOGQwMGEwMDY?filename=Sonos+S1+Controller.apk&is_hot=false&k=f863b176b7f065047083c76cedee7eb16b23a080&package_name=com.sonos.acr&token=1797324160-08dc180e05-0-ee724771a21551efbc3572f9dda94245",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIyNTkxMzBfOGQwMGEwMDY?filename=Sonos+S1+Controller.apk&is_hot=false&k=9bbaefeea79644e82a3ef0f629a6c1806b25588d&package_name=com.sonos.acr&token=1797436813-b42c0b1595-0-738713f11d4d7d1cec9c31d086b1685a",
       "asset_type": "APK",
       "rank": 13,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "34",
       "variant": "6fb6fef2ecfbde058921fd6414043e27-dd0b03191312a8491a16dd7437b0e297b13eba270d7fa8f53675a15ff4bf91fd",
@@ -5424,11 +5470,11 @@
       "version_selector": "11.14",
       "arch": "arm64-v8a",
       "version_id": "625d571cb3abc8bae23253e51e0fe838",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIxNTAyODFfZWZiZDEwZTU?filename=Sonos+S1+Controller.apk&is_hot=false&k=aa59bcbd4a973c89e4d8a7d207f827da6b23a080&package_name=com.sonos.acr&token=1797324160-4089d31eff-0-ca2e1833d40d951c572ef1048cba6496",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIxNTAyODFfZWZiZDEwZTU?filename=Sonos+S1+Controller.apk&is_hot=false&k=125807d2df3c4a7994c80b37fc9372e46b25588d&package_name=com.sonos.acr&token=1797436813-94d583fa1a-0-ad36b6819cc053e15c2167b70f8dbcf2",
       "asset_type": "APK",
       "rank": 14,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "33",
       "variant": "625d571cb3abc8bae23253e51e0fe838-c2ab005b97138e8b4d4ee0bfeeb5bd9e5ba524b0cb40b3feb5e36a61e03c3861",
@@ -5455,11 +5501,11 @@
       "version_selector": "11.14",
       "arch": "armeabi-v7a",
       "version_id": "6a420a0c088131f792f5812ea409b5a6",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIxNTAyODBfOGI5ZmZmMGQ?filename=Sonos+S1+Controller.apk&is_hot=false&k=a06474fd8318ef25662fff96762c6ea36b23a080&package_name=com.sonos.acr&token=1797324160-ad8955a6f2-0-2548e208c5d2f2b5a2c410b09497cbdc",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzIxNTAyODBfOGI5ZmZmMGQ?filename=Sonos+S1+Controller.apk&is_hot=false&k=7d40a53c2dfd5a8ac9cbe01bdf0626e66b25588d&package_name=com.sonos.acr&token=1797436813-76505ee24f-0-357bc24842ee54a2f5309aa404fb7df9",
       "asset_type": "APK",
       "rank": 15,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "33",
       "variant": "6a420a0c088131f792f5812ea409b5a6-3411e90a29bf1feba0b3d321b597ee7419be6d94470cdd03e8b96232fcd9c05d",
@@ -5486,11 +5532,11 @@
       "version_selector": "11.12",
       "arch": "arm64-v8a",
       "version_id": "07bc77e499ce670aac6444fd8076ba09",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzE5NDYzMTFfZWVmMmMzYTc?filename=Sonos+S1+Controller.apk&is_hot=false&k=633f5340bdb26dd679b364a66a6791076b23a080&package_name=com.sonos.acr&token=1797324160-a9c730c1c0-0-a81f2bd1cecb12f335bfa9cab0df51aa",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzE5NDYzMTFfZWVmMmMzYTc?filename=Sonos+S1+Controller.apk&is_hot=false&k=86899a3b1a4e3c5bd68bad1555f7e8356b25588d&package_name=com.sonos.acr&token=1797436813-35e7c54d99-0-e700c6d61656ce293d73fc6bef7ec227",
       "asset_type": "APK",
       "rank": 16,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "33",
       "variant": "07bc77e499ce670aac6444fd8076ba09-d542b4db678feff4fafa588fe9ff7259069720098e866f29277f69391c6b1bd4",
@@ -5517,11 +5563,11 @@
       "version_selector": "11.12",
       "arch": "armeabi-v7a",
       "version_id": "e436a8d29c0a607f82fa6115e1817917",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzE5NDYzMTBfNTMyYTM5OTc?filename=Sonos+S1+Controller.apk&is_hot=false&k=82e13b83cf31f8317fcef28f7030a8216b23a080&package_name=com.sonos.acr&token=1797324160-5cf2fdbcc5-0-60ad0efcaf390e127cf11c075b77fbab",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzE5NDYzMTBfNTMyYTM5OTc?filename=Sonos+S1+Controller.apk&is_hot=false&k=c0e63423f5f3cab91b830d34cbc469d96b25588d&package_name=com.sonos.acr&token=1797436813-694dfaaa67-0-bf3443febe038e854bd87977672d05c9",
       "asset_type": "APK",
       "rank": 17,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "33",
       "variant": "e436a8d29c0a607f82fa6115e1817917-058d4222a20b8a9592096c8ae7f67cb24b28929e70cecb1dc09331affaf3c417",
@@ -5548,11 +5594,11 @@
       "version_selector": "11.11",
       "arch": "arm64-v8a",
       "version_id": "f640fc938ec85d5e765e9d9691bd7e63",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzE4NDQyMzFfZDRmMTg2OWI?filename=Sonos+S1+Controller.apk&is_hot=false&k=f8079d116bc24f0e69471e0fdfa839226b23a080&package_name=com.sonos.acr&token=1797324160-119b023185-0-730253a879adcaf3ab20627255fa8253",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzE4NDQyMzFfZDRmMTg2OWI?filename=Sonos+S1+Controller.apk&is_hot=false&k=9ce4d50260d7e3702b9f6ad0721f13ff6b25588d&package_name=com.sonos.acr&token=1797436813-d16fccaf1f-0-df37c4a0d0009ae44fbb642af74b2a23",
       "asset_type": "APK",
       "rank": 18,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "33",
       "variant": "f640fc938ec85d5e765e9d9691bd7e63-207ea1f873ae8794635f8e44cc763c7f54e63ca66adf4b3456011ee6301fe8e9",
@@ -5579,11 +5625,11 @@
       "version_selector": "11.11",
       "arch": "armeabi-v7a",
       "version_id": "d7d24700950f6602409540ae4cf213df",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzE4NDQyMzBfM2M2MjUwYmM?filename=Sonos+S1+Controller.apk&is_hot=false&k=e650dc7d9e4568cacbb27e97fd4577516b23a080&package_name=com.sonos.acr&token=1797324160-7c00d2d240-0-3328c4cd8c910c06d63ce89d9505b68a",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzE4NDQyMzBfM2M2MjUwYmM?filename=Sonos+S1+Controller.apk&is_hot=false&k=2ea2cef1dd198cbcb44f6240fc6960826b25588d&package_name=com.sonos.acr&token=1797436813-ca3761e774-0-5019666cf8be7a692de21e351fa1ecf0",
       "asset_type": "APK",
       "rank": 19,
       "discovered_from": "apkpure-api",
-      "sdk_context": 26,
+      "sdk_context": 37,
       "sdk_version": "26",
       "target_sdk_version": "33",
       "variant": "d7d24700950f6602409540ae4cf213df-40264ba3b1a95b4fe3ce87043e41000f1f733b0efb7d7a73a0fed634fbda6e2d",
@@ -5610,11 +5656,11 @@
       "version_selector": "91.01.7-release+20261103.afb484e",
       "arch": "arm64-v8a",
       "version_id": "8299a4342c97480de0a3481336ce5b14",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDQwMTAwN18yMDAwMmM2NQ?filename=Sonos.xapk&is_hot=false&k=083444051c7ef7060588142728c551846b23a07c&package_name=com.sonos.acr2&token=1797324156-5128b293a8-0-e31800b6ee88358a1968880b148e720f",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDQwMTAwN18yMDAwMmM2NQ?filename=Sonos.xapk&is_hot=false&k=b8bd914b4f989c40db85cd3a87d075ad6b25588c&package_name=com.sonos.acr2&token=1797436812-044e51a19a-0-c40b5f4f269298e132a246ba85f83a1c",
       "asset_type": "XAPK",
-      "rank": 4,
+      "rank": 5,
       "discovered_from": "apkpure-api",
-      "sdk_context": 32,
+      "sdk_context": 37,
       "sdk_version": "32",
       "target_sdk_version": "36",
       "variant": "8299a4342c97480de0a3481336ce5b14-bda5e4beaea410b88da4668d804afa437b9ec87b46c5321d8ab38dcb30b23aa2",
@@ -5635,11 +5681,11 @@
       "version_selector": "90.00.43-release+20261006.65c4a1e",
       "arch": "arm64-v8a",
       "version_id": "c133882e58ecf57a2ef8c0430ebcc774",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDEwMDA0M185ZTlkYzM5MA?filename=Sonos.xapk&is_hot=false&k=fafe1c09dfb1a9a11c14aefa4b52cbae6b23a07c&package_name=com.sonos.acr2&token=1797324156-60ea8636d9-0-16038d574161a76741ca4d51d7555911",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDEwMDA0M185ZTlkYzM5MA?filename=Sonos.xapk&is_hot=false&k=61ade23d39a1a28dad613afa5b2c642a6b25588c&package_name=com.sonos.acr2&token=1797436812-f3a558ebba-0-48cdb77d6261a7b44267597b7454c7fe",
       "asset_type": "XAPK",
-      "rank": 8,
+      "rank": 9,
       "discovered_from": "apkpure-api",
-      "sdk_context": 32,
+      "sdk_context": 37,
       "sdk_version": "32",
       "target_sdk_version": "36",
       "variant": "c133882e58ecf57a2ef8c0430ebcc774-a3a1e4ea2d948082fd12b5da38d9ed6ebd6b59f33fcf4121e1cb7f78ebc0e1e2",
@@ -5660,11 +5706,11 @@
       "version_selector": "89.01.11-release+20260917.7f4c363",
       "arch": "armeabi-v7a",
       "version_id": "4bde7b01852dc9e38fffa3892d88bcf6",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDAwMTAxMV83MWY3NGQ1OQ?filename=Sonos.xapk&is_hot=false&k=624fbe1362af21375b63626d2c02a2ed6b23a07c&package_name=com.sonos.acr2&token=1797324156-28e69dd146-0-797fc9b99e93d7661803aec185ca287e",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDAwMTAxMV83MWY3NGQ1OQ?filename=Sonos.xapk&is_hot=false&k=ad2db6930e146ddc58d8fd6f30853f446b25588c&package_name=com.sonos.acr2&token=1797436812-ccdcc73eaa-0-9f742b4b286e36251ecb34791e1b217d",
       "asset_type": "XAPK",
-      "rank": 10,
+      "rank": 11,
       "discovered_from": "apkpure-api",
-      "sdk_context": 32,
+      "sdk_context": 37,
       "sdk_version": "32",
       "target_sdk_version": "36",
       "variant": "4bde7b01852dc9e38fffa3892d88bcf6-e18e9f933a2718a68088b64624f16f463d8f0d53ce187991339ace983ddba024",
@@ -5685,11 +5731,11 @@
       "version_selector": "89.00.49-release+20260831.6cdc927",
       "arch": "arm64-v8a",
       "version_id": "b153575dde37e175c061d435a2f079c6",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODkwMDAwMDQ5XzRkNjNiNTE0?filename=Sonos.xapk&is_hot=false&k=23506f482a6db69f825e66918a90cf1e6b23a07c&package_name=com.sonos.acr2&token=1797324156-481cbe799c-0-4ec61bcf649a089f2b0f59af1c7c63e8",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODkwMDAwMDQ5XzRkNjNiNTE0?filename=Sonos.xapk&is_hot=false&k=c040cd8d4f193a10771db1181b9587446b25588c&package_name=com.sonos.acr2&token=1797436812-b5edd62480-0-d1d3cb55799f1718fd176a1e16f2a646",
       "asset_type": "XAPK",
-      "rank": 13,
+      "rank": 14,
       "discovered_from": "apkpure-api",
-      "sdk_context": 32,
+      "sdk_context": 37,
       "sdk_version": "32",
       "target_sdk_version": "36",
       "variant": "b153575dde37e175c061d435a2f079c6-0d3c2787e64bd93d5692e68000eec9b3955dacf776344673687f4d5164cb226e",
@@ -5710,11 +5756,11 @@
       "version_selector": "88.00.43-release+20260804.fcdf713",
       "arch": "arm64-v8a",
       "version_id": "fddda97a5e00d5650886e50aa1cc45f6",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODgwMDAwMDQzXzU5YzdiODkz?filename=Sonos.xapk&is_hot=false&k=618e0a56a7fb8b118048e48007decea76b23a07c&package_name=com.sonos.acr2&token=1797324156-b0799c3170-0-e7ba023a077efa9d20220a4a38255215",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODgwMDAwMDQzXzU5YzdiODkz?filename=Sonos.xapk&is_hot=false&k=22e06146643c6e1cdbda3982373d17466b25588c&package_name=com.sonos.acr2&token=1797436812-1e99c29d4e-0-ce46eaeb0eb98e6126f60465d3714837",
       "asset_type": "XAPK",
-      "rank": 16,
+      "rank": 17,
       "discovered_from": "apkpure-api",
-      "sdk_context": 32,
+      "sdk_context": 37,
       "sdk_version": "32",
       "target_sdk_version": "36",
       "variant": "fddda97a5e00d5650886e50aa1cc45f6-1a924d6e1261ca77500cee5f398ff7fb85e097f2897ed450559e68c71d05c511",
@@ -5760,7 +5806,7 @@
       "version_selector": "80.29.6-release+20250918.549b8db",
       "arch": "arm64-v8a",
       "version_id": "6fd8e7cfcba4e54f7725a19a46f3a2d2",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODAyOTAwMDA2X2I3NGNjY2U5?filename=Sonos.xapk&is_hot=false&k=ee3a237eb00e9b134ed5615fb342a0b96b23a07f&package_name=com.sonos.acr2&token=1797324159-0c420607d1-0-b161848b408b0fe9c27d734988d09eba",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfODAyOTAwMDA2X2I3NGNjY2U5?filename=Sonos.xapk&is_hot=false&k=06d72b770997c1747677af35d231cf876b25588b&package_name=com.sonos.acr2&token=1797436811-a711a1e2e9-0-20c4f4b8bb1ae09c67db90d55a56b581",
       "asset_type": "XAPK",
       "rank": 0,
       "discovered_from": "apkpure-api",
@@ -5848,7 +5894,7 @@
       "version_selector": "11.2.6",
       "arch": "arm64-v8a",
       "version_id": "89ad7359e3265fff295b6a87fdd68df0",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzA1ODcwMTFfMjE1NGUyNmE?filename=Sonos+S1+Controller.apk&is_hot=false&k=d565ba1719710a24ac8b7c1b8d22839d6b23a081&package_name=com.sonos.acr&token=1797324161-a9956c8c03-0-08f3b27ec56a9924d7406509237d793a",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzA1ODcwMTFfMjE1NGUyNmE?filename=Sonos+S1+Controller.apk&is_hot=false&k=09e31213e3bfc69e684932a0fc1ac3cd6b25588d&package_name=com.sonos.acr&token=1797436813-3cec8e2320-0-aa8d28a3f406d88011877a980866df43",
       "asset_type": "APK",
       "rank": 0,
       "discovered_from": "apkpure-api",
@@ -5869,7 +5915,7 @@
       "version_selector": "11.2.6",
       "arch": "armeabi-v7a",
       "version_id": "115883c7e368cc80090a869e91e2c7eb",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzA1ODcwMTBfZjEyZTNjNGI?filename=Sonos+S1+Controller.apk&is_hot=false&k=c0b6f633afd90de84628eb6389214b446b23a081&package_name=com.sonos.acr&token=1797324161-b60ed8089e-0-2d2074a9d3fe21cf8867f3edc529a853",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzA1ODcwMTBfZjEyZTNjNGI?filename=Sonos+S1+Controller.apk&is_hot=false&k=b9f1e074140dea0c227edb0447c9b1526b25588d&package_name=com.sonos.acr&token=1797436813-32b111c80e-0-096b833a6f926edda9bb85b6f63eb5d4",
       "asset_type": "APK",
       "rank": 1,
       "discovered_from": "apkpure-api",
@@ -5890,7 +5936,7 @@
       "version_selector": "11.2.5",
       "arch": "arm64-v8a",
       "version_id": "c55f983c9accfebb67885643fcf62f47",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzA0ODYxMDJfNTlmOTdiYzY?filename=Sonos+S1+Controller.apk&is_hot=false&k=2461f7ae0fc5f9bbad9f7ab18d2a04896b23a081&package_name=com.sonos.acr&token=1797324161-214367ec0d-0-2e81d733bebcd88c3dcece8d59628026",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzA0ODYxMDJfNTlmOTdiYzY?filename=Sonos+S1+Controller.apk&is_hot=false&k=4c48d33d66dd31a46fab7a0058a2f6c06b25588d&package_name=com.sonos.acr&token=1797436813-ebf0425d7e-0-7e55dbbdee51d50b9fe65ce0b46e3030",
       "asset_type": "APK",
       "rank": 2,
       "discovered_from": "apkpure-api",
@@ -5911,7 +5957,7 @@
       "version_selector": "11.2.5",
       "arch": "armeabi-v7a",
       "version_id": "606eda647938fb7671bb67148a992c30",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzA0ODYxMDFfYzhkMGJmNDU?filename=Sonos+S1+Controller.apk&is_hot=false&k=cf4d619e9e5dc98494e77ce3226025986b23a081&package_name=com.sonos.acr&token=1797324161-22877108a9-0-56bf9a29a8eacd044dc0455257de480e",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzA0ODYxMDFfYzhkMGJmNDU?filename=Sonos+S1+Controller.apk&is_hot=false&k=082e92bca9ca40647e1bc9f0392598c36b25588d&package_name=com.sonos.acr&token=1797436813-d26bd7aa56-0-93131b2102813006deb3fb36aba981de",
       "asset_type": "APK",
       "rank": 3,
       "discovered_from": "apkpure-api",
@@ -5932,7 +5978,7 @@
       "version_selector": "11.2.4",
       "arch": "arm64-v8a",
       "version_id": "c88fbd7a22bb1a5cd60badbff80761b6",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzA0ODMyMjFfNDU2OWMyMGE?filename=Sonos+S1+Controller.apk&is_hot=false&k=d2cdeb089f4aa6dd06359415b9bbc1c26b23a081&package_name=com.sonos.acr&token=1797324161-05b86464c7-0-fa514e62b5ded801374bf510e8d21f12",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzA0ODMyMjFfNDU2OWMyMGE?filename=Sonos+S1+Controller.apk&is_hot=false&k=d71a6fe0b9666243fc3b3c0f5ca758306b25588d&package_name=com.sonos.acr&token=1797436813-e9dca2c0c6-0-b19dd677920e688284d73b4c8aeb34a1",
       "asset_type": "APK",
       "rank": 4,
       "discovered_from": "apkpure-api",
@@ -5953,7 +5999,7 @@
       "version_selector": "11.2.4",
       "arch": "armeabi-v7a",
       "version_id": "6d6c4adfce34316a52a99c4946829abd",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzA0ODMyMjBfYWFmODhjYjU?filename=Sonos+S1+Controller.apk&is_hot=false&k=7bce3bb53c5093ff51d324f7126498f06b23a081&package_name=com.sonos.acr&token=1797324161-007f21408e-0-a181f78a1ba59887813747083a3555a2",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzA0ODMyMjBfYWFmODhjYjU?filename=Sonos+S1+Controller.apk&is_hot=false&k=c0492f8656a58e2cde67bf08cf3a7c7a6b25588d&package_name=com.sonos.acr&token=1797436813-f5e20dacc6-0-f6e878f232f34c2e772063dba7134d08",
       "asset_type": "APK",
       "rank": 5,
       "discovered_from": "apkpure-api",
@@ -5974,7 +6020,7 @@
       "version_selector": "11.2.3",
       "arch": "arm64-v8a",
       "version_id": "cc506288c65cc2223c8373f746ac0ab4",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzAzODEwOTFfMTI3YzllNjc?filename=Sonos+S1+Controller.apk&is_hot=false&k=862cf86a185c1ae23bd50bae401f298a6b23a081&package_name=com.sonos.acr&token=1797324161-d066a72ca4-0-47c51bde6a82f34d9278efbea4cf2f98",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzAzODEwOTFfMTI3YzllNjc?filename=Sonos+S1+Controller.apk&is_hot=false&k=2319ba886e9c5ae5e13069da0f9eaec46b25588d&package_name=com.sonos.acr&token=1797436813-c1b6c468aa-0-2a617ee030ac60e12b0bb9d84afe15cb",
       "asset_type": "APK",
       "rank": 6,
       "discovered_from": "apkpure-api",
@@ -5995,7 +6041,7 @@
       "version_selector": "11.2.3",
       "arch": "armeabi-v7a",
       "version_id": "d959ded06d1c1daf62f540e317fbf2a4",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzAzODEwOTBfZDZmODVkNw?filename=Sonos+S1+Controller.apk&is_hot=false&k=c698c763546f5bf38c56c0b1ea21ceff6b23a081&package_name=com.sonos.acr&token=1797324161-bb34c21a9a-0-2afa9565893a0332766a40502558ed01",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NzAzODEwOTBfZDZmODVkNw?filename=Sonos+S1+Controller.apk&is_hot=false&k=9aa4956afc36f42c8138a8c6cfec95e56b25588d&package_name=com.sonos.acr&token=1797436813-e01ec5902a-0-6ba122f4548ddb93a04cbcd5df2348b7",
       "asset_type": "APK",
       "rank": 7,
       "discovered_from": "apkpure-api",
@@ -6016,7 +6062,7 @@
       "version_selector": "10.6.2",
       "arch": "armeabi-v7a",
       "version_id": "04eba3c5d96d02c3d0d2ed5b711d81d0",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NDAyNzMwNjBfN2ZjYmIyYTQ?filename=Sonos+S1+Controller.apk&is_hot=false&k=0f9d4a67c1fe15277e4d60c8942f3a366b23a082&package_name=com.sonos.acr&token=1797324162-1750dfa3fb-0-b84ed9c6a1beec103798bc0c14dd8c31",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl81NDAyNzMwNjBfN2ZjYmIyYTQ?filename=Sonos+S1+Controller.apk&is_hot=false&k=818a16ae04ca4c1f295adc8c7ef9ad2f6b25588e&package_name=com.sonos.acr&token=1797436814-69c0e09c20-0-2eaa200becbb7e97ee8ec5c696c5b20f",
       "asset_type": "APK",
       "rank": 0,
       "discovered_from": "apkpure-api",
@@ -6040,7 +6086,7 @@
       "version_selector": "8.6",
       "arch": "armeabi",
       "version_id": "6ef9e7ce5574598db092ab89d95bb5f0",
-      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl80MzAzNTQwMzBfZGFkMmJlYzU?filename=Sonos+S1+Controller.apk&is_hot=false&k=45faae9d11f8bebc0e62dfd1597432256b23a083&package_name=com.sonos.acr&token=1797324163-abe209c0bf-0-be3be5a10e533e13c0e005bd64c454a7",
+      "asset_url": "https://data.winudf.com/APK/Y29tLnNvbm9zLmFjcl80MzAzNTQwMzBfZGFkMmJlYzU?filename=Sonos+S1+Controller.apk&is_hot=false&k=4daf13d122aa202e6b7dba6c504f1cd26b25588f&package_name=com.sonos.acr&token=1797436815-22e20e1207-0-23273dd49f55312aaa6b4ee557f78a5c",
       "asset_type": "APK",
       "rank": 0,
       "discovered_from": "apkpure-api",
@@ -6067,15 +6113,43 @@
       "version_selector": "92.00.33-release+20261120.530dc72",
       "arch": "armeabi-v7a",
       "version_id": "d2ad97b89eac157a669152953b2dd716",
-      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDUwMDAzM19iOTZmZjU1ZA?filename=Sonos.xapk&is_hot=false&k=4241b64b3ae39eb89e3ab03184bd11b06b23a07d&package_name=com.sonos.acr2&token=1797324157-17ba021435-0-db8dcf3db4209ccedd3e3b11805bab8a",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDUwMDAzM19iOTZmZjU1ZA?filename=Sonos.xapk&is_hot=false&k=db6c593884bc345c78ad575c156e24486b25588c&package_name=com.sonos.acr2&token=1797436812-72790b21a4-0-055368daa0dfb9398e51eb810b26a351",
       "asset_type": "XAPK",
-      "rank": 0,
+      "rank": 1,
       "discovered_from": "apkpure-api",
-      "sdk_context": 30,
+      "sdk_context": 37,
       "sdk_version": "29",
       "target_sdk_version": "37",
       "variant": "d2ad97b89eac157a669152953b2dd716-e4b6e08a24e3a6950d9f93713df9e5e24164c672269836f392898dc67fcfdfd6",
       "asset_identity": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDUwMDAzM19iOTZmZjU1ZA?filename=Sonos.xapk&is_hot=false&package_name=com.sonos.acr2",
+      "sdk_contexts": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    "com.sonos.acr2:96558378fe75fd1153cf688cedae3592-95a33326c8444ba17298957e0d0985e328cbe33d7002fbe2e91ad5a1b8c0980e": {
+      "package": "com.sonos.acr2",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "version_selector": "92.01.7-release+20261209.fe0834b",
+      "arch": "armeabi-v7a",
+      "version_id": "96558378fe75fd1153cf688cedae3592",
+      "asset_url": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDYwMTAwN182MDkwNTFiMw?filename=Sonos.xapk&is_hot=false&k=7e374158e134b347f0deeb4723c19bd76b25588c&package_name=com.sonos.acr2&token=1797436812-cc3910a7f8-0-80c0ae054614cd8528bb450066774875",
+      "asset_type": "XAPK",
+      "rank": 0,
+      "discovered_from": "apkpure-api",
+      "sdk_context": 37,
+      "sdk_version": "29",
+      "target_sdk_version": "37",
+      "variant": "96558378fe75fd1153cf688cedae3592-95a33326c8444ba17298957e0d0985e328cbe33d7002fbe2e91ad5a1b8c0980e",
+      "asset_identity": "https://data.winudf.com/XAPK/Y29tLnNvbm9zLmFjcjJfMTI3MDYwMTAwN182MDkwNTFiMw?filename=Sonos.xapk&is_hot=false&package_name=com.sonos.acr2",
       "sdk_contexts": [
         29,
         30,
