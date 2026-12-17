@@ -1,10 +1,10 @@
 {
-  "binary_executable_text_bytes_scanned": 93325718412,
+  "binary_executable_text_bytes_scanned": 93357384263,
   "binary_incomplete_scans": 1,
   "binary_linked_gpl_versions": [],
   "binary_pending_inputs": 1551,
-  "binary_scan_errors": 1551,
-  "binary_scanned_inputs": 2985,
+  "binary_scan_errors": 1550,
+  "binary_scanned_inputs": 2986,
   "candidate_states": {
     "access-denied": 206,
     "verified": 39
@@ -13,7 +13,7 @@
   "external_upstream_links": 297,
   "full_compressed_stream_verified_source_archives": 1367,
   "fully_published_releases": 38,
-  "generated": "2026-12-17T14:59:11+00:00",
+  "generated": "2026-12-17T17:14:55+00:00",
   "limitations": [
     "The version grammar is unbounded in principle; unsuccessful probes do not prove a release never existed.",
     "HTTP 403 is not treated as proof of absence.",
