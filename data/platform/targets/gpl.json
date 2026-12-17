@@ -4,7 +4,7 @@
   "provider": "gpl",
   "status": "failed",
   "executed": true,
-  "started_at": "2026-12-17T17:14:18.371192+00:00",
+  "started_at": "2026-12-17T22:05:50.400237+00:00",
   "steps": [
     {
       "name": "scan-preserved-binaries",
@@ -12,17 +12,17 @@
       "exit_code": 1,
       "output_tail": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 203, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/src/sonos_firmware/platform/tasks.py\", line 149, in <module>\n    main()\n    ~~~~^^\n  File \"/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/src/sonos_firmware/platform/tasks.py\", line 144, in main\n    report = discover_preserved(args.root, args.work_dir, args.repository)\n  File \"/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/src/sonos_firmware/binary_discovery.py\", line 181, in discover_preserved\n    result = (scan or gpl_binary_evidence.scan_binary)(inspection)\n  File \"/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/src/sonos_firmware/gpl_binary_evidence.py\", line 151, in scan_binary\n    scanned = _scan_stream(stream, entry=info.filename, result=result)\n  File \"/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/src/sonos_firmware/gpl_binary_evidence.py\", line 89, in _scan_stream\n    while data := stream.read(CHUNK_BYTES):\n                  ~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/zipfile/__init__.py\", line 1045, in read\n    data = self._read1(n)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/zipfile/__init__.py\", line 1128, in _read1\n    data = self._decompressor.decompress(data, n)\nzlib.error: Error -3 while decompressing data: invalid code -- missing end-of-block\n",
       "failure_kind": "exception",
-      "error": "Command '('/opt/hostedtoolcache/Python/3.13.18/x64/bin/python', '-m', 'sonos_firmware.platform.tasks', '--root', '/home/runner/work/sonos-firmware-archive/sonos-firmware-archive', 'scan-preserved-binaries', '--work-dir', '/home/runner/work/_temp/sonos-gpl-jf7awnr4/binary-scan', '--repository', 'ReverseTelnet/sonos-firmware-archive')' returned non-zero exit status 1."
+      "error": "Command '('/opt/hostedtoolcache/Python/3.13.18/x64/bin/python', '-m', 'sonos_firmware.platform.tasks', '--root', '/home/runner/work/sonos-firmware-archive/sonos-firmware-archive', 'scan-preserved-binaries', '--work-dir', '/home/runner/work/_temp/sonos-gpl-pl59_5ki/binary-scan', '--repository', 'ReverseTelnet/sonos-firmware-archive')' returned non-zero exit status 1."
     }
   ],
   "errors": [
     {
       "step": "scan-preserved-binaries",
       "kind": "exception",
-      "error": "Command '('/opt/hostedtoolcache/Python/3.13.18/x64/bin/python', '-m', 'sonos_firmware.platform.tasks', '--root', '/home/runner/work/sonos-firmware-archive/sonos-firmware-archive', 'scan-preserved-binaries', '--work-dir', '/home/runner/work/_temp/sonos-gpl-jf7awnr4/binary-scan', '--repository', 'ReverseTelnet/sonos-firmware-archive')' returned non-zero exit status 1."
+      "error": "Command '('/opt/hostedtoolcache/Python/3.13.18/x64/bin/python', '-m', 'sonos_firmware.platform.tasks', '--root', '/home/runner/work/sonos-firmware-archive/sonos-firmware-archive', 'scan-preserved-binaries', '--work-dir', '/home/runner/work/_temp/sonos-gpl-pl59_5ki/binary-scan', '--repository', 'ReverseTelnet/sonos-firmware-archive')' returned non-zero exit status 1."
     }
   ],
   "pending": [],
-  "finished_at": "2026-12-17T17:14:22.581194+00:00",
-  "next_due": "2026-12-17T18:14:22.581194+00:00"
+  "finished_at": "2026-12-17T22:05:52.749758+00:00",
+  "next_due": "2026-12-17T23:05:52.749758+00:00"
 }
