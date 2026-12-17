@@ -2,20 +2,25 @@
   "schema_version": 1,
   "target": "release-audit",
   "provider": "release-audit",
-  "status": "ok",
+  "status": "partial",
   "executed": true,
-  "started_at": "2026-12-09T20:47:08.390389+00:00",
+  "started_at": "2026-12-17T03:05:30.511533+00:00",
   "steps": [
     {
       "name": "audit_release_assets",
-      "status": "ok",
+      "status": "partial",
       "exit_code": 0,
-      "output_tail": "releases=209 github=11610 recorded=10881 missing=0 mismatched=0 extras=729 duplicated=729 unexplained=0\n",
-      "source_status": "ok"
+      "output_tail": "releases=153 github=5076 recorded=9166 missing=4090 mismatched=0 extras=0 duplicated=0 unexplained=0\n",
+      "source_status": "partial"
     }
   ],
   "errors": [],
-  "pending": [],
-  "finished_at": "2026-12-09T20:50:40.386476+00:00",
-  "next_due": "2026-12-16T20:50:40.386476+00:00"
+  "pending": [
+    {
+      "step": "audit_release_assets",
+      "reason": "source reports incomplete work"
+    }
+  ],
+  "finished_at": "2026-12-17T03:06:58.433158+00:00",
+  "next_due": "2026-12-18T03:06:58.433158+00:00"
 }
