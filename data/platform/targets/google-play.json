@@ -4,7 +4,7 @@
   "provider": "google-play",
   "status": "partial",
   "executed": true,
-  "started_at": "2026-12-17T17:15:28.310209+00:00",
+  "started_at": "2026-12-17T22:06:39.003806+00:00",
   "steps": [
     {
       "name": "sweep_android_store_history",
@@ -21,6 +21,6 @@
       "reason": "source reports incomplete work"
     }
   ],
-  "finished_at": "2026-12-17T17:15:52.063893+00:00",
-  "next_due": "2026-12-17T18:15:52.063893+00:00"
+  "finished_at": "2026-12-17T22:06:40.873395+00:00",
+  "next_due": "2026-12-17T23:06:40.873395+00:00"
 }
