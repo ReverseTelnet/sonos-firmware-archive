@@ -47669,9 +47669,9 @@
   ],
   "discovery": {
     "com.sonos.acr2|arm64|Pv": {
-      "checked_at": "2026-12-16T23:05:03.459123+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:05:03.459123+00:00",
+      "checked_at": "2026-12-17T03:17:25.298017+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:25.298017+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47682,13 +47682,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|Pv": {
-      "checked_at": "2026-12-16T23:04:47.965982+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:47.965982+00:00",
+      "checked_at": "2026-12-17T03:17:09.867055+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:09.867055+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47699,30 +47698,28 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|XK": {
-      "checked_at": "2026-12-16T23:05:02.456277+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:02.456277+00:00",
+      "checked_at": "2026-12-17T03:17:24.405889+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:24.405889+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "XK",
           "package": "com.sonos.acr2",
-          "version_code": "802900006",
-          "version_name": "80.29.6-release+20250918.549b8db",
-          "version_selector": "802900006",
+          "version_code": "1270500033",
+          "version_name": "92.00.33-release+20261120.530dc72",
+          "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|XK": {
-      "checked_at": "2026-12-16T23:04:48.600509+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:04:48.600509+00:00",
+      "checked_at": "2026-12-17T03:17:10.369389+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:10.369389+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -47733,13 +47730,12 @@
           "version_selector": "572383121",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|x86_64|x8": {
-      "checked_at": "2026-12-16T23:05:02.537411+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:05:02.537411+00:00",
+      "checked_at": "2026-12-17T03:17:24.508806+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:24.508806+00:00",
       "versions": [
         {
           "arch": "x86_64",
@@ -47750,13 +47746,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|x86_64|x8": {
-      "checked_at": "2026-12-16T15:59:14.227998+00:00",
-      "consecutive_failures": 4,
-      "next_attempt_at": "2026-12-16T23:59:14.227998+00:00",
+      "checked_at": "2026-12-17T03:17:07.676165+00:00",
+      "consecutive_failures": 5,
+      "next_attempt_at": "2026-12-17T19:17:07.676165+00:00",
       "versions": [
         {
           "arch": "x86_64",
@@ -47771,9 +47766,9 @@
       "error": "GooglePlayAnonymousListingUnavailable"
     },
     "com.sonos.acr2|x86|x8": {
-      "checked_at": "2026-12-16T23:04:48.707824+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:48.707824+00:00",
+      "checked_at": "2026-12-17T03:17:10.461922+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:10.461922+00:00",
       "versions": [
         {
           "arch": "x86",
@@ -47784,13 +47779,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|x86|x8": {
-      "checked_at": "2026-12-16T23:04:46.033666+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:04:46.033666+00:00",
+      "checked_at": "2026-12-17T03:17:07.814432+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:07.814432+00:00",
       "versions": [
         {
           "arch": "x86",
@@ -47801,8 +47795,7 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|tv|Gb": {
       "checked_at": "2026-12-16T15:59:13.417477+00:00",
@@ -47817,9 +47810,9 @@
       "error": "GooglePlayAnonymousListingUnavailable"
     },
     "com.sonos.acr2|arm64|D2": {
-      "checked_at": "2026-12-16T23:04:49.201253+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:49.201253+00:00",
+      "checked_at": "2026-12-17T03:17:11.025812+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:11.025812+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47830,13 +47823,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|D2": {
-      "checked_at": "2026-12-16T23:04:49.289602+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:04:49.289602+00:00",
+      "checked_at": "2026-12-17T03:17:11.110997+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:11.110997+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47847,13 +47839,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|Gj": {
-      "checked_at": "2026-12-16T23:04:46.731086+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:04:46.731086+00:00",
+      "checked_at": "2026-12-17T03:17:08.635590+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:08.635590+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -47864,13 +47855,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|Gj": {
-      "checked_at": "2026-12-16T23:05:03.558528+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:03.558528+00:00",
+      "checked_at": "2026-12-17T03:17:25.389785+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:25.389785+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -47881,13 +47871,12 @@
           "version_selector": "572383121",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|x86_64|7M": {
-      "checked_at": "2026-12-16T23:04:47.321908+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:47.321908+00:00",
+      "checked_at": "2026-12-17T03:17:09.446031+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:09.446031+00:00",
       "versions": [
         {
           "arch": "x86_64",
@@ -47898,13 +47887,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|x86_64|7M": {
-      "checked_at": "2026-12-16T23:04:49.381364+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:49.381364+00:00",
+      "checked_at": "2026-12-17T03:17:11.484311+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:11.484311+00:00",
       "versions": [
         {
           "arch": "x86_64",
@@ -47915,13 +47903,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|x86|7M": {
-      "checked_at": "2026-12-16T23:04:49.479463+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:49.479463+00:00",
+      "checked_at": "2026-12-17T03:17:11.773690+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:11.773690+00:00",
       "versions": [
         {
           "arch": "x86",
@@ -47932,13 +47919,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|x86|7M": {
-      "checked_at": "2026-12-16T23:04:49.593567+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:04:49.593567+00:00",
+      "checked_at": "2026-12-17T03:17:12.065159+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:12.065159+00:00",
       "versions": [
         {
           "arch": "x86",
@@ -47949,13 +47935,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|eV": {
-      "checked_at": "2026-12-16T23:04:50.171160+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:50.171160+00:00",
+      "checked_at": "2026-12-17T03:17:12.659892+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:12.659892+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47966,13 +47951,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|eV": {
-      "checked_at": "2026-12-16T23:05:02.745209+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:05:02.745209+00:00",
+      "checked_at": "2026-12-17T03:17:24.593047+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:24.593047+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47983,13 +47967,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|IV": {
-      "checked_at": "2026-12-16T23:04:50.730272+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:50.730272+00:00",
+      "checked_at": "2026-12-17T03:17:13.058986+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:13.058986+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48000,13 +47983,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|IV": {
-      "checked_at": "2026-12-16T23:04:50.849420+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:50.849420+00:00",
+      "checked_at": "2026-12-17T03:17:13.163453+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:13.163453+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48017,13 +47999,12 @@
           "version_selector": "572383121",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|iq": {
-      "checked_at": "2026-12-16T23:04:51.390549+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:51.390549+00:00",
+      "checked_at": "2026-12-17T03:17:13.635261+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:13.635261+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48034,13 +48015,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|iq": {
-      "checked_at": "2026-12-16T23:04:51.472113+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:51.472113+00:00",
+      "checked_at": "2026-12-17T03:17:13.749726+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:13.749726+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48051,8 +48031,7 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|Gb": {
       "checked_at": "2026-12-16T15:59:13.168765+00:00",
@@ -48067,9 +48046,9 @@
       "error": "GooglePlayAnonymousListingUnavailable"
     },
     "com.sonos.acr2|arm64|Fj": {
-      "checked_at": "2026-12-16T23:04:51.932529+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:51.932529+00:00",
+      "checked_at": "2026-12-17T03:17:14.144317+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:14.144317+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48080,13 +48059,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|Fj": {
-      "checked_at": "2026-12-16T23:04:52.019398+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:52.019398+00:00",
+      "checked_at": "2026-12-17T03:17:14.240331+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:14.240331+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48097,13 +48075,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|1Z": {
-      "checked_at": "2026-12-16T23:05:02.876045+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:02.876045+00:00",
+      "checked_at": "2026-12-17T03:17:24.685027+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:24.685027+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48114,13 +48091,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|1Z": {
-      "checked_at": "2026-12-16T23:04:52.623233+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:04:52.623233+00:00",
+      "checked_at": "2026-12-17T03:17:14.774187+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:14.774187+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48131,13 +48107,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|HE": {
-      "checked_at": "2026-12-16T23:05:03.010391+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:03.010391+00:00",
+      "checked_at": "2026-12-17T03:17:24.785020+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:24.785020+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48148,13 +48123,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|HE": {
-      "checked_at": "2026-12-16T23:04:53.088061+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:53.088061+00:00",
+      "checked_at": "2026-12-17T03:17:15.207033+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:15.207033+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48165,13 +48139,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|7M": {
-      "checked_at": "2026-12-16T23:04:53.171588+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:53.171588+00:00",
+      "checked_at": "2026-12-17T03:17:15.311852+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:15.311852+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48182,13 +48155,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|7M": {
-      "checked_at": "2026-12-16T23:04:53.259761+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:53.259761+00:00",
+      "checked_at": "2026-12-17T03:17:15.403667+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:15.403667+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48199,13 +48171,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|VP": {
-      "checked_at": "2026-12-16T23:04:53.782898+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:53.782898+00:00",
+      "checked_at": "2026-12-17T03:17:16.014279+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:16.014279+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48216,13 +48187,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|VP": {
-      "checked_at": "2026-12-16T23:04:53.859081+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:53.859081+00:00",
+      "checked_at": "2026-12-17T03:17:16.111903+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:16.111903+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48233,13 +48203,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|D2": {
-      "checked_at": "2026-12-16T23:04:53.958670+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:53.958670+00:00",
+      "checked_at": "2026-12-17T03:17:16.216683+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:16.216683+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48250,13 +48219,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|D2": {
-      "checked_at": "2026-12-16T23:04:54.028591+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:54.028591+00:00",
+      "checked_at": "2026-12-17T03:17:16.321649+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:16.321649+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48267,13 +48235,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|Hb": {
-      "checked_at": "2026-12-16T23:04:54.617080+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:54.617080+00:00",
+      "checked_at": "2026-12-17T03:17:16.731893+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:16.731893+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48284,13 +48251,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|Hb": {
-      "checked_at": "2026-12-16T23:04:54.697934+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:54.697934+00:00",
+      "checked_at": "2026-12-17T03:17:16.829433+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:16.829433+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48301,13 +48267,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|F-": {
-      "checked_at": "2026-12-16T23:05:03.234891+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:05:03.234891+00:00",
+      "checked_at": "2026-12-17T03:17:24.874874+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:24.874874+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48318,30 +48283,28 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|F-": {
-      "checked_at": "2026-12-16T23:04:55.507901+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:55.507901+00:00",
+      "checked_at": "2026-12-17T03:17:17.428162+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:17.428162+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "F-",
           "package": "com.sonos.acr",
-          "version_code": "572383122",
+          "version_code": "572383121",
           "version_name": "11.16.2",
-          "version_selector": "572383122",
+          "version_selector": "572383121",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|p6": {
-      "checked_at": "2026-12-16T23:04:55.987981+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:55.987981+00:00",
+      "checked_at": "2026-12-17T03:17:17.840357+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:17.840357+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48352,13 +48315,12 @@
           "version_selector": "802900006",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|p6": {
-      "checked_at": "2026-12-16T23:04:56.062090+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:56.062090+00:00",
+      "checked_at": "2026-12-17T03:17:17.929209+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:17.929209+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48369,13 +48331,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|Fj": {
-      "checked_at": "2026-12-16T23:04:56.144967+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:56.144967+00:00",
+      "checked_at": "2026-12-17T03:17:18.034838+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:18.034838+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48386,13 +48347,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|Fj": {
-      "checked_at": "2026-12-16T23:04:56.230381+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:56.230381+00:00",
+      "checked_at": "2026-12-17T03:17:18.108585+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:18.108585+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48403,13 +48363,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|B1": {
-      "checked_at": "2026-12-16T23:04:56.742476+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:56.742476+00:00",
+      "checked_at": "2026-12-17T03:17:18.490922+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:18.490922+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48420,13 +48379,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|B1": {
-      "checked_at": "2026-12-16T23:05:03.645432+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:03.645432+00:00",
+      "checked_at": "2026-12-17T03:17:25.472452+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:25.472452+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48437,13 +48395,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|HE": {
-      "checked_at": "2026-12-16T23:04:56.817815+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:56.817815+00:00",
+      "checked_at": "2026-12-17T03:17:18.573381+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:18.573381+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48454,13 +48411,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|HE": {
-      "checked_at": "2026-12-16T23:04:56.902039+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:56.902039+00:00",
+      "checked_at": "2026-12-17T03:17:18.664878+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:18.664878+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48471,13 +48427,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|1Z": {
-      "checked_at": "2026-12-16T23:04:56.980582+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:56.980582+00:00",
+      "checked_at": "2026-12-17T03:17:18.813181+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:18.813181+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48488,13 +48443,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|1Z": {
-      "checked_at": "2026-12-16T23:04:57.071729+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:57.071729+00:00",
+      "checked_at": "2026-12-17T03:17:18.940373+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:18.940373+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48505,13 +48459,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|Hb": {
-      "checked_at": "2026-12-16T23:04:57.163315+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:57.163315+00:00",
+      "checked_at": "2026-12-17T03:17:19.026114+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:19.026114+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48522,13 +48475,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|Hb": {
-      "checked_at": "2026-12-16T23:04:57.235844+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:57.235844+00:00",
+      "checked_at": "2026-12-17T03:17:19.119735+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:19.119735+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48539,13 +48491,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|7M": {
-      "checked_at": "2026-12-16T23:04:57.326422+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:04:57.326422+00:00",
+      "checked_at": "2026-12-17T03:17:19.220473+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:19.220473+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48556,13 +48507,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|7M": {
-      "checked_at": "2026-12-16T23:04:57.407167+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:57.407167+00:00",
+      "checked_at": "2026-12-17T03:17:19.323602+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:19.323602+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48573,13 +48523,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|L8": {
-      "checked_at": "2026-12-16T23:04:58.036619+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:04:58.036619+00:00",
+      "checked_at": "2026-12-17T03:17:19.726830+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:19.726830+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48590,13 +48539,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|L8": {
-      "checked_at": "2026-12-16T23:04:58.132588+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:58.132588+00:00",
+      "checked_at": "2026-12-17T03:17:19.818177+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:19.818177+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48607,13 +48555,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|8r": {
-      "checked_at": "2026-12-16T23:05:03.330470+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:03.330470+00:00",
+      "checked_at": "2026-12-17T03:17:25.188537+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:25.188537+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48624,13 +48571,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|8r": {
-      "checked_at": "2026-12-16T23:04:58.702126+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:58.702126+00:00",
+      "checked_at": "2026-12-17T03:17:20.610530+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:20.610530+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48641,13 +48587,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|VP": {
-      "checked_at": "2026-12-16T23:04:58.789504+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:58.789504+00:00",
+      "checked_at": "2026-12-17T03:17:20.693035+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:20.693035+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48658,13 +48603,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|VP": {
-      "checked_at": "2026-12-16T23:04:58.877889+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:58.877889+00:00",
+      "checked_at": "2026-12-17T03:17:20.791100+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:20.791100+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48675,13 +48619,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|F-": {
-      "checked_at": "2026-12-16T23:04:58.960346+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:58.960346+00:00",
+      "checked_at": "2026-12-17T03:17:20.867254+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:20.867254+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48692,30 +48635,28 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|F-": {
-      "checked_at": "2026-12-16T23:04:59.058793+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:59.058793+00:00",
+      "checked_at": "2026-12-17T03:17:20.961563+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:20.961563+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "F-",
           "package": "com.sonos.acr",
-          "version_code": "572383122",
+          "version_code": "572383121",
           "version_name": "11.16.2",
-          "version_selector": "572383122",
+          "version_selector": "572383121",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|Yc": {
-      "checked_at": "2026-12-16T23:04:59.692834+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:04:59.692834+00:00",
+      "checked_at": "2026-12-17T03:17:21.373451+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:21.373451+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48726,13 +48667,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|Yc": {
-      "checked_at": "2026-12-16T23:04:59.759565+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:59.759565+00:00",
+      "checked_at": "2026-12-17T03:17:21.466457+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:21.466457+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48743,13 +48683,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|L8": {
-      "checked_at": "2026-12-16T23:04:59.846459+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:59.846459+00:00",
+      "checked_at": "2026-12-17T03:17:21.553535+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:21.553535+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48760,13 +48699,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|L8": {
-      "checked_at": "2026-12-16T23:04:59.921934+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:59.921934+00:00",
+      "checked_at": "2026-12-17T03:17:21.653111+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:21.653111+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48777,13 +48715,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|eV": {
-      "checked_at": "2026-12-16T23:04:59.997101+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:04:59.997101+00:00",
+      "checked_at": "2026-12-17T03:17:21.753003+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:21.753003+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48794,13 +48731,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|eV": {
-      "checked_at": "2026-12-16T23:05:00.068116+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:00.068116+00:00",
+      "checked_at": "2026-12-17T03:17:21.844157+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:21.844157+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48811,13 +48747,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|Yc": {
-      "checked_at": "2026-12-16T23:05:00.180276+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:00.180276+00:00",
+      "checked_at": "2026-12-17T03:17:21.936300+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:21.936300+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48828,13 +48763,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|Yc": {
-      "checked_at": "2026-12-16T23:05:00.270021+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:00.270021+00:00",
+      "checked_at": "2026-12-17T03:17:22.033598+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:22.033598+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48845,13 +48779,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|iq": {
-      "checked_at": "2026-12-16T23:05:00.358922+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:05:00.358922+00:00",
+      "checked_at": "2026-12-17T03:17:22.136512+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:22.136512+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48862,13 +48795,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|iq": {
-      "checked_at": "2026-12-16T23:05:00.446972+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:00.446972+00:00",
+      "checked_at": "2026-12-17T03:17:22.223794+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:22.223794+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48879,13 +48811,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|b2": {
-      "checked_at": "2026-12-16T23:05:03.717001+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:03.717001+00:00",
+      "checked_at": "2026-12-17T03:17:25.565232+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:25.565232+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48896,13 +48827,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|b2": {
-      "checked_at": "2026-12-16T23:05:00.988562+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:00.988562+00:00",
+      "checked_at": "2026-12-17T03:17:22.863575+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:22.863575+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48913,13 +48843,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|lv": {
-      "checked_at": "2026-12-16T23:05:03.796969+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:03.796969+00:00",
+      "checked_at": "2026-12-17T03:17:25.707357+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:25.707357+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48930,13 +48859,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|lv": {
-      "checked_at": "2026-12-16T23:05:03.872341+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:03.872341+00:00",
+      "checked_at": "2026-12-17T03:17:25.803074+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:25.803074+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48947,13 +48875,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|lv": {
-      "checked_at": "2026-12-16T23:05:03.941885+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:03.941885+00:00",
+      "checked_at": "2026-12-17T03:17:25.893199+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:25.893199+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48964,13 +48891,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|lv": {
-      "checked_at": "2026-12-16T23:05:01.484264+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:01.484264+00:00",
+      "checked_at": "2026-12-17T03:17:23.405455+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:23.405455+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48981,13 +48907,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|p6": {
-      "checked_at": "2026-12-16T23:05:01.587354+00:00",
-      "consecutive_failures": 3,
-      "next_attempt_at": "2026-12-17T03:05:01.587354+00:00",
+      "checked_at": "2026-12-17T03:17:23.505158+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:23.505158+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48998,13 +48923,12 @@
           "version_selector": "802900006",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|p6": {
-      "checked_at": "2026-12-16T23:05:01.690369+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:01.690369+00:00",
+      "checked_at": "2026-12-17T03:17:23.594303+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:23.594303+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -49015,13 +48939,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|arm64|wD": {
-      "checked_at": "2026-12-16T23:05:02.162990+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:02.162990+00:00",
+      "checked_at": "2026-12-17T03:17:24.009879+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:24.009879+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -49032,13 +48955,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|wD": {
-      "checked_at": "2026-12-16T23:05:02.236577+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:02.236577+00:00",
+      "checked_at": "2026-12-17T03:17:24.120065+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:24.120065+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -49049,13 +48971,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|wD": {
-      "checked_at": "2026-12-16T23:05:02.304202+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:02.304202+00:00",
+      "checked_at": "2026-12-17T03:17:24.202783+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:24.202783+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -49066,13 +48987,12 @@
           "version_selector": "1270500033",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|armv7|wD": {
-      "checked_at": "2026-12-16T23:05:02.374249+00:00",
-      "consecutive_failures": 2,
-      "next_attempt_at": "2026-12-17T01:05:02.374249+00:00",
+      "checked_at": "2026-12-17T03:17:24.300480+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-17T09:17:24.300480+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -49083,14 +49003,13 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     }
   },
   "observed_variants": {},
   "sdk_hints": [],
   "cooldown_failures": 0,
-  "updated": "2026-12-16T23:05:18.384728+00:00",
+  "updated": "2026-12-17T03:17:25.931396+00:00",
   "pending_selectors": [
     {
       "package": "com.sonos.acr",
@@ -70258,486 +70177,6 @@
   "discovery_errors": [
     {
       "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
       "error": "GooglePlayAnonymousListingUnavailable",
       "status_code": null,
       "retry_after": null
