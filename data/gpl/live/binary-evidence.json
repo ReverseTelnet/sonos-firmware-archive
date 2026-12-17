@@ -137,7 +137,7 @@
     }
   },
   "schema_version": 1,
-  "updated": "2026-12-17T11:32:16.905797+00:00",
+  "updated": "2026-12-17T17:14:21.505694+00:00",
   "version_evidence": {},
   "repositories": {
     "BookCatKid/sonos-firmware-archive": {
@@ -48144,14 +48144,9 @@
         "bytes_scanned": 31643977
       },
       "bacb03bf7dbd42325ea95e54bc94dbc3bb2414d2314c0f62adfb59a9a807e99b": {
-        "checked_at": "2026-12-16T16:33:18.341509+00:00",
-        "consecutive_failures": 6,
-        "next_attempt_at": "2026-12-17T16:33:18.341509+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "a1eb86ebfb0859cbb1779016eaf8d66ae95bac0769e644b3427c1cdd28117e20",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: firmware-unknown/SonosDesktopController91--bacb03bf7dbd42325ea95e54bc94dbc3bb2414d2314c0f62adfb59a9a807e99b.dmg"
+        "bytes_scanned": 31665851
       },
       "a4d731960cd4dd75c8eac2b557efc75f4870641665c71b500434507149ca4596": {
         "status": "scanned",
@@ -61411,7 +61406,7 @@
     }
   },
   "repository": "ReverseTelnet/sonos-firmware-archive",
-  "attempted_this_run": 1550,
+  "attempted_this_run": 1,
   "pending_total": 1551,
   "errors": [
     {
@@ -61477,10 +61472,6 @@
     {
       "sha256": "d0473184ea663953b95f7a280d89844fcddd26c62126d6a90a3478219e40d1bc",
       "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--complete--d0473184ea663953b95f7a280d89844fcddd26c62126d6a90a3478219e40d1bc.xapk"
-    },
-    {
-      "sha256": "bacb03bf7dbd42325ea95e54bc94dbc3bb2414d2314c0f62adfb59a9a807e99b",
-      "error": "GitHub Release download unavailable: firmware-unknown/SonosDesktopController91--bacb03bf7dbd42325ea95e54bc94dbc3bb2414d2314c0f62adfb59a9a807e99b.dmg"
     },
     {
       "sha256": "d61f848df3f232ce1f42df177af45fc8474f68088d5e999399db3a7594db82cb",
