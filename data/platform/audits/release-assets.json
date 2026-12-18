@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-17T03:06:58.373621+00:00",
+  "checked": "2026-12-18T12:20:00.977989+00:00",
   "repository": "ReverseTelnet/sonos-firmware-archive",
-  "release_total": 153,
-  "github_asset_total": 5076,
-  "recorded_asset_total": 9166,
-  "missing_total": 4090,
+  "release_total": 154,
+  "github_asset_total": 5177,
+  "recorded_asset_total": 9253,
+  "missing_total": 4076,
   "mismatched_total": 0,
   "unrecorded_extra_total": 0,
   "duplicated_extra_total": 0,
@@ -28430,104 +28430,6 @@
       "release_asset": "98.0-82170--3775bff5121e--ca547427.upm",
       "bytes": 13853,
       "sha256": "3775bff5121ee3d297b8e8934aee89f22587c63d8dbbad17edcd13f5757164e9",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-0d1c69a22b9aaefcb1747bc1ce4148b69561a53ac20a14a413bef52ca3cec634-ad534cfa14ad1ccabbcbb4aa709058d6ee9831684621c07bb33bca8518d105c6.upm",
-      "bytes": 13569,
-      "sha256": "0d1c69a22b9aaefcb1747bc1ce4148b69561a53ac20a14a413bef52ca3cec634",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-0feef455c52bbadc467108b1dc4ea834d533b67c733624a7dcd3914d8e8da899-e72750c29aac9a6895ce620eca60017f27a694ec73e4044dad013d4d4642f652.upm",
-      "bytes": 5284,
-      "sha256": "0feef455c52bbadc467108b1dc4ea834d533b67c733624a7dcd3914d8e8da899",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-1d49013f5a6c40c79e826e4e0b7fba279644f17f6c220fca310888fdb32fa2e2-77c3092a0303a6961f98e451b1caf30333ebf51484299747df21a8e5fe336485.upm",
-      "bytes": 13992,
-      "sha256": "1d49013f5a6c40c79e826e4e0b7fba279644f17f6c220fca310888fdb32fa2e2",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-2dd7bb6aecf66043b92e200f1ad16b4042dab74cd34b03934fc9f0813fa1aad8-b5ecc82b4168e90e57b0ef96b02e69450fceb8c77307744896029c9588c14066.upm",
-      "bytes": 6110,
-      "sha256": "2dd7bb6aecf66043b92e200f1ad16b4042dab74cd34b03934fc9f0813fa1aad8",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-352bf5a9e7e165d4a97991b8c9bcc938c0feffb827a0399c5dcc02dfcc321863-f6bbdb7813ea516fd1bc7a091dee31380bfb5b70b758a7e18d68f40428e43454.upm",
-      "bytes": 13418,
-      "sha256": "352bf5a9e7e165d4a97991b8c9bcc938c0feffb827a0399c5dcc02dfcc321863",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-53968bf4bc537daa0760cde3e6b196ef30e5c7034adf5a69f9904e01dae75496-f11527e3b7d20d2ec860506ffacb023ceee519e27f8e96cdab218c3ed75691f5.upm",
-      "bytes": 6099,
-      "sha256": "53968bf4bc537daa0760cde3e6b196ef30e5c7034adf5a69f9904e01dae75496",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-9e5ed848a26f57c9520ac8c30247274e98962eac3bd4591b448f2dc725008023-116e593c9c74a81f4c0815c5599f48a7a5d4174abd382b01e2a8a9a16080afbd.upm",
-      "bytes": 4539,
-      "sha256": "9e5ed848a26f57c9520ac8c30247274e98962eac3bd4591b448f2dc725008023",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-b4fea874c8baa4ad5c6923fda74a9db197bcf68cadc770afacc452517a96e0b9-4ec0cd7d00f039dc847bbcd23807dd0c928254471fc6aa3ecefd64e5620100f5.upm",
-      "bytes": 10968,
-      "sha256": "b4fea874c8baa4ad5c6923fda74a9db197bcf68cadc770afacc452517a96e0b9",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-b783d6dfc52598b5af5ce0bff3caf24c8650fa672b2736a8f95753a401914fd2-d433d0bd16eed48f76b8edf0f1335149c3a823116c338d80c9522a745aedeeb1.upm",
-      "bytes": 7699,
-      "sha256": "b783d6dfc52598b5af5ce0bff3caf24c8650fa672b2736a8f95753a401914fd2",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-bc1c752d407bfd2c42bf34cf75341168660e361f976fe632261ac5cd4b13f40d-22b8efb3ce153d9bb8ccff8aa39ae1131173a04c35d115eeb9399d04b94373a7.upm",
-      "bytes": 10968,
-      "sha256": "bc1c752d407bfd2c42bf34cf75341168660e361f976fe632261ac5cd4b13f40d",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-c8a96390b6adbdb8142aeca2dd7745147af15e628c5cb8f3638a4e08c0f50b7d-07d2bf13ee91c7b47ec69cbf122193b8dbb2313f9fe16a8986e7ad9a53fc1617.upm",
-      "bytes": 6123,
-      "sha256": "c8a96390b6adbdb8142aeca2dd7745147af15e628c5cb8f3638a4e08c0f50b7d",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-c8a96390b6adbdb8142aeca2dd7745147af15e628c5cb8f3638a4e08c0f50b7d-38f204d8c16cb73c1b193083533a128f7f5812081e4d04bf206d9b019197b7d1.upm",
-      "bytes": 6123,
-      "sha256": "c8a96390b6adbdb8142aeca2dd7745147af15e628c5cb8f3638a4e08c0f50b7d",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-da0db777c01f816f201e03edf25436fbc9ba2e618584a4e64eeb0dbf18edac96-fddd9984581686196725cbdf1f4e6e5ab43a05ed593a08c07d6735643ae8ea44.upm",
-      "bytes": 6704,
-      "sha256": "da0db777c01f816f201e03edf25436fbc9ba2e618584a4e64eeb0dbf18edac96",
-      "source": "data/catalog.json"
-    },
-    {
-      "release_tag": "manifest-snapshots-2026-11-26",
-      "release_asset": "manifest-e1b71b687a427723eb23a6ffd8b198c2a75996020da434167d20df209915299c-4b424a1c80a0a7f34109e3284e06b12a7a879d74868536fddef02f56926d1e38.upm",
-      "bytes": 12984,
-      "sha256": "e1b71b687a427723eb23a6ffd8b198c2a75996020da434167d20df209915299c",
       "source": "data/catalog.json"
     },
     {
