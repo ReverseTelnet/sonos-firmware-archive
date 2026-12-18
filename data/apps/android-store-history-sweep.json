@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T22:05:49.307001+00:00",
+  "updated": "2026-12-18T01:30:44.099963+00:00",
   "scope": "apkpure-recovery",
   "attempt_total": 131,
   "archived_total": 73,
@@ -4045,9 +4045,9 @@
       "compatible_variant_count": 20
     },
     "com.sonos.acr2|||apkpure-api|sdk=25": {
-      "checked_at": "2026-12-11T00:11:49.296408+00:00",
+      "checked_at": "2026-12-18T01:30:32.151859+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:49.296408+00:00",
+      "next_attempt_at": "2026-12-25T01:30:32.151859+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
@@ -4079,9 +4079,9 @@
       "compatible_variant_count": 10
     },
     "com.sonos.acr2|||apkpure-api|sdk=24": {
-      "checked_at": "2026-12-11T00:11:49.531826+00:00",
+      "checked_at": "2026-12-18T01:30:32.452819+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:49.531826+00:00",
+      "next_attempt_at": "2026-12-25T01:30:32.452819+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
@@ -4113,9 +4113,9 @@
       "compatible_variant_count": 10
     },
     "com.sonos.acr2|||apkpure-api|sdk=23": {
-      "checked_at": "2026-12-11T00:11:49.753480+00:00",
+      "checked_at": "2026-12-18T01:30:32.783780+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:49.753480+00:00",
+      "next_attempt_at": "2026-12-25T01:30:32.783780+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
@@ -4137,9 +4137,9 @@
       "compatible_variant_count": 2
     },
     "com.sonos.acr2|||apkpure-api|sdk=22": {
-      "checked_at": "2026-12-11T00:11:49.976674+00:00",
+      "checked_at": "2026-12-18T01:30:33.090549+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:49.976674+00:00",
+      "next_attempt_at": "2026-12-25T01:30:33.090549+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
@@ -4161,9 +4161,9 @@
       "compatible_variant_count": 2
     },
     "com.sonos.acr2|||apkpure-api|sdk=21": {
-      "checked_at": "2026-12-11T00:11:50.200885+00:00",
+      "checked_at": "2026-12-18T01:30:33.396445+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:50.200885+00:00",
+      "next_attempt_at": "2026-12-25T01:30:33.396445+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
@@ -4185,9 +4185,9 @@
       "compatible_variant_count": 2
     },
     "com.sonos.acr2|||apkpure-api|sdk=20": {
-      "checked_at": "2026-12-11T00:11:50.441089+00:00",
+      "checked_at": "2026-12-18T01:30:33.701873+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:50.441089+00:00",
+      "next_attempt_at": "2026-12-25T01:30:33.701873+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
@@ -4206,9 +4206,9 @@
       "compatible_variant_count": 1
     },
     "com.sonos.acr2|||apkpure-api|sdk=19": {
-      "checked_at": "2026-12-11T00:11:50.672187+00:00",
+      "checked_at": "2026-12-18T01:30:34.006647+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:50.672187+00:00",
+      "next_attempt_at": "2026-12-25T01:30:34.006647+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
@@ -4227,9 +4227,9 @@
       "compatible_variant_count": 1
     },
     "com.sonos.acr2|||apkpure-api|sdk=18": {
-      "checked_at": "2026-12-11T00:11:50.876792+00:00",
+      "checked_at": "2026-12-18T01:30:34.321240+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:50.876792+00:00",
+      "next_attempt_at": "2026-12-25T01:30:34.321240+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
@@ -4248,257 +4248,257 @@
       "compatible_variant_count": 1
     },
     "com.sonos.acr2|||apkpure-api|sdk=17": {
-      "checked_at": "2026-12-11T00:11:51.109165+00:00",
+      "checked_at": "2026-12-18T01:30:34.628696+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:51.109165+00:00",
+      "next_attempt_at": "2026-12-25T01:30:34.628696+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=17": {
-      "checked_at": "2026-12-11T00:11:51.316892+00:00",
+      "checked_at": "2026-12-18T01:30:34.926498+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:51.316892+00:00",
+      "next_attempt_at": "2026-12-25T01:30:34.926498+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=16": {
-      "checked_at": "2026-12-11T00:11:51.533861+00:00",
+      "checked_at": "2026-12-18T01:30:35.230825+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:51.533861+00:00",
+      "next_attempt_at": "2026-12-25T01:30:35.230825+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=16": {
-      "checked_at": "2026-12-11T00:11:51.736002+00:00",
+      "checked_at": "2026-12-18T01:30:35.527350+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:51.736002+00:00",
+      "next_attempt_at": "2026-12-25T01:30:35.527350+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=15": {
-      "checked_at": "2026-12-11T00:11:51.940340+00:00",
+      "checked_at": "2026-12-18T01:30:35.863897+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:51.940340+00:00",
+      "next_attempt_at": "2026-12-25T01:30:35.863897+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=15": {
-      "checked_at": "2026-12-11T00:11:52.154696+00:00",
+      "checked_at": "2026-12-18T01:30:36.164037+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:52.154696+00:00",
+      "next_attempt_at": "2026-12-25T01:30:36.164037+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=14": {
-      "checked_at": "2026-12-11T00:11:52.361232+00:00",
+      "checked_at": "2026-12-18T01:30:36.472435+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:52.361232+00:00",
+      "next_attempt_at": "2026-12-25T01:30:36.472435+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=14": {
-      "checked_at": "2026-12-11T00:11:52.601928+00:00",
+      "checked_at": "2026-12-18T01:30:36.779875+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:52.601928+00:00",
+      "next_attempt_at": "2026-12-25T01:30:36.779875+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=13": {
-      "checked_at": "2026-12-11T00:11:52.820902+00:00",
+      "checked_at": "2026-12-18T01:30:37.080742+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:52.820902+00:00",
+      "next_attempt_at": "2026-12-25T01:30:37.080742+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=13": {
-      "checked_at": "2026-12-11T00:11:53.040945+00:00",
+      "checked_at": "2026-12-18T01:30:37.384303+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:53.040945+00:00",
+      "next_attempt_at": "2026-12-25T01:30:37.384303+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=12": {
-      "checked_at": "2026-12-11T00:11:53.263726+00:00",
+      "checked_at": "2026-12-18T01:30:37.684201+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:53.263726+00:00",
+      "next_attempt_at": "2026-12-25T01:30:37.684201+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=12": {
-      "checked_at": "2026-12-11T00:11:53.465796+00:00",
+      "checked_at": "2026-12-18T01:30:37.981036+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:53.465796+00:00",
+      "next_attempt_at": "2026-12-25T01:30:37.981036+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=11": {
-      "checked_at": "2026-12-11T00:11:53.671304+00:00",
+      "checked_at": "2026-12-18T01:30:38.287390+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:53.671304+00:00",
+      "next_attempt_at": "2026-12-25T01:30:38.287390+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=11": {
-      "checked_at": "2026-12-11T00:11:53.883152+00:00",
+      "checked_at": "2026-12-18T01:30:38.594851+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:53.883152+00:00",
+      "next_attempt_at": "2026-12-25T01:30:38.594851+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=10": {
-      "checked_at": "2026-12-11T00:11:54.106180+00:00",
+      "checked_at": "2026-12-18T01:30:38.899140+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:54.106180+00:00",
+      "next_attempt_at": "2026-12-25T01:30:38.899140+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=10": {
-      "checked_at": "2026-12-11T00:11:54.340312+00:00",
+      "checked_at": "2026-12-18T01:30:39.200991+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:54.340312+00:00",
+      "next_attempt_at": "2026-12-25T01:30:39.200991+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=9": {
-      "checked_at": "2026-12-11T00:11:54.571224+00:00",
+      "checked_at": "2026-12-18T01:30:39.502375+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:54.571224+00:00",
+      "next_attempt_at": "2026-12-25T01:30:39.502375+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=9": {
-      "checked_at": "2026-12-11T00:11:54.804227+00:00",
+      "checked_at": "2026-12-18T01:30:39.816246+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:54.804227+00:00",
+      "next_attempt_at": "2026-12-25T01:30:39.816246+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=8": {
-      "checked_at": "2026-12-11T00:11:55.010992+00:00",
+      "checked_at": "2026-12-18T01:30:40.127184+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:55.010992+00:00",
+      "next_attempt_at": "2026-12-25T01:30:40.127184+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=8": {
-      "checked_at": "2026-12-11T00:11:55.215712+00:00",
+      "checked_at": "2026-12-18T01:30:40.434439+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:55.215712+00:00",
+      "next_attempt_at": "2026-12-25T01:30:40.434439+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=7": {
-      "checked_at": "2026-12-11T00:11:55.499035+00:00",
+      "checked_at": "2026-12-18T01:30:40.738381+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:55.499035+00:00",
+      "next_attempt_at": "2026-12-25T01:30:40.738381+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=7": {
-      "checked_at": "2026-12-11T00:11:55.712350+00:00",
+      "checked_at": "2026-12-18T01:30:41.051745+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:55.712350+00:00",
+      "next_attempt_at": "2026-12-25T01:30:41.051745+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=6": {
-      "checked_at": "2026-12-11T00:11:55.918196+00:00",
+      "checked_at": "2026-12-18T01:30:41.364971+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:55.918196+00:00",
+      "next_attempt_at": "2026-12-25T01:30:41.364971+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=6": {
-      "checked_at": "2026-12-11T00:11:56.136067+00:00",
+      "checked_at": "2026-12-18T01:30:41.663630+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:56.136067+00:00",
+      "next_attempt_at": "2026-12-25T01:30:41.663630+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=5": {
-      "checked_at": "2026-12-11T00:11:56.338549+00:00",
+      "checked_at": "2026-12-18T01:30:41.962596+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:56.338549+00:00",
+      "next_attempt_at": "2026-12-25T01:30:41.962596+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=5": {
-      "checked_at": "2026-12-11T00:11:56.536963+00:00",
+      "checked_at": "2026-12-18T01:30:42.265754+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:56.536963+00:00",
+      "next_attempt_at": "2026-12-25T01:30:42.265754+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=4": {
-      "checked_at": "2026-12-11T00:11:56.739776+00:00",
+      "checked_at": "2026-12-18T01:30:42.572956+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:56.739776+00:00",
+      "next_attempt_at": "2026-12-25T01:30:42.572956+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=4": {
-      "checked_at": "2026-12-11T00:11:56.938376+00:00",
+      "checked_at": "2026-12-18T01:30:42.897077+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:56.938376+00:00",
+      "next_attempt_at": "2026-12-25T01:30:42.897077+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=3": {
-      "checked_at": "2026-12-11T00:11:57.139671+00:00",
+      "checked_at": "2026-12-18T01:30:43.202672+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:57.139671+00:00",
+      "next_attempt_at": "2026-12-25T01:30:43.202672+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=3": {
-      "checked_at": "2026-12-11T00:11:57.359144+00:00",
+      "checked_at": "2026-12-18T01:30:43.511217+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:57.359144+00:00",
+      "next_attempt_at": "2026-12-25T01:30:43.511217+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr2|||apkpure-api|sdk=2": {
-      "checked_at": "2026-12-11T00:11:57.568841+00:00",
+      "checked_at": "2026-12-18T01:30:43.815263+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:57.568841+00:00",
+      "next_attempt_at": "2026-12-25T01:30:43.815263+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
     },
     "com.sonos.acr|||apkpure-api|sdk=2": {
-      "checked_at": "2026-12-11T00:11:57.785245+00:00",
+      "checked_at": "2026-12-18T01:30:44.095919+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:11:57.785245+00:00",
+      "next_attempt_at": "2026-12-25T01:30:44.095919+00:00",
       "variants": [],
       "sdk_hints": [],
       "compatible_variant_count": 0
@@ -6178,9 +6178,9 @@
     37
   ],
   "sdk_index": {
-    "checked_at": "2026-12-11T00:11:48.935146+00:00",
+    "checked_at": "2026-12-18T01:30:31.746104+00:00",
     "consecutive_failures": 0,
-    "next_attempt_at": "2026-12-18T00:11:48.935146+00:00",
+    "next_attempt_at": "2026-12-25T01:30:31.746104+00:00",
     "levels": [
       2,
       3,
