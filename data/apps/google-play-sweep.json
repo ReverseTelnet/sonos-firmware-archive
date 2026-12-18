@@ -47669,25 +47669,25 @@
   ],
   "discovery": {
     "com.sonos.acr2|arm64|Pv": {
-      "checked_at": "2026-12-17T17:15:50.955817+00:00",
+      "checked_at": "2026-12-18T01:32:12.239030+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:50.955817+00:00",
+      "next_attempt_at": "2026-12-18T07:32:12.239030+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "Pv",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|Pv": {
-      "checked_at": "2026-12-17T17:15:33.146589+00:00",
+      "checked_at": "2026-12-18T01:31:50.105747+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:33.146589+00:00",
+      "next_attempt_at": "2026-12-18T07:31:50.105747+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47701,9 +47701,9 @@
       ]
     },
     "com.sonos.acr2|armv7|XK": {
-      "checked_at": "2026-12-17T17:15:49.693311+00:00",
+      "checked_at": "2026-12-18T01:32:10.847423+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:49.693311+00:00",
+      "next_attempt_at": "2026-12-18T07:32:10.847423+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -47717,9 +47717,9 @@
       ]
     },
     "com.sonos.acr|armv7|XK": {
-      "checked_at": "2026-12-17T17:15:33.593882+00:00",
+      "checked_at": "2026-12-18T01:31:50.716565+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:33.593882+00:00",
+      "next_attempt_at": "2026-12-18T07:31:50.716565+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -47733,17 +47733,17 @@
       ]
     },
     "com.sonos.acr2|x86_64|x8": {
-      "checked_at": "2026-12-17T17:15:49.818892+00:00",
+      "checked_at": "2026-12-18T01:32:10.986582+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:49.818892+00:00",
+      "next_attempt_at": "2026-12-18T07:32:10.986582+00:00",
       "versions": [
         {
           "arch": "x86_64",
           "profile": "x8",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
@@ -47765,17 +47765,17 @@
       ]
     },
     "com.sonos.acr2|x86|x8": {
-      "checked_at": "2026-12-17T17:15:33.719486+00:00",
+      "checked_at": "2026-12-18T01:31:51.539768+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:33.719486+00:00",
+      "next_attempt_at": "2026-12-18T07:31:51.539768+00:00",
       "versions": [
         {
           "arch": "x86",
           "profile": "x8",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
@@ -47809,25 +47809,25 @@
       "error": "GooglePlayAnonymousListingUnavailable"
     },
     "com.sonos.acr2|arm64|D2": {
-      "checked_at": "2026-12-17T17:15:34.185962+00:00",
+      "checked_at": "2026-12-18T01:31:52.291377+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:34.185962+00:00",
+      "next_attempt_at": "2026-12-18T07:31:52.291377+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "D2",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|D2": {
-      "checked_at": "2026-12-17T17:15:34.326042+00:00",
+      "checked_at": "2026-12-18T01:31:52.461377+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:34.326042+00:00",
+      "next_attempt_at": "2026-12-18T07:31:52.461377+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47841,25 +47841,25 @@
       ]
     },
     "com.sonos.acr2|armv7|Gj": {
-      "checked_at": "2026-12-17T17:15:31.841783+00:00",
+      "checked_at": "2026-12-18T01:31:48.435224+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:31.841783+00:00",
+      "next_attempt_at": "2026-12-18T07:31:48.435224+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "Gj",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|Gj": {
-      "checked_at": "2026-12-17T17:15:51.092097+00:00",
+      "checked_at": "2026-12-18T01:32:12.353625+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:51.092097+00:00",
+      "next_attempt_at": "2026-12-18T07:32:12.353625+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -47873,25 +47873,25 @@
       ]
     },
     "com.sonos.acr2|x86_64|7M": {
-      "checked_at": "2026-12-17T17:15:32.662942+00:00",
+      "checked_at": "2026-12-18T01:31:49.380840+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:32.662942+00:00",
+      "next_attempt_at": "2026-12-18T07:31:49.380840+00:00",
       "versions": [
         {
           "arch": "x86_64",
           "profile": "7M",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|x86_64|7M": {
-      "checked_at": "2026-12-17T17:15:34.735804+00:00",
+      "checked_at": "2026-12-18T01:31:52.909223+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:34.735804+00:00",
+      "next_attempt_at": "2026-12-18T07:31:52.909223+00:00",
       "versions": [
         {
           "arch": "x86_64",
@@ -47905,25 +47905,25 @@
       ]
     },
     "com.sonos.acr2|x86|7M": {
-      "checked_at": "2026-12-17T17:15:35.082756+00:00",
+      "checked_at": "2026-12-18T01:31:53.048054+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:35.082756+00:00",
+      "next_attempt_at": "2026-12-18T07:31:53.048054+00:00",
       "versions": [
         {
           "arch": "x86",
           "profile": "7M",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|x86|7M": {
-      "checked_at": "2026-12-17T17:15:35.231026+00:00",
+      "checked_at": "2026-12-18T01:31:53.219541+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:35.231026+00:00",
+      "next_attempt_at": "2026-12-18T07:31:53.219541+00:00",
       "versions": [
         {
           "arch": "x86",
@@ -47937,25 +47937,25 @@
       ]
     },
     "com.sonos.acr2|arm64|eV": {
-      "checked_at": "2026-12-17T17:15:35.735047+00:00",
+      "checked_at": "2026-12-18T01:31:53.985013+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:35.735047+00:00",
+      "next_attempt_at": "2026-12-18T07:31:53.985013+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "eV",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|eV": {
-      "checked_at": "2026-12-17T17:15:49.955145+00:00",
+      "checked_at": "2026-12-18T01:32:11.152731+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:49.955145+00:00",
+      "next_attempt_at": "2026-12-18T07:32:11.152731+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47969,57 +47969,57 @@
       ]
     },
     "com.sonos.acr2|armv7|IV": {
-      "checked_at": "2026-12-17T17:15:36.286617+00:00",
+      "checked_at": "2026-12-18T01:31:54.615903+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:36.286617+00:00",
+      "next_attempt_at": "2026-12-18T07:31:54.615903+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "IV",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|IV": {
-      "checked_at": "2026-12-17T17:15:36.416772+00:00",
+      "checked_at": "2026-12-18T01:31:54.745318+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:36.416772+00:00",
+      "next_attempt_at": "2026-12-18T07:31:54.745318+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "IV",
           "package": "com.sonos.acr",
-          "version_code": "572383122",
+          "version_code": "572383121",
           "version_name": "11.16.2",
-          "version_selector": "572383122",
+          "version_selector": "572383121",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr2|arm64|iq": {
-      "checked_at": "2026-12-17T17:15:36.782794+00:00",
+      "checked_at": "2026-12-18T01:31:55.443790+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:36.782794+00:00",
+      "next_attempt_at": "2026-12-18T07:31:55.443790+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "iq",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|iq": {
-      "checked_at": "2026-12-17T17:15:36.932816+00:00",
+      "checked_at": "2026-12-18T01:31:55.627356+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:36.932816+00:00",
+      "next_attempt_at": "2026-12-18T07:31:55.627356+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48045,25 +48045,25 @@
       "error": "GooglePlayAnonymousListingUnavailable"
     },
     "com.sonos.acr2|arm64|Fj": {
-      "checked_at": "2026-12-17T17:15:37.620544+00:00",
+      "checked_at": "2026-12-18T01:31:56.290938+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:37.620544+00:00",
+      "next_attempt_at": "2026-12-18T07:31:56.290938+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "Fj",
           "package": "com.sonos.acr2",
-          "version_code": "802900006",
-          "version_name": "80.29.6-release+20250918.549b8db",
-          "version_selector": "802900006",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|Fj": {
-      "checked_at": "2026-12-17T17:15:37.769787+00:00",
+      "checked_at": "2026-12-18T01:31:56.403326+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:37.769787+00:00",
+      "next_attempt_at": "2026-12-18T07:31:56.403326+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48077,25 +48077,25 @@
       ]
     },
     "com.sonos.acr2|armv7|1Z": {
-      "checked_at": "2026-12-17T17:15:50.080279+00:00",
+      "checked_at": "2026-12-18T01:32:11.293760+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:50.080279+00:00",
+      "next_attempt_at": "2026-12-18T07:32:11.293760+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "1Z",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|1Z": {
-      "checked_at": "2026-12-17T17:15:38.254582+00:00",
+      "checked_at": "2026-12-18T01:31:57.107043+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:38.254582+00:00",
+      "next_attempt_at": "2026-12-18T07:31:57.107043+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48109,25 +48109,25 @@
       ]
     },
     "com.sonos.acr2|arm64|HE": {
-      "checked_at": "2026-12-17T17:15:50.207947+00:00",
+      "checked_at": "2026-12-18T01:32:11.472479+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:50.207947+00:00",
+      "next_attempt_at": "2026-12-18T07:32:11.472479+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "HE",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|HE": {
-      "checked_at": "2026-12-17T17:15:38.714136+00:00",
+      "checked_at": "2026-12-18T01:31:57.715851+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:38.714136+00:00",
+      "next_attempt_at": "2026-12-18T07:31:57.715851+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48141,25 +48141,25 @@
       ]
     },
     "com.sonos.acr2|armv7|7M": {
-      "checked_at": "2026-12-17T17:15:38.839155+00:00",
+      "checked_at": "2026-12-18T01:31:57.861125+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:38.839155+00:00",
+      "next_attempt_at": "2026-12-18T07:31:57.861125+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "7M",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|7M": {
-      "checked_at": "2026-12-17T17:15:38.951687+00:00",
+      "checked_at": "2026-12-18T01:31:57.978585+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:38.951687+00:00",
+      "next_attempt_at": "2026-12-18T07:31:57.978585+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48173,25 +48173,25 @@
       ]
     },
     "com.sonos.acr2|arm64|VP": {
-      "checked_at": "2026-12-17T17:15:39.388754+00:00",
+      "checked_at": "2026-12-18T01:31:58.715898+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:39.388754+00:00",
+      "next_attempt_at": "2026-12-18T07:31:58.715898+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "VP",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|VP": {
-      "checked_at": "2026-12-17T17:15:39.513633+00:00",
+      "checked_at": "2026-12-18T01:31:58.822183+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:39.513633+00:00",
+      "next_attempt_at": "2026-12-18T07:31:58.822183+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48205,25 +48205,25 @@
       ]
     },
     "com.sonos.acr2|armv7|D2": {
-      "checked_at": "2026-12-17T17:15:39.640692+00:00",
+      "checked_at": "2026-12-18T01:31:59.004810+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:39.640692+00:00",
+      "next_attempt_at": "2026-12-18T07:31:59.004810+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "D2",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|D2": {
-      "checked_at": "2026-12-17T17:15:39.760794+00:00",
+      "checked_at": "2026-12-18T01:31:59.129332+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:39.760794+00:00",
+      "next_attempt_at": "2026-12-18T07:31:59.129332+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48237,25 +48237,25 @@
       ]
     },
     "com.sonos.acr2|arm64|Hb": {
-      "checked_at": "2026-12-17T17:15:40.315574+00:00",
+      "checked_at": "2026-12-18T01:31:59.801135+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:40.315574+00:00",
+      "next_attempt_at": "2026-12-18T07:31:59.801135+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "Hb",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|Hb": {
-      "checked_at": "2026-12-17T17:15:40.465638+00:00",
+      "checked_at": "2026-12-18T01:31:59.907859+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:40.465638+00:00",
+      "next_attempt_at": "2026-12-18T07:31:59.907859+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48269,25 +48269,25 @@
       ]
     },
     "com.sonos.acr2|armv7|F-": {
-      "checked_at": "2026-12-17T17:15:50.322893+00:00",
+      "checked_at": "2026-12-18T01:32:11.621301+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:50.322893+00:00",
+      "next_attempt_at": "2026-12-18T07:32:11.621301+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "F-",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|F-": {
-      "checked_at": "2026-12-17T17:15:41.140994+00:00",
+      "checked_at": "2026-12-18T01:32:00.733990+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:41.140994+00:00",
+      "next_attempt_at": "2026-12-18T07:32:00.733990+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48301,25 +48301,25 @@
       ]
     },
     "com.sonos.acr2|arm64|p6": {
-      "checked_at": "2026-12-17T17:15:41.622528+00:00",
+      "checked_at": "2026-12-18T01:32:01.353091+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:41.622528+00:00",
+      "next_attempt_at": "2026-12-18T07:32:01.353091+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "p6",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "802900006",
+          "version_name": "80.29.6-release+20250918.549b8db",
+          "version_selector": "802900006",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|p6": {
-      "checked_at": "2026-12-17T17:15:41.773774+00:00",
+      "checked_at": "2026-12-18T01:32:01.468003+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:41.773774+00:00",
+      "next_attempt_at": "2026-12-18T07:32:01.468003+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48333,25 +48333,25 @@
       ]
     },
     "com.sonos.acr2|armv7|Fj": {
-      "checked_at": "2026-12-17T17:15:41.923482+00:00",
+      "checked_at": "2026-12-18T01:32:01.608482+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:41.923482+00:00",
+      "next_attempt_at": "2026-12-18T07:32:01.608482+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "Fj",
           "package": "com.sonos.acr2",
-          "version_code": "802900006",
-          "version_name": "80.29.6-release+20250918.549b8db",
-          "version_selector": "802900006",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|Fj": {
-      "checked_at": "2026-12-17T17:15:42.048464+00:00",
+      "checked_at": "2026-12-18T01:32:01.732002+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:42.048464+00:00",
+      "next_attempt_at": "2026-12-18T07:32:01.732002+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48365,25 +48365,25 @@
       ]
     },
     "com.sonos.acr2|arm64|B1": {
-      "checked_at": "2026-12-17T17:15:42.687577+00:00",
+      "checked_at": "2026-12-18T01:32:02.306734+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:42.687577+00:00",
+      "next_attempt_at": "2026-12-18T07:32:02.306734+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "B1",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|B1": {
-      "checked_at": "2026-12-17T17:15:51.211768+00:00",
+      "checked_at": "2026-12-18T01:32:12.472466+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:51.211768+00:00",
+      "next_attempt_at": "2026-12-18T07:32:12.472466+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48397,25 +48397,25 @@
       ]
     },
     "com.sonos.acr2|armv7|HE": {
-      "checked_at": "2026-12-17T17:15:42.799497+00:00",
+      "checked_at": "2026-12-18T01:32:02.447489+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:42.799497+00:00",
+      "next_attempt_at": "2026-12-18T07:32:02.447489+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "HE",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|HE": {
-      "checked_at": "2026-12-17T17:15:42.930367+00:00",
+      "checked_at": "2026-12-18T01:32:02.625285+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:42.930367+00:00",
+      "next_attempt_at": "2026-12-18T07:32:02.625285+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48429,25 +48429,25 @@
       ]
     },
     "com.sonos.acr2|arm64|1Z": {
-      "checked_at": "2026-12-17T17:15:43.067884+00:00",
+      "checked_at": "2026-12-18T01:32:02.780271+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:43.067884+00:00",
+      "next_attempt_at": "2026-12-18T07:32:02.780271+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "1Z",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|1Z": {
-      "checked_at": "2026-12-17T17:15:43.187838+00:00",
+      "checked_at": "2026-12-18T01:32:02.925448+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:43.187838+00:00",
+      "next_attempt_at": "2026-12-18T07:32:02.925448+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48461,25 +48461,25 @@
       ]
     },
     "com.sonos.acr2|armv7|Hb": {
-      "checked_at": "2026-12-17T17:15:43.322589+00:00",
+      "checked_at": "2026-12-18T01:32:03.097437+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:43.322589+00:00",
+      "next_attempt_at": "2026-12-18T07:32:03.097437+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "Hb",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|Hb": {
-      "checked_at": "2026-12-17T17:15:43.437606+00:00",
+      "checked_at": "2026-12-18T01:32:03.257522+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:43.437606+00:00",
+      "next_attempt_at": "2026-12-18T07:32:03.257522+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48493,25 +48493,25 @@
       ]
     },
     "com.sonos.acr2|arm64|7M": {
-      "checked_at": "2026-12-17T17:15:43.561939+00:00",
+      "checked_at": "2026-12-18T01:32:03.406878+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:43.561939+00:00",
+      "next_attempt_at": "2026-12-18T07:32:03.406878+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "7M",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|7M": {
-      "checked_at": "2026-12-17T17:15:43.680388+00:00",
+      "checked_at": "2026-12-18T01:32:03.540134+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:43.680388+00:00",
+      "next_attempt_at": "2026-12-18T07:32:03.540134+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48525,25 +48525,25 @@
       ]
     },
     "com.sonos.acr2|armv7|L8": {
-      "checked_at": "2026-12-17T17:15:44.156362+00:00",
+      "checked_at": "2026-12-18T01:32:04.293494+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:44.156362+00:00",
+      "next_attempt_at": "2026-12-18T07:32:04.293494+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "L8",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|L8": {
-      "checked_at": "2026-12-17T17:15:44.343358+00:00",
+      "checked_at": "2026-12-18T01:32:04.411738+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:44.343358+00:00",
+      "next_attempt_at": "2026-12-18T07:32:04.411738+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48557,25 +48557,25 @@
       ]
     },
     "com.sonos.acr2|arm64|8r": {
-      "checked_at": "2026-12-17T17:15:50.829009+00:00",
+      "checked_at": "2026-12-18T01:32:12.076446+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:50.829009+00:00",
+      "next_attempt_at": "2026-12-18T07:32:12.076446+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "8r",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|8r": {
-      "checked_at": "2026-12-17T17:15:45.105525+00:00",
+      "checked_at": "2026-12-18T01:32:05.095486+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:45.105525+00:00",
+      "next_attempt_at": "2026-12-18T07:32:05.095486+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48589,25 +48589,25 @@
       ]
     },
     "com.sonos.acr2|armv7|VP": {
-      "checked_at": "2026-12-17T17:15:45.226022+00:00",
+      "checked_at": "2026-12-18T01:32:05.244633+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:45.226022+00:00",
+      "next_attempt_at": "2026-12-18T07:32:05.244633+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "VP",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|VP": {
-      "checked_at": "2026-12-17T17:15:45.346395+00:00",
+      "checked_at": "2026-12-18T01:32:05.404618+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:45.346395+00:00",
+      "next_attempt_at": "2026-12-18T07:32:05.404618+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48621,57 +48621,57 @@
       ]
     },
     "com.sonos.acr2|arm64|F-": {
-      "checked_at": "2026-12-17T17:15:45.466994+00:00",
+      "checked_at": "2026-12-18T01:32:05.581419+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:45.466994+00:00",
+      "next_attempt_at": "2026-12-18T07:32:05.581419+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "F-",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|F-": {
-      "checked_at": "2026-12-17T17:15:45.609263+00:00",
+      "checked_at": "2026-12-18T01:32:05.771193+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:45.609263+00:00",
+      "next_attempt_at": "2026-12-18T07:32:05.771193+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "F-",
           "package": "com.sonos.acr",
-          "version_code": "572383121",
+          "version_code": "572383122",
           "version_name": "11.16.2",
-          "version_selector": "572383121",
+          "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr2|armv7|Yc": {
-      "checked_at": "2026-12-17T17:15:46.022175+00:00",
+      "checked_at": "2026-12-18T01:32:06.394837+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:46.022175+00:00",
+      "next_attempt_at": "2026-12-18T07:32:06.394837+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "Yc",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|Yc": {
-      "checked_at": "2026-12-17T17:15:46.141758+00:00",
+      "checked_at": "2026-12-18T01:32:06.659736+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:46.141758+00:00",
+      "next_attempt_at": "2026-12-18T07:32:06.659736+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48685,25 +48685,25 @@
       ]
     },
     "com.sonos.acr2|arm64|L8": {
-      "checked_at": "2026-12-17T17:15:46.278968+00:00",
+      "checked_at": "2026-12-18T01:32:06.846596+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:46.278968+00:00",
+      "next_attempt_at": "2026-12-18T07:32:06.846596+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "L8",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|L8": {
-      "checked_at": "2026-12-17T17:15:46.401122+00:00",
+      "checked_at": "2026-12-18T01:32:07.002668+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:46.401122+00:00",
+      "next_attempt_at": "2026-12-18T07:32:07.002668+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48717,25 +48717,25 @@
       ]
     },
     "com.sonos.acr2|armv7|eV": {
-      "checked_at": "2026-12-17T17:15:46.518370+00:00",
+      "checked_at": "2026-12-18T01:32:07.165053+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:46.518370+00:00",
+      "next_attempt_at": "2026-12-18T07:32:07.165053+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "eV",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|eV": {
-      "checked_at": "2026-12-17T17:15:46.642001+00:00",
+      "checked_at": "2026-12-18T01:32:07.320063+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:46.642001+00:00",
+      "next_attempt_at": "2026-12-18T07:32:07.320063+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48749,25 +48749,25 @@
       ]
     },
     "com.sonos.acr2|arm64|Yc": {
-      "checked_at": "2026-12-17T17:15:46.783592+00:00",
+      "checked_at": "2026-12-18T01:32:07.510684+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:46.783592+00:00",
+      "next_attempt_at": "2026-12-18T07:32:07.510684+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "Yc",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|Yc": {
-      "checked_at": "2026-12-17T17:15:46.915447+00:00",
+      "checked_at": "2026-12-18T01:32:07.697063+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:46.915447+00:00",
+      "next_attempt_at": "2026-12-18T07:32:07.697063+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48781,25 +48781,25 @@
       ]
     },
     "com.sonos.acr2|armv7|iq": {
-      "checked_at": "2026-12-17T17:15:47.039059+00:00",
+      "checked_at": "2026-12-18T01:32:07.836175+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:47.039059+00:00",
+      "next_attempt_at": "2026-12-18T07:32:07.836175+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "iq",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|iq": {
-      "checked_at": "2026-12-17T17:15:47.153210+00:00",
+      "checked_at": "2026-12-18T01:32:07.954749+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:47.153210+00:00",
+      "next_attempt_at": "2026-12-18T07:32:07.954749+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48813,25 +48813,25 @@
       ]
     },
     "com.sonos.acr2|arm64|b2": {
-      "checked_at": "2026-12-17T17:15:51.505852+00:00",
+      "checked_at": "2026-12-18T01:32:12.660183+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:51.505852+00:00",
+      "next_attempt_at": "2026-12-18T07:32:12.660183+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "b2",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|b2": {
-      "checked_at": "2026-12-17T17:15:47.769521+00:00",
+      "checked_at": "2026-12-18T01:32:08.602351+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:47.769521+00:00",
+      "next_attempt_at": "2026-12-18T07:32:08.602351+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48845,25 +48845,25 @@
       ]
     },
     "com.sonos.acr2|armv7|lv": {
-      "checked_at": "2026-12-17T17:15:51.654308+00:00",
+      "checked_at": "2026-12-18T01:32:12.859852+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:51.654308+00:00",
+      "next_attempt_at": "2026-12-18T07:32:12.859852+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "lv",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|lv": {
-      "checked_at": "2026-12-17T17:15:51.769347+00:00",
+      "checked_at": "2026-12-18T01:32:12.982961+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:51.769347+00:00",
+      "next_attempt_at": "2026-12-18T07:32:12.982961+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48877,25 +48877,25 @@
       ]
     },
     "com.sonos.acr2|arm64|lv": {
-      "checked_at": "2026-12-17T17:15:51.962648+00:00",
+      "checked_at": "2026-12-18T01:32:13.117845+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:51.962648+00:00",
+      "next_attempt_at": "2026-12-18T07:32:13.117845+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "lv",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|lv": {
-      "checked_at": "2026-12-17T17:15:48.367377+00:00",
+      "checked_at": "2026-12-18T01:32:09.317272+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:48.367377+00:00",
+      "next_attempt_at": "2026-12-18T07:32:09.317272+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48909,25 +48909,25 @@
       ]
     },
     "com.sonos.acr2|armv7|p6": {
-      "checked_at": "2026-12-17T17:15:48.493923+00:00",
+      "checked_at": "2026-12-18T01:32:09.457798+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:48.493923+00:00",
+      "next_attempt_at": "2026-12-18T07:32:09.457798+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "p6",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "802900006",
+          "version_name": "80.29.6-release+20250918.549b8db",
+          "version_selector": "802900006",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|p6": {
-      "checked_at": "2026-12-17T17:15:48.618578+00:00",
+      "checked_at": "2026-12-18T01:32:09.578514+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:48.618578+00:00",
+      "next_attempt_at": "2026-12-18T07:32:09.578514+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48941,25 +48941,25 @@
       ]
     },
     "com.sonos.acr2|arm64|wD": {
-      "checked_at": "2026-12-17T17:15:49.152309+00:00",
+      "checked_at": "2026-12-18T01:32:10.302856+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:49.152309+00:00",
+      "next_attempt_at": "2026-12-18T07:32:10.302856+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "wD",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|wD": {
-      "checked_at": "2026-12-17T17:15:49.281118+00:00",
+      "checked_at": "2026-12-18T01:32:10.412278+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:49.281118+00:00",
+      "next_attempt_at": "2026-12-18T07:32:10.412278+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48973,25 +48973,25 @@
       ]
     },
     "com.sonos.acr2|armv7|wD": {
-      "checked_at": "2026-12-17T17:15:49.414142+00:00",
+      "checked_at": "2026-12-18T01:32:10.545373+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:49.414142+00:00",
+      "next_attempt_at": "2026-12-18T07:32:10.545373+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "wD",
           "package": "com.sonos.acr2",
-          "version_code": "1270500033",
-          "version_name": "92.00.33-release+20261120.530dc72",
-          "version_selector": "1270500033",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|wD": {
-      "checked_at": "2026-12-17T17:15:49.547426+00:00",
+      "checked_at": "2026-12-18T01:32:10.661908+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-17T23:15:49.547426+00:00",
+      "next_attempt_at": "2026-12-18T07:32:10.661908+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -49008,7 +49008,7 @@
   "observed_variants": {},
   "sdk_hints": [],
   "cooldown_failures": 0,
-  "updated": "2026-12-17T22:06:40.828109+00:00",
+  "updated": "2026-12-18T01:32:13.157863+00:00",
   "pending_selectors": [
     {
       "package": "com.sonos.acr",
@@ -69915,7 +69915,10 @@
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "Pv"
+      "profile": "Pv",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
@@ -69927,13 +69930,19 @@
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "x86_64",
-      "profile": "x8"
+      "profile": "x8",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "x86",
-      "profile": "x8"
+      "profile": "x8",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
@@ -69945,43 +69954,64 @@
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "D2"
+      "profile": "D2",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "Gj"
+      "profile": "Gj",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "x86_64",
-      "profile": "7M"
+      "profile": "7M",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "x86",
-      "profile": "7M"
+      "profile": "7M",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "eV"
+      "profile": "eV",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "IV"
+      "profile": "IV",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "iq"
+      "profile": "iq",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
@@ -69993,49 +70023,73 @@
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "Fj"
+      "profile": "Fj",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "1Z"
+      "profile": "1Z",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "HE"
+      "profile": "HE",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "7M"
+      "profile": "7M",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "VP"
+      "profile": "VP",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "D2"
+      "profile": "D2",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "Hb"
+      "profile": "Hb",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "F-"
+      "profile": "F-",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
@@ -70047,109 +70101,163 @@
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "Fj"
+      "profile": "Fj",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "B1"
+      "profile": "B1",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "HE"
+      "profile": "HE",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "1Z"
+      "profile": "1Z",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "Hb"
+      "profile": "Hb",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "7M"
+      "profile": "7M",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "L8"
+      "profile": "L8",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "8r"
+      "profile": "8r",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "VP"
+      "profile": "VP",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "F-"
+      "profile": "F-",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "Yc"
+      "profile": "Yc",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "L8"
+      "profile": "L8",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "eV"
+      "profile": "eV",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "Yc"
+      "profile": "Yc",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "iq"
+      "profile": "iq",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "b2"
+      "profile": "b2",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "lv"
+      "profile": "lv",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "lv"
+      "profile": "lv",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
@@ -70161,13 +70269,19 @@
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "arm64",
-      "profile": "wD"
+      "profile": "wD",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
       "version_selector": "1270601007",
       "arch": "armv7",
-      "profile": "wD"
+      "profile": "wD",
+      "version_code": "1270601007",
+      "version_name": "92.01.7-release+20261209.fe0834b",
+      "discovered_from": "google-play-profile"
     }
   ],
   "attempt_total": 3569,
