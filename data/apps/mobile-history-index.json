@@ -1507,58 +1507,7 @@
     "update-stage.sonos.com"
   ],
   "status": "partial",
-  "observations": [
-    {
-      "url": "https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=6",
-      "records": 0,
-      "more_pages": true
-    },
-    {
-      "url": "https://index.commoncrawl.org/CC-MAIN-2025-13-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-      "records": 0,
-      "more_pages": false
-    },
-    {
-      "url": "https://index.commoncrawl.org/CC-MAIN-2024-26-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-      "records": 0,
-      "more_pages": false
-    },
-    {
-      "url": "https://index.commoncrawl.org/CC-MAIN-2024-22-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-      "records": 0,
-      "more_pages": false
-    },
-    {
-      "url": "https://index.commoncrawl.org/CC-MAIN-2016-50-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-      "records": 0,
-      "more_pages": false
-    },
-    {
-      "url": "https://index.commoncrawl.org/CC-MAIN-2017-39-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-      "records": 0,
-      "more_pages": false
-    },
-    {
-      "url": "https://index.commoncrawl.org/CC-MAIN-2022-27-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-      "records": 0,
-      "more_pages": false
-    },
-    {
-      "url": "https://index.commoncrawl.org/CC-MAIN-2022-21-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-      "records": 0,
-      "more_pages": false
-    },
-    {
-      "url": "https://index.commoncrawl.org/CC-MAIN-2021-43-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-      "records": 0,
-      "more_pages": false
-    },
-    {
-      "url": "https://index.commoncrawl.org/CC-MAIN-2021-21-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-      "records": 0,
-      "more_pages": false
-    }
-  ],
+  "observations": [],
   "errors": [
     {
       "url": "https://web.archive.org/cdx/search/cdx?url=sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aapk%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
@@ -1618,23 +1567,23 @@
       "next_page": 3,
       "pages": 11,
       "status": "failed",
-      "checked_at": "2026-12-16T23:24:05.591078+00:00",
-      "consecutive_failures": 14,
-      "next_attempt_at": "2026-12-17T23:24:05.591078+00:00",
-      "error": "HTTP Error 504: Gateway Time-out",
+      "checked_at": "2026-12-18T01:30:58.171800+00:00",
+      "consecutive_failures": 15,
+      "next_attempt_at": "2026-12-19T01:30:58.171800+00:00",
+      "error": "HTTP Error 502: Bad Gateway",
       "url": "https://index.commoncrawl.org/CC-MAIN-2024-42-index",
-      "http_status": 504
+      "http_status": 502
     },
     {
       "next_page": 7,
       "pages": 9,
       "status": "failed",
-      "checked_at": "2026-12-16T23:26:53.175380+00:00",
-      "consecutive_failures": 11,
-      "next_attempt_at": "2026-12-17T23:26:53.175380+00:00",
-      "error": "HTTP Error 504: Gateway Time-out",
+      "checked_at": "2026-12-18T01:30:58.298082+00:00",
+      "consecutive_failures": 12,
+      "next_attempt_at": "2026-12-19T01:30:58.298082+00:00",
+      "error": "HTTP Error 503: Service Temporarily Unavailable",
       "url": "https://index.commoncrawl.org/CC-MAIN-2024-22-index",
-      "http_status": 504
+      "http_status": 503
     },
     {
       "next_page": 9,
@@ -2864,9 +2813,9 @@
       "https://index.commoncrawl.org/CC-MAIN-2008-2009-index": "CC-MAIN-2008-2009"
     },
     "registry": {
-      "checked_at": "2026-12-11T00:21:26.634175+00:00",
+      "checked_at": "2026-12-18T01:30:50.043225+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:21:26.634175+00:00"
+      "next_attempt_at": "2026-12-25T01:30:50.043225+00:00"
     },
     "queries": {
       "https://index.commoncrawl.org/CC-MAIN-2026-47-index|sonos.com/": {
@@ -4241,12 +4190,12 @@
         "next_page": 3,
         "pages": 11,
         "status": "failed",
-        "checked_at": "2026-12-16T23:24:05.591078+00:00",
-        "consecutive_failures": 14,
-        "next_attempt_at": "2026-12-17T23:24:05.591078+00:00",
-        "error": "HTTP Error 504: Gateway Time-out",
+        "checked_at": "2026-12-18T01:30:58.171800+00:00",
+        "consecutive_failures": 15,
+        "next_attempt_at": "2026-12-19T01:30:58.171800+00:00",
+        "error": "HTTP Error 502: Bad Gateway",
         "url": "https://index.commoncrawl.org/CC-MAIN-2024-42-index",
-        "http_status": 504
+        "http_status": 502
       },
       "https://index.commoncrawl.org/CC-MAIN-2024-42-index|update-software.sonos.com/": {
         "next_page": 2,
@@ -4518,12 +4467,12 @@
         "next_page": 7,
         "pages": 9,
         "status": "failed",
-        "checked_at": "2026-12-16T23:26:53.175380+00:00",
-        "consecutive_failures": 11,
-        "next_attempt_at": "2026-12-17T23:26:53.175380+00:00",
-        "error": "HTTP Error 504: Gateway Time-out",
+        "checked_at": "2026-12-18T01:30:58.298082+00:00",
+        "consecutive_failures": 12,
+        "next_attempt_at": "2026-12-19T01:30:58.298082+00:00",
+        "error": "HTTP Error 503: Service Temporarily Unavailable",
         "url": "https://index.commoncrawl.org/CC-MAIN-2024-22-index",
-        "http_status": 504
+        "http_status": 503
       },
       "https://index.commoncrawl.org/CC-MAIN-2024-22-index|update-software.sonos.com/": {
         "next_page": 2,
@@ -8358,7 +8307,7 @@
         "checked_at": "2026-12-16T04:48:09.520349+00:00"
       }
     },
-    "next_query": 1,
+    "next_query": 361,
     "query_revision": "e46a36598a2d7b6f3a828adeeb129411b09fc621ab52b4a15801d2d73d1d0e16",
     "query_specs": {
       "sonos.com/": "6eeef3835ef677e91f36074bc70e3ad009929623662d97de9a2fe9bdc4a79b24",
@@ -8403,23 +8352,23 @@
         "next_page": 3,
         "pages": 11,
         "status": "failed",
-        "checked_at": "2026-12-16T23:24:05.591078+00:00",
-        "consecutive_failures": 14,
-        "next_attempt_at": "2026-12-17T23:24:05.591078+00:00",
-        "error": "HTTP Error 504: Gateway Time-out",
+        "checked_at": "2026-12-18T01:30:58.171800+00:00",
+        "consecutive_failures": 15,
+        "next_attempt_at": "2026-12-19T01:30:58.171800+00:00",
+        "error": "HTTP Error 502: Bad Gateway",
         "url": "https://index.commoncrawl.org/CC-MAIN-2024-42-index",
-        "http_status": 504
+        "http_status": 502
       },
       {
         "next_page": 7,
         "pages": 9,
         "status": "failed",
-        "checked_at": "2026-12-16T23:26:53.175380+00:00",
-        "consecutive_failures": 11,
-        "next_attempt_at": "2026-12-17T23:26:53.175380+00:00",
-        "error": "HTTP Error 504: Gateway Time-out",
+        "checked_at": "2026-12-18T01:30:58.298082+00:00",
+        "consecutive_failures": 12,
+        "next_attempt_at": "2026-12-19T01:30:58.298082+00:00",
+        "error": "HTTP Error 503: Service Temporarily Unavailable",
         "url": "https://index.commoncrawl.org/CC-MAIN-2024-22-index",
-        "http_status": 504
+        "http_status": 503
       },
       {
         "next_page": 9,
@@ -9326,60 +9275,14 @@
         "http_status": 504
       }
     ],
-    "observations": [
-      {
-        "url": "https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=6",
-        "records": 0,
-        "more_pages": true
-      },
-      {
-        "url": "https://index.commoncrawl.org/CC-MAIN-2025-13-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-        "records": 0,
-        "more_pages": false
-      },
-      {
-        "url": "https://index.commoncrawl.org/CC-MAIN-2024-26-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-        "records": 0,
-        "more_pages": false
-      },
-      {
-        "url": "https://index.commoncrawl.org/CC-MAIN-2024-22-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-        "records": 0,
-        "more_pages": false
-      },
-      {
-        "url": "https://index.commoncrawl.org/CC-MAIN-2016-50-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-        "records": 0,
-        "more_pages": false
-      },
-      {
-        "url": "https://index.commoncrawl.org/CC-MAIN-2017-39-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-        "records": 0,
-        "more_pages": false
-      },
-      {
-        "url": "https://index.commoncrawl.org/CC-MAIN-2022-27-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-        "records": 0,
-        "more_pages": false
-      },
-      {
-        "url": "https://index.commoncrawl.org/CC-MAIN-2022-21-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-        "records": 0,
-        "more_pages": false
-      },
-      {
-        "url": "https://index.commoncrawl.org/CC-MAIN-2021-43-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-        "records": 0,
-        "more_pages": false
-      },
-      {
-        "url": "https://index.commoncrawl.org/CC-MAIN-2021-21-index?url=update-firmware.sonos.com%2F&matchType=domain&output=json&filter=%3Dstatus%3A200&filter=~url%3A%28%3Fi%29.%2A%5B.%5D%28apk%29%28%5B%3F%5D.%2A%29%3F%24&page=0",
-        "records": 0,
-        "more_pages": false
-      }
-    ],
+    "observations": [],
     "pending_queries": 96,
-    "status": "partial"
+    "status": "partial",
+    "host_retry": {
+      "checked_at": "2026-12-18T01:30:58.298165+00:00",
+      "consecutive_failures": 1,
+      "next_attempt_at": "2026-12-18T02:30:58.298165+00:00"
+    }
   },
   "commoncrawl_directories": {
     "collections": {
@@ -9515,9 +9418,9 @@
       "https://index.commoncrawl.org/CC-MAIN-2008-2009-index": "CC-MAIN-2008-2009"
     },
     "registry": {
-      "checked_at": "2026-12-11T00:21:26.634175+00:00",
+      "checked_at": "2026-12-18T01:30:50.043225+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-18T00:21:26.634175+00:00"
+      "next_attempt_at": "2026-12-25T01:30:50.043225+00:00"
     },
     "queries": {
       "https://index.commoncrawl.org/CC-MAIN-2008-2009-index|update-software.sonos.com/software/android/acr/": {
@@ -12771,9 +12674,9 @@
     "pending_queries": 1,
     "status": "partial",
     "host_retry": {
-      "checked_at": "2026-12-17T17:14:56.959938+00:00",
+      "checked_at": "2026-12-18T01:30:58.298165+00:00",
       "consecutive_failures": 1,
-      "next_attempt_at": "2026-12-17T18:14:56.959938+00:00"
+      "next_attempt_at": "2026-12-18T02:30:58.298165+00:00"
     }
   },
   "wayback_exact": {
