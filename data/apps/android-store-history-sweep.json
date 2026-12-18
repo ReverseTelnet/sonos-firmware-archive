@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T08:15:42.190193+00:00",
+  "updated": "2026-12-18T15:47:33.153338+00:00",
   "scope": "apkpure-recovery",
   "attempt_total": 131,
   "archived_total": 73,
@@ -9,10 +9,10 @@
     {
       "package": "com.sonos.acr2",
       "version_selector": "20250726.ac90eac",
-      "checked_at": "2026-12-17T10:58:22.463562+00:00",
-      "consecutive_failures": 7,
-      "next_attempt_at": "2026-12-18T10:58:22.463562+00:00",
-      "checked": "2026-12-17T10:58:22.463591+00:00",
+      "checked_at": "2026-12-18T15:47:28.233406+00:00",
+      "consecutive_failures": 8,
+      "next_attempt_at": "2026-12-19T15:47:28.233406+00:00",
+      "checked": "2026-12-18T15:47:28.233428+00:00",
       "exit_code": 1,
       "status": "failed",
       "error": "expected one delivery for com.sonos.acr2, found []"
@@ -20,10 +20,10 @@
     {
       "package": "com.sonos.acr2",
       "version_selector": "20250805.2a70a70",
-      "checked_at": "2026-12-17T10:58:22.986709+00:00",
-      "consecutive_failures": 7,
-      "next_attempt_at": "2026-12-18T10:58:22.986709+00:00",
-      "checked": "2026-12-17T10:58:22.986738+00:00",
+      "checked_at": "2026-12-18T15:47:29.052258+00:00",
+      "consecutive_failures": 8,
+      "next_attempt_at": "2026-12-19T15:47:29.052258+00:00",
+      "checked": "2026-12-18T15:47:29.052281+00:00",
       "exit_code": 1,
       "status": "failed",
       "error": "expected one delivery for com.sonos.acr2, found []"
@@ -31,10 +31,10 @@
     {
       "package": "com.sonos.acr2",
       "version_selector": "20250811.632d071",
-      "checked_at": "2026-12-17T10:58:26.195894+00:00",
-      "consecutive_failures": 7,
-      "next_attempt_at": "2026-12-18T10:58:26.195894+00:00",
-      "checked": "2026-12-17T10:58:26.195923+00:00",
+      "checked_at": "2026-12-18T15:47:29.660160+00:00",
+      "consecutive_failures": 8,
+      "next_attempt_at": "2026-12-19T15:47:29.660160+00:00",
+      "checked": "2026-12-18T15:47:29.660181+00:00",
       "exit_code": 1,
       "status": "failed",
       "error": "expected one delivery for com.sonos.acr2, found []"
@@ -42,10 +42,10 @@
     {
       "package": "com.sonos.acr2",
       "version_selector": "20250829.74c4ed0",
-      "checked_at": "2026-12-17T10:58:26.838139+00:00",
-      "consecutive_failures": 7,
-      "next_attempt_at": "2026-12-18T10:58:26.838139+00:00",
-      "checked": "2026-12-17T10:58:26.838168+00:00",
+      "checked_at": "2026-12-18T15:47:30.349972+00:00",
+      "consecutive_failures": 8,
+      "next_attempt_at": "2026-12-19T15:47:30.349972+00:00",
+      "checked": "2026-12-18T15:47:30.349993+00:00",
       "exit_code": 1,
       "status": "failed",
       "error": "expected one delivery for com.sonos.acr2, found []"
@@ -53,10 +53,10 @@
     {
       "package": "com.sonos.acr2",
       "version_selector": "20250829.cd768a8",
-      "checked_at": "2026-12-17T10:58:27.308280+00:00",
-      "consecutive_failures": 7,
-      "next_attempt_at": "2026-12-18T10:58:27.308280+00:00",
-      "checked": "2026-12-17T10:58:27.308309+00:00",
+      "checked_at": "2026-12-18T15:47:31.189496+00:00",
+      "consecutive_failures": 8,
+      "next_attempt_at": "2026-12-19T15:47:31.189496+00:00",
+      "checked": "2026-12-18T15:47:31.189517+00:00",
       "exit_code": 1,
       "status": "failed",
       "error": "expected one delivery for com.sonos.acr2, found []"
@@ -76,10 +76,10 @@
     {
       "package": "com.sonos.acr2",
       "version_selector": "20251002.416178a",
-      "checked_at": "2026-12-17T10:58:27.772477+00:00",
-      "consecutive_failures": 7,
-      "next_attempt_at": "2026-12-18T10:58:27.772477+00:00",
-      "checked": "2026-12-17T10:58:27.772506+00:00",
+      "checked_at": "2026-12-18T15:47:31.837165+00:00",
+      "consecutive_failures": 8,
+      "next_attempt_at": "2026-12-19T15:47:31.837165+00:00",
+      "checked": "2026-12-18T15:47:31.837186+00:00",
       "exit_code": 1,
       "status": "failed",
       "error": "expected one delivery for com.sonos.acr2, found []"
@@ -87,10 +87,10 @@
     {
       "package": "com.sonos.acr2",
       "version_selector": "20251006.b441ba5",
-      "checked_at": "2026-12-17T10:58:28.361167+00:00",
-      "consecutive_failures": 7,
-      "next_attempt_at": "2026-12-18T10:58:28.361167+00:00",
-      "checked": "2026-12-17T10:58:28.361195+00:00",
+      "checked_at": "2026-12-18T15:47:32.578041+00:00",
+      "consecutive_failures": 8,
+      "next_attempt_at": "2026-12-19T15:47:32.578041+00:00",
+      "checked": "2026-12-18T15:47:32.578064+00:00",
       "exit_code": 1,
       "status": "failed",
       "error": "expected one delivery for com.sonos.acr2, found []"
@@ -98,10 +98,10 @@
     {
       "package": "com.sonos.acr2",
       "version_selector": "20251029.66d3060",
-      "checked_at": "2026-12-17T10:58:28.882085+00:00",
-      "consecutive_failures": 7,
-      "next_attempt_at": "2026-12-18T10:58:28.882085+00:00",
-      "checked": "2026-12-17T10:58:28.882120+00:00",
+      "checked_at": "2026-12-18T15:47:33.151399+00:00",
+      "consecutive_failures": 8,
+      "next_attempt_at": "2026-12-19T15:47:33.151399+00:00",
+      "checked": "2026-12-18T15:47:33.151422+00:00",
       "exit_code": 1,
       "status": "failed",
       "error": "expected one delivery for com.sonos.acr2, found []"
@@ -974,10 +974,10 @@
         27,
         28
       ],
-      "checked_at": "2026-12-17T10:58:20.648742+00:00",
-      "consecutive_failures": 7,
-      "next_attempt_at": "2026-12-18T10:58:20.648742+00:00",
-      "checked": "2026-12-17T10:58:20.648773+00:00",
+      "checked_at": "2026-12-18T15:47:26.754827+00:00",
+      "consecutive_failures": 8,
+      "next_attempt_at": "2026-12-19T15:47:26.754827+00:00",
+      "checked": "2026-12-18T15:47:26.754850+00:00",
       "exit_code": 1,
       "status": "failed",
       "error": "APKPureHTTPError"
@@ -1075,10 +1075,10 @@
         27,
         28
       ],
-      "checked_at": "2026-12-17T10:58:21.022766+00:00",
-      "consecutive_failures": 7,
-      "next_attempt_at": "2026-12-18T10:58:21.022766+00:00",
-      "checked": "2026-12-17T10:58:21.022798+00:00",
+      "checked_at": "2026-12-18T15:47:27.055172+00:00",
+      "consecutive_failures": 8,
+      "next_attempt_at": "2026-12-19T15:47:27.055172+00:00",
+      "checked": "2026-12-18T15:47:27.055195+00:00",
       "exit_code": 1,
       "status": "failed",
       "error": "APKPureHTTPError"
@@ -1208,10 +1208,10 @@
         27,
         28
       ],
-      "checked_at": "2026-12-17T10:58:21.470187+00:00",
-      "consecutive_failures": 7,
-      "next_attempt_at": "2026-12-18T10:58:21.470187+00:00",
-      "checked": "2026-12-17T10:58:21.470216+00:00",
+      "checked_at": "2026-12-18T15:47:27.290348+00:00",
+      "consecutive_failures": 8,
+      "next_attempt_at": "2026-12-19T15:47:27.290348+00:00",
+      "checked": "2026-12-18T15:47:27.290370+00:00",
       "exit_code": 1,
       "status": "failed",
       "error": "APKPureHTTPError"
@@ -2768,10 +2768,10 @@
         30,
         31
       ],
-      "checked_at": "2026-12-17T10:58:21.915127+00:00",
-      "consecutive_failures": 7,
-      "next_attempt_at": "2026-12-18T10:58:21.915127+00:00",
-      "checked": "2026-12-17T10:58:21.915156+00:00",
+      "checked_at": "2026-12-18T15:47:27.657690+00:00",
+      "consecutive_failures": 8,
+      "next_attempt_at": "2026-12-19T15:47:27.657690+00:00",
+      "checked": "2026-12-18T15:47:27.657711+00:00",
       "exit_code": 1,
       "status": "failed",
       "error": "APKPureHTTPError"
