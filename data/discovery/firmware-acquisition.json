@@ -129562,9 +129562,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-8.upd": {
-        "checked_at": "2026-12-17T12:40:08.777420+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:08.777420+00:00",
+        "checked_at": "2026-12-18T17:38:03.770682+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:03.770682+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 8,
@@ -129578,7 +129578,7 @@
           "resolved_url": "https://update-firmware.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-8.upd",
           "etag": null,
           "last_modified": null,
-          "attempt_sequence": 37150
+          "attempt_sequence": 72470
         },
         "revision": {
           "version": "86.10-81100",
@@ -129587,7 +129587,7 @@
           "http_status": 200
         },
         "status": "failed",
-        "error": "pending asset not visible; waiting for source availability",
+        "error": "GitHub asset missing after upload: firmware-86.10-81100/86.10-81100-1-8--a03d75cba8877c06ea6b8eb35d75416bdd2c3445b03987269eb86f8a3c076ace.upd",
         "pending_publication": {
           "version": "86.10-81100",
           "package_model": 8,
@@ -129601,7 +129601,7 @@
           "resolved_url": "https://update-firmware.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-8.upd",
           "etag": null,
           "last_modified": null,
-          "attempt_sequence": 37150,
+          "attempt_sequence": 72470,
           "local_file": "86.10-81100-1-8--a03d75cba8877c06ea6b8eb35d75416bdd2c3445b03987269eb86f8a3c076ace.upd",
           "release_asset": "86.10-81100-1-8--a03d75cba8877c06ea6b8eb35d75416bdd2c3445b03987269eb86f8a3c076ace.upd",
           "sha256": "a03d75cba8877c06ea6b8eb35d75416bdd2c3445b03987269eb86f8a3c076ace",
@@ -129620,7 +129620,7 @@
             "resolved_url": "https://update-firmware.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-8.upd",
             "etag": null,
             "last_modified": null,
-            "attempt_sequence": 37150
+            "attempt_sequence": 72470
           },
           "sections": [
             {
@@ -129778,9 +129778,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-9.upd": {
-        "checked_at": "2026-12-17T12:40:08.885250+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:08.885250+00:00",
+        "checked_at": "2026-12-18T17:38:03.926532+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:03.926532+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 9,
@@ -129994,9 +129994,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-12.upd": {
-        "checked_at": "2026-12-17T12:40:08.944761+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:08.944761+00:00",
+        "checked_at": "2026-12-18T17:38:04.026123+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.026123+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 12,
@@ -130197,9 +130197,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-13.upd": {
-        "checked_at": "2026-12-17T12:40:09.003762+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.003762+00:00",
+        "checked_at": "2026-12-18T17:38:04.120480+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.120480+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 13,
@@ -130413,9 +130413,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-14.upd": {
-        "checked_at": "2026-12-17T12:40:09.089632+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.089632+00:00",
+        "checked_at": "2026-12-18T17:38:04.185659+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.185659+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 14,
@@ -130642,9 +130642,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-17.upd": {
-        "checked_at": "2026-12-17T12:40:09.150285+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.150285+00:00",
+        "checked_at": "2026-12-18T17:38:04.262680+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.262680+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 17,
@@ -130858,9 +130858,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-20.upd": {
-        "checked_at": "2026-12-17T12:40:09.210654+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.210654+00:00",
+        "checked_at": "2026-12-18T17:38:04.332915+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.332915+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 20,
@@ -131074,9 +131074,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-22.upd": {
-        "checked_at": "2026-12-17T12:40:09.273383+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.273383+00:00",
+        "checked_at": "2026-12-18T17:38:04.395952+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.395952+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 22,
@@ -131290,9 +131290,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-21.upd": {
-        "checked_at": "2026-12-17T12:40:09.416130+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.416130+00:00",
+        "checked_at": "2026-12-18T17:38:04.554476+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.554476+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 21,
@@ -131506,9 +131506,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-23.upd": {
-        "checked_at": "2026-12-17T12:40:09.481747+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.481747+00:00",
+        "checked_at": "2026-12-18T17:38:04.629270+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.629270+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 23,
@@ -131748,9 +131748,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-24.upd": {
-        "checked_at": "2026-12-17T12:40:09.547619+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.547619+00:00",
+        "checked_at": "2026-12-18T17:38:04.699728+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.699728+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 24,
@@ -131990,9 +131990,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-25.upd": {
-        "checked_at": "2026-12-17T12:40:09.619311+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.619311+00:00",
+        "checked_at": "2026-12-18T17:38:04.766427+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.766427+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 25,
@@ -132206,9 +132206,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-26.upd": {
-        "checked_at": "2026-12-17T12:40:09.696739+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.696739+00:00",
+        "checked_at": "2026-12-18T17:38:04.842416+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.842416+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 26,
@@ -132422,9 +132422,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-27.upd": {
-        "checked_at": "2026-12-17T12:40:09.756908+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.756908+00:00",
+        "checked_at": "2026-12-18T17:38:04.920665+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.920665+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 27,
@@ -132638,9 +132638,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-28.upd": {
-        "checked_at": "2026-12-17T12:40:09.815891+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.815891+00:00",
+        "checked_at": "2026-12-18T17:38:04.988028+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:04.988028+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 28,
@@ -132854,9 +132854,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-29.upd": {
-        "checked_at": "2026-12-17T12:40:09.879515+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.879515+00:00",
+        "checked_at": "2026-12-18T17:38:05.054680+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.054680+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 29,
@@ -133070,9 +133070,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-30.upd": {
-        "checked_at": "2026-12-17T12:40:09.939856+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:09.939856+00:00",
+        "checked_at": "2026-12-18T17:38:05.124350+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.124350+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 30,
@@ -133312,9 +133312,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-32.upd": {
-        "checked_at": "2026-12-17T12:40:10.018296+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.018296+00:00",
+        "checked_at": "2026-12-18T17:38:05.189932+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.189932+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 32,
@@ -133528,9 +133528,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-33.upd": {
-        "checked_at": "2026-12-17T12:40:10.077341+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.077341+00:00",
+        "checked_at": "2026-12-18T17:38:05.254434+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.254434+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 33,
@@ -133744,9 +133744,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-34.upd": {
-        "checked_at": "2026-12-17T12:40:10.136849+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.136849+00:00",
+        "checked_at": "2026-12-18T17:38:05.317013+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.317013+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 34,
@@ -133960,9 +133960,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-35.upd": {
-        "checked_at": "2026-12-17T12:40:10.200237+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.200237+00:00",
+        "checked_at": "2026-12-18T17:38:05.379571+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.379571+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 35,
@@ -134215,9 +134215,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-36.upd": {
-        "checked_at": "2026-12-17T12:40:10.257651+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.257651+00:00",
+        "checked_at": "2026-12-18T17:38:05.448498+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.448498+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 36,
@@ -134431,9 +134431,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-37.upd": {
-        "checked_at": "2026-12-17T12:40:10.324701+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.324701+00:00",
+        "checked_at": "2026-12-18T17:38:05.514309+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.514309+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 37,
@@ -134647,9 +134647,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-38.upd": {
-        "checked_at": "2026-12-17T12:40:10.381710+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.381710+00:00",
+        "checked_at": "2026-12-18T17:38:05.576979+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.576979+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 38,
@@ -134863,9 +134863,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-40.upd": {
-        "checked_at": "2026-12-17T12:40:10.441120+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.441120+00:00",
+        "checked_at": "2026-12-18T17:38:05.644349+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.644349+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 40,
@@ -135079,9 +135079,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-41.upd": {
-        "checked_at": "2026-12-17T12:40:10.504929+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.504929+00:00",
+        "checked_at": "2026-12-18T17:38:05.724044+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.724044+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 41,
@@ -135295,9 +135295,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-42.upd": {
-        "checked_at": "2026-12-17T12:40:10.566532+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.566532+00:00",
+        "checked_at": "2026-12-18T17:38:05.790906+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.790906+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 42,
@@ -135511,9 +135511,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-46.upd": {
-        "checked_at": "2026-12-17T12:40:10.625606+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.625606+00:00",
+        "checked_at": "2026-12-18T17:38:05.853066+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.853066+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 46,
@@ -135740,9 +135740,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-49.upd": {
-        "checked_at": "2026-12-17T12:40:10.685301+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.685301+00:00",
+        "checked_at": "2026-12-18T17:38:05.932405+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:05.932405+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 49,
@@ -135956,9 +135956,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-51.upd": {
-        "checked_at": "2026-12-17T12:40:10.762465+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.762465+00:00",
+        "checked_at": "2026-12-18T17:38:06.007586+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:06.007586+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 51,
@@ -136172,9 +136172,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-52.upd": {
-        "checked_at": "2026-12-17T12:40:10.821164+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:10.821164+00:00",
+        "checked_at": "2026-12-18T17:38:06.068448+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:06.068448+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 52,
@@ -136401,9 +136401,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController40.dmg": {
-        "checked_at": "2026-12-17T12:40:11.369813+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:11.369813+00:00",
+        "checked_at": "2026-12-18T17:38:06.777506+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:06.777506+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -136472,9 +136472,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController41.dmg": {
-        "checked_at": "2026-12-17T12:40:11.838134+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:11.838134+00:00",
+        "checked_at": "2026-12-18T17:38:06.970549+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:06.970549+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -136543,9 +136543,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController42.dmg": {
-        "checked_at": "2026-12-17T12:40:11.999372+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:11.999372+00:00",
+        "checked_at": "2026-12-18T17:38:07.479163+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:07.479163+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -136614,9 +136614,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController43.dmg": {
-        "checked_at": "2026-12-17T12:40:12.476591+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:12.476591+00:00",
+        "checked_at": "2026-12-18T17:38:07.663948+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:07.663948+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -136685,9 +136685,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController50.dmg": {
-        "checked_at": "2026-12-17T12:40:12.647082+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:12.647082+00:00",
+        "checked_at": "2026-12-18T17:38:07.849115+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:07.849115+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -136756,9 +136756,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController51.dmg": {
-        "checked_at": "2026-12-17T12:40:12.815300+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:12.815300+00:00",
+        "checked_at": "2026-12-18T17:38:08.042671+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:08.042671+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -136827,9 +136827,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController40.exe": {
-        "checked_at": "2026-12-17T12:40:13.524733+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:13.524733+00:00",
+        "checked_at": "2026-12-18T17:38:08.584265+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:08.584265+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -136898,9 +136898,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController41.exe": {
-        "checked_at": "2026-12-17T12:40:14.610810+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:14.610810+00:00",
+        "checked_at": "2026-12-18T17:38:09.292400+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:09.292400+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -136969,9 +136969,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController42.exe": {
-        "checked_at": "2026-12-17T12:40:15.687797+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:15.687797+00:00",
+        "checked_at": "2026-12-18T17:38:09.752054+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:09.752054+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -137040,9 +137040,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController43.exe": {
-        "checked_at": "2026-12-17T12:40:16.606012+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:16.606012+00:00",
+        "checked_at": "2026-12-18T17:38:09.944341+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:09.944341+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -137111,9 +137111,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController50.exe": {
-        "checked_at": "2026-12-17T12:40:17.532473+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:17.532473+00:00",
+        "checked_at": "2026-12-18T17:38:10.494724+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:10.494724+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -137182,9 +137182,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController51.exe": {
-        "checked_at": "2026-12-17T12:40:18.500482+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:18.500482+00:00",
+        "checked_at": "2026-12-18T17:38:10.686904+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:10.686904+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -137253,9 +137253,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/57.22-68080-v11.15.6-NUPz7mPXln-SP-8/57.22-68080-1-4.dmg": {
-        "checked_at": "2026-12-17T12:40:19.092223+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:19.092223+00:00",
+        "checked_at": "2026-12-18T17:38:11.038859+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:11.038859+00:00",
         "candidate": {
           "version": "57.22-68080",
           "package_model": 4,
@@ -137326,9 +137326,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/57.22-65130-v11.15.3-2TxNp6BQia-SP-5/57.22-65130-1-3.exe": {
-        "checked_at": "2026-12-17T12:40:19.702158+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:19.702158+00:00",
+        "checked_at": "2026-12-18T17:38:11.453930+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:11.453930+00:00",
         "candidate": {
           "version": "57.22-65130",
           "package_model": 3,
@@ -137429,9 +137429,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/firmware/Prod/90.0-79210-v17.2.3-HBVQeC4A1l-RC-1/90.0-79210-1-3.exe": {
-        "checked_at": "2026-12-17T12:40:20.359766+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:20.359766+00:00",
+        "checked_at": "2026-12-18T17:38:11.793389+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:11.793389+00:00",
         "candidate": {
           "version": "90.0-79210",
           "package_model": 3,
@@ -137502,9 +137502,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/90.0-82050-v17.2.5-vHbjDs9q4X-RC-1/90.0-82050-1-3.exe": {
-        "checked_at": "2026-12-17T12:40:21.066417+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:21.066417+00:00",
+        "checked_at": "2026-12-18T17:38:12.114001+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:12.114001+00:00",
         "candidate": {
           "version": "90.0-82050",
           "package_model": 3,
@@ -137575,9 +137575,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController101.dmg": {
-        "checked_at": "2026-12-17T12:40:22.013222+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:22.013222+00:00",
+        "checked_at": "2026-12-18T17:38:12.707565+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:12.707565+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -137646,9 +137646,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController103.dmg": {
-        "checked_at": "2026-12-17T12:40:22.993318+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:22.993318+00:00",
+        "checked_at": "2026-12-18T17:38:12.898755+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:12.898755+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -137746,9 +137746,9 @@
         "status": "preserved"
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController511.dmg": {
-        "checked_at": "2026-12-17T12:40:23.878426+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:23.878426+00:00",
+        "checked_at": "2026-12-18T17:38:13.256584+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:13.256584+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -137817,9 +137817,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController53.dmg": {
-        "checked_at": "2026-12-17T12:40:24.890835+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:24.890835+00:00",
+        "checked_at": "2026-12-18T17:38:13.613084+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:13.613084+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -137888,9 +137888,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController62.dmg": {
-        "checked_at": "2026-12-17T12:40:25.836176+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:25.836176+00:00",
+        "checked_at": "2026-12-18T17:38:13.793656+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:13.793656+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -137959,9 +137959,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController63.dmg": {
-        "checked_at": "2026-12-17T12:40:26.692363+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:26.692363+00:00",
+        "checked_at": "2026-12-18T17:38:13.973002+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:13.973002+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138030,9 +138030,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController72.dmg": {
-        "checked_at": "2026-12-17T12:40:27.669210+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:27.669210+00:00",
+        "checked_at": "2026-12-18T17:38:14.481128+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:14.481128+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138101,9 +138101,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController73.dmg": {
-        "checked_at": "2026-12-17T12:40:28.597658+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:28.597658+00:00",
+        "checked_at": "2026-12-18T17:38:14.672592+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:14.672592+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138172,9 +138172,9 @@
         }
       },
       "https://update.sonos.com/software/mac/mdcr/SonosDesktopController74.dmg": {
-        "checked_at": "2026-12-17T12:40:29.460033+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:29.460033+00:00",
+        "checked_at": "2026-12-18T17:38:14.860228+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:14.860228+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138243,9 +138243,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController101.exe": {
-        "checked_at": "2026-12-17T12:40:30.336893+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:30.336893+00:00",
+        "checked_at": "2026-12-18T17:38:15.174870+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:15.174870+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138314,9 +138314,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController103.exe": {
-        "checked_at": "2026-12-17T12:40:31.207932+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:31.207932+00:00",
+        "checked_at": "2026-12-18T17:38:15.537969+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:15.537969+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138385,9 +138385,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController361.exe": {
-        "checked_at": "2026-12-17T12:40:32.277262+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:32.277262+00:00",
+        "checked_at": "2026-12-18T17:38:15.714790+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:15.714790+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138456,9 +138456,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController37.exe": {
-        "checked_at": "2026-12-17T12:40:33.124534+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:33.124534+00:00",
+        "checked_at": "2026-12-18T17:38:16.817510+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:16.817510+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138527,9 +138527,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController38.exe": {
-        "checked_at": "2026-12-17T12:40:34.107276+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:34.107276+00:00",
+        "checked_at": "2026-12-18T17:38:17.810816+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:17.810816+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138598,9 +138598,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController511.exe": {
-        "checked_at": "2026-12-17T12:40:35.069131+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:35.069131+00:00",
+        "checked_at": "2026-12-18T17:38:18.740528+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:18.740528+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138669,9 +138669,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController52.exe": {
-        "checked_at": "2026-12-17T12:40:36.009889+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:36.009889+00:00",
+        "checked_at": "2026-12-18T17:38:19.817023+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:19.817023+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138740,9 +138740,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController53.exe": {
-        "checked_at": "2026-12-17T12:40:36.970822+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:36.970822+00:00",
+        "checked_at": "2026-12-18T17:38:20.927615+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:20.927615+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138811,9 +138811,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController54.exe": {
-        "checked_at": "2026-12-17T12:40:38.271359+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:38.271359+00:00",
+        "checked_at": "2026-12-18T17:38:21.826547+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:21.826547+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138882,9 +138882,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController60.exe": {
-        "checked_at": "2026-12-17T12:40:39.144267+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:39.144267+00:00",
+        "checked_at": "2026-12-18T17:38:22.857837+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:22.857837+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -138953,9 +138953,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController62.exe": {
-        "checked_at": "2026-12-17T12:40:40.055333+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:40.055333+00:00",
+        "checked_at": "2026-12-18T17:38:23.771744+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:23.771744+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -139024,9 +139024,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController63.exe": {
-        "checked_at": "2026-12-17T12:40:41.034622+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:41.034622+00:00",
+        "checked_at": "2026-12-18T17:38:24.677381+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:24.677381+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -139095,9 +139095,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController72.exe": {
-        "checked_at": "2026-12-17T12:40:41.882508+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:41.882508+00:00",
+        "checked_at": "2026-12-18T17:38:25.738424+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:25.738424+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -139166,9 +139166,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController73.exe": {
-        "checked_at": "2026-12-17T12:40:42.679245+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:42.679245+00:00",
+        "checked_at": "2026-12-18T17:38:26.701768+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:26.701768+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -139237,9 +139237,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController74.exe": {
-        "checked_at": "2026-12-17T12:40:43.708403+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:43.708403+00:00",
+        "checked_at": "2026-12-18T17:38:27.813534+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:27.813534+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -139308,9 +139308,9 @@
         }
       },
       "https://update.sonos.com/software/pc/dcr/SonosDesktopController811.exe": {
-        "checked_at": "2026-12-17T12:40:44.608429+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:44.608429+00:00",
+        "checked_at": "2026-12-18T17:38:28.868314+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:28.868314+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -139408,9 +139408,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/firmware/Prod/62.1-88070-v13.0.5-lqipsm-GA-1/62.1-88070-1-33.upd": {
-        "checked_at": "2026-12-17T12:40:44.864378+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:44.864378+00:00",
+        "checked_at": "2026-12-18T17:38:29.184647+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:29.184647+00:00",
         "candidate": {
           "version": "62.1-88070",
           "package_model": 33,
@@ -139598,9 +139598,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-3.exe": {
-        "checked_at": "2026-12-17T12:40:45.126124+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:45.126124+00:00",
+        "checked_at": "2026-12-18T17:38:29.457403+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:29.457403+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 3,
@@ -139671,9 +139671,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-4.dmg": {
-        "checked_at": "2026-12-17T12:40:45.372908+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:45.372908+00:00",
+        "checked_at": "2026-12-18T17:38:29.727872+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:29.727872+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 4,
@@ -139744,9 +139744,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-8.upd": {
-        "checked_at": "2026-12-17T12:40:45.630826+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:45.630826+00:00",
+        "checked_at": "2026-12-18T17:38:30.130302+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:30.130302+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 8,
@@ -139921,9 +139921,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-9.upd": {
-        "checked_at": "2026-12-17T12:40:45.887527+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:45.887527+00:00",
+        "checked_at": "2026-12-18T17:38:30.388574+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:30.388574+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 9,
@@ -140111,9 +140111,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-12.upd": {
-        "checked_at": "2026-12-17T12:40:46.133056+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:46.133056+00:00",
+        "checked_at": "2026-12-18T17:38:30.669507+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:30.669507+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 12,
@@ -140275,9 +140275,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-13.upd": {
-        "checked_at": "2026-12-17T12:40:46.539225+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:46.539225+00:00",
+        "checked_at": "2026-12-18T17:38:30.947192+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:30.947192+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 13,
@@ -140465,9 +140465,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-14.upd": {
-        "checked_at": "2026-12-17T12:40:46.789486+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:46.789486+00:00",
+        "checked_at": "2026-12-18T17:38:31.235523+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:31.235523+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 14,
@@ -140668,9 +140668,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-17.upd": {
-        "checked_at": "2026-12-17T12:40:47.034613+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:47.034613+00:00",
+        "checked_at": "2026-12-18T17:38:31.524516+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:31.524516+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 17,
@@ -140845,9 +140845,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-20.upd": {
-        "checked_at": "2026-12-17T12:40:47.367896+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:47.367896+00:00",
+        "checked_at": "2026-12-18T17:38:31.792138+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:31.792138+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 20,
@@ -141035,9 +141035,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-21.upd": {
-        "checked_at": "2026-12-17T12:40:47.605419+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:47.605419+00:00",
+        "checked_at": "2026-12-18T17:38:32.150448+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:32.150448+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 21,
@@ -141225,9 +141225,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-22.upd": {
-        "checked_at": "2026-12-17T12:40:47.860846+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:47.860846+00:00",
+        "checked_at": "2026-12-18T17:38:32.457321+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:32.457321+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 22,
@@ -141415,9 +141415,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-23.upd": {
-        "checked_at": "2026-12-17T12:40:48.118425+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:48.118425+00:00",
+        "checked_at": "2026-12-18T17:38:32.741995+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:32.741995+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 23,
@@ -141631,9 +141631,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-24.upd": {
-        "checked_at": "2026-12-17T12:40:48.393187+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:48.393187+00:00",
+        "checked_at": "2026-12-18T17:38:33.012042+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:33.012042+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 24,
@@ -141847,9 +141847,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-25.upd": {
-        "checked_at": "2026-12-17T12:40:48.639527+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:48.639527+00:00",
+        "checked_at": "2026-12-18T17:38:33.430540+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:33.430540+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 25,
@@ -142037,9 +142037,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-26.upd": {
-        "checked_at": "2026-12-17T12:40:48.987064+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:48.987064+00:00",
+        "checked_at": "2026-12-18T17:38:33.692966+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:33.692966+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 26,
@@ -142227,9 +142227,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-27.upd": {
-        "checked_at": "2026-12-17T12:40:49.274040+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:49.274040+00:00",
+        "checked_at": "2026-12-18T17:38:33.963241+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:33.963241+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 27,
@@ -142417,9 +142417,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-28.upd": {
-        "checked_at": "2026-12-17T12:40:49.510372+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:49.510372+00:00",
+        "checked_at": "2026-12-18T17:38:34.355713+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:34.355713+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 28,
@@ -142607,9 +142607,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-29.upd": {
-        "checked_at": "2026-12-17T12:40:49.877101+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:49.877101+00:00",
+        "checked_at": "2026-12-18T17:38:34.682055+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:34.682055+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 29,
@@ -142797,9 +142797,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-30.upd": {
-        "checked_at": "2026-12-17T12:40:50.205989+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:50.205989+00:00",
+        "checked_at": "2026-12-18T17:38:35.343370+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:35.343370+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 30,
@@ -143013,9 +143013,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-32.upd": {
-        "checked_at": "2026-12-17T12:40:50.621780+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:50.621780+00:00",
+        "checked_at": "2026-12-18T17:38:35.631434+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:35.631434+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 32,
@@ -143203,9 +143203,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-33.upd": {
-        "checked_at": "2026-12-17T12:40:51.020433+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:51.020433+00:00",
+        "checked_at": "2026-12-18T17:38:35.900336+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:35.900336+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 33,
@@ -143393,9 +143393,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-34.upd": {
-        "checked_at": "2026-12-17T12:40:51.267880+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:51.267880+00:00",
+        "checked_at": "2026-12-18T17:38:36.187321+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:36.187321+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 34,
@@ -143583,9 +143583,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-35.upd": {
-        "checked_at": "2026-12-17T12:40:51.510536+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:51.510536+00:00",
+        "checked_at": "2026-12-18T17:38:36.448901+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:36.448901+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 35,
@@ -143812,9 +143812,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-3.exe": {
-        "checked_at": "2026-12-17T12:40:52.014367+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:52.014367+00:00",
+        "checked_at": "2026-12-18T17:38:37.102457+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:37.102457+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 3,
@@ -143885,9 +143885,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-3.exe": {
-        "checked_at": "2026-12-17T12:40:52.589954+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:52.589954+00:00",
+        "checked_at": "2026-12-18T17:38:37.671415+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:37.671415+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 3,
@@ -143958,9 +143958,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-4.dmg": {
-        "checked_at": "2026-12-17T12:40:53.257581+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:53.257581+00:00",
+        "checked_at": "2026-12-18T17:38:38.223677+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:38.223677+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 4,
@@ -144031,9 +144031,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-4.dmg": {
-        "checked_at": "2026-12-17T12:40:53.872304+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:53.872304+00:00",
+        "checked_at": "2026-12-18T17:38:38.762585+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:38.762585+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 4,
@@ -144104,9 +144104,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-8.upd": {
-        "checked_at": "2026-12-17T12:40:54.480125+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:54.480125+00:00",
+        "checked_at": "2026-12-18T17:38:39.452423+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:39.452423+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 8,
@@ -144307,9 +144307,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-8.upd": {
-        "checked_at": "2026-12-17T12:40:54.985489+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:54.985489+00:00",
+        "checked_at": "2026-12-18T17:38:40.112152+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:40.112152+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 8,
@@ -144510,9 +144510,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-9.upd": {
-        "checked_at": "2026-12-17T12:40:55.480149+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:55.480149+00:00",
+        "checked_at": "2026-12-18T17:38:40.675967+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:40.675967+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 9,
@@ -144726,9 +144726,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-9.upd": {
-        "checked_at": "2026-12-17T12:40:56.023442+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:56.023442+00:00",
+        "checked_at": "2026-12-18T17:38:41.342616+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:41.342616+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 9,
@@ -144942,9 +144942,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-12.upd": {
-        "checked_at": "2026-12-17T12:40:56.531849+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:56.531849+00:00",
+        "checked_at": "2026-12-18T17:38:41.817280+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:41.817280+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 12,
@@ -145132,9 +145132,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-12.upd": {
-        "checked_at": "2026-12-17T12:40:57.190157+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:57.190157+00:00",
+        "checked_at": "2026-12-18T17:38:42.171425+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:42.171425+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 12,
@@ -145322,9 +145322,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-13.upd": {
-        "checked_at": "2026-12-17T12:40:57.590955+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:57.590955+00:00",
+        "checked_at": "2026-12-18T17:38:42.274473+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:42.274473+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 13,
@@ -145538,9 +145538,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-13.upd": {
-        "checked_at": "2026-12-17T12:40:57.793732+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:57.793732+00:00",
+        "checked_at": "2026-12-18T17:38:42.382869+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:42.382869+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 13,
@@ -145754,9 +145754,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-14.upd": {
-        "checked_at": "2026-12-17T12:40:57.877837+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:57.877837+00:00",
+        "checked_at": "2026-12-18T17:38:42.483505+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:42.483505+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 14,
@@ -145983,9 +145983,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-14.upd": {
-        "checked_at": "2026-12-17T12:40:57.968234+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:57.968234+00:00",
+        "checked_at": "2026-12-18T17:38:42.585922+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:42.585922+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 14,
@@ -146212,9 +146212,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-17.upd": {
-        "checked_at": "2026-12-17T12:40:58.169599+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:58.169599+00:00",
+        "checked_at": "2026-12-18T17:38:42.682153+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:42.682153+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 17,
@@ -146415,9 +146415,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-17.upd": {
-        "checked_at": "2026-12-17T12:40:58.253526+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:58.253526+00:00",
+        "checked_at": "2026-12-18T17:38:42.778251+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:42.778251+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 17,
@@ -146618,9 +146618,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-20.upd": {
-        "checked_at": "2026-12-17T12:40:58.337985+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:58.337985+00:00",
+        "checked_at": "2026-12-18T17:38:42.878229+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:42.878229+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 20,
@@ -146834,9 +146834,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-20.upd": {
-        "checked_at": "2026-12-17T12:40:58.425071+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:58.425071+00:00",
+        "checked_at": "2026-12-18T17:38:42.980488+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:42.980488+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 20,
@@ -147050,9 +147050,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-21.upd": {
-        "checked_at": "2026-12-17T12:40:58.514006+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:58.514006+00:00",
+        "checked_at": "2026-12-18T17:38:43.214627+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:43.214627+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 21,
@@ -147266,9 +147266,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-21.upd": {
-        "checked_at": "2026-12-17T12:40:58.596939+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:58.596939+00:00",
+        "checked_at": "2026-12-18T17:38:43.315566+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:43.315566+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 21,
@@ -147482,9 +147482,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-22.upd": {
-        "checked_at": "2026-12-17T12:40:58.680268+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:58.680268+00:00",
+        "checked_at": "2026-12-18T17:38:43.424827+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:43.424827+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 22,
@@ -147698,9 +147698,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-22.upd": {
-        "checked_at": "2026-12-17T12:40:58.765052+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:58.765052+00:00",
+        "checked_at": "2026-12-18T17:38:43.521889+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:43.521889+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 22,
@@ -147914,9 +147914,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-23.upd": {
-        "checked_at": "2026-12-17T12:40:58.859147+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:58.859147+00:00",
+        "checked_at": "2026-12-18T17:38:43.630567+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:43.630567+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 23,
@@ -148156,9 +148156,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-23.upd": {
-        "checked_at": "2026-12-17T12:40:58.952774+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:58.952774+00:00",
+        "checked_at": "2026-12-18T17:38:43.727801+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:43.727801+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 23,
@@ -148398,9 +148398,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-24.upd": {
-        "checked_at": "2026-12-17T12:40:59.200342+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:59.200342+00:00",
+        "checked_at": "2026-12-18T17:38:43.838585+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:43.838585+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 24,
@@ -148640,9 +148640,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-24.upd": {
-        "checked_at": "2026-12-17T12:40:59.287624+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:59.287624+00:00",
+        "checked_at": "2026-12-18T17:38:43.930116+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:43.930116+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 24,
@@ -148882,9 +148882,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-25.upd": {
-        "checked_at": "2026-12-17T12:40:59.378144+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:59.378144+00:00",
+        "checked_at": "2026-12-18T17:38:44.024029+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:44.024029+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 25,
@@ -149098,9 +149098,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-25.upd": {
-        "checked_at": "2026-12-17T12:40:59.469611+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:59.469611+00:00",
+        "checked_at": "2026-12-18T17:38:44.252670+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:44.252670+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 25,
@@ -149314,9 +149314,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-26.upd": {
-        "checked_at": "2026-12-17T12:40:59.554915+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:59.554915+00:00",
+        "checked_at": "2026-12-18T17:38:44.348598+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:44.348598+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 26,
@@ -149530,9 +149530,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-26.upd": {
-        "checked_at": "2026-12-17T12:40:59.636623+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:59.636623+00:00",
+        "checked_at": "2026-12-18T17:38:44.460595+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:44.460595+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 26,
@@ -149746,9 +149746,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-27.upd": {
-        "checked_at": "2026-12-17T12:40:59.732237+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:59.732237+00:00",
+        "checked_at": "2026-12-18T17:38:44.558561+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:44.558561+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 27,
@@ -149962,9 +149962,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-27.upd": {
-        "checked_at": "2026-12-17T12:40:59.825282+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:59.825282+00:00",
+        "checked_at": "2026-12-18T17:38:44.671765+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:44.671765+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 27,
@@ -150178,9 +150178,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-28.upd": {
-        "checked_at": "2026-12-17T12:40:59.916863+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:40:59.916863+00:00",
+        "checked_at": "2026-12-18T17:38:44.773531+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:44.773531+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 28,
@@ -150394,9 +150394,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-28.upd": {
-        "checked_at": "2026-12-17T12:41:00.007749+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:00.007749+00:00",
+        "checked_at": "2026-12-18T17:38:44.886093+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:44.886093+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 28,
@@ -150610,9 +150610,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-29.upd": {
-        "checked_at": "2026-12-17T12:41:00.204767+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:00.204767+00:00",
+        "checked_at": "2026-12-18T17:38:44.983967+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:44.983967+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 29,
@@ -150826,9 +150826,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-29.upd": {
-        "checked_at": "2026-12-17T12:41:00.288071+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:00.288071+00:00",
+        "checked_at": "2026-12-18T17:38:45.202411+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:45.202411+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 29,
@@ -151042,9 +151042,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-30.upd": {
-        "checked_at": "2026-12-17T12:41:00.378832+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:00.378832+00:00",
+        "checked_at": "2026-12-18T17:38:45.302290+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:45.302290+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 30,
@@ -151284,9 +151284,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-30.upd": {
-        "checked_at": "2026-12-17T12:41:00.475542+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:00.475542+00:00",
+        "checked_at": "2026-12-18T17:38:45.399426+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:45.399426+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 30,
@@ -151526,9 +151526,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-32.upd": {
-        "checked_at": "2026-12-17T12:41:00.563849+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:00.563849+00:00",
+        "checked_at": "2026-12-18T17:38:45.783499+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:45.783499+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 32,
@@ -151742,9 +151742,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-32.upd": {
-        "checked_at": "2026-12-17T12:41:00.648813+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:00.648813+00:00",
+        "checked_at": "2026-12-18T17:38:46.525087+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:46.525087+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 32,
@@ -151958,9 +151958,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-33.upd": {
-        "checked_at": "2026-12-17T12:41:00.989298+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:00.989298+00:00",
+        "checked_at": "2026-12-18T17:38:47.229544+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:47.229544+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 33,
@@ -152174,9 +152174,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-33.upd": {
-        "checked_at": "2026-12-17T12:41:01.519422+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:01.519422+00:00",
+        "checked_at": "2026-12-18T17:38:48.009617+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:48.009617+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 33,
@@ -152390,9 +152390,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-34.upd": {
-        "checked_at": "2026-12-17T12:41:02.160702+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:02.160702+00:00",
+        "checked_at": "2026-12-18T17:38:48.690768+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:48.690768+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 34,
@@ -152606,9 +152606,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-34.upd": {
-        "checked_at": "2026-12-17T12:41:02.692245+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:02.692245+00:00",
+        "checked_at": "2026-12-18T17:38:49.454276+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:49.454276+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 34,
@@ -152822,9 +152822,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-35.upd": {
-        "checked_at": "2026-12-17T12:41:03.231431+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:03.231431+00:00",
+        "checked_at": "2026-12-18T17:38:50.077197+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:50.077197+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 35,
@@ -153077,9 +153077,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-35.upd": {
-        "checked_at": "2026-12-17T12:41:03.866498+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:03.866498+00:00",
+        "checked_at": "2026-12-18T17:38:50.746563+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:50.746563+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 35,
@@ -153332,9 +153332,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-36.upd": {
-        "checked_at": "2026-12-17T12:41:04.471654+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:04.471654+00:00",
+        "checked_at": "2026-12-18T17:38:51.492667+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:51.492667+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 36,
@@ -153548,9 +153548,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-36.upd": {
-        "checked_at": "2026-12-17T12:41:05.131217+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:05.131217+00:00",
+        "checked_at": "2026-12-18T17:38:52.188848+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:52.188848+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 36,
@@ -153764,9 +153764,9 @@
         }
       },
       "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-37.upd": {
-        "checked_at": "2026-12-17T12:41:05.796978+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:05.796978+00:00",
+        "checked_at": "2026-12-18T17:38:52.840089+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:52.840089+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 37,
@@ -153980,9 +153980,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-37.upd": {
-        "checked_at": "2026-12-17T12:41:06.438407+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:06.438407+00:00",
+        "checked_at": "2026-12-18T17:38:53.547790+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:53.547790+00:00",
         "candidate": {
           "version": "70.1-34112",
           "package_model": 37,
@@ -154226,9 +154226,9 @@
         "status": "preserved"
       },
       "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-8.upd": {
-        "checked_at": "2026-12-17T12:41:07.954208+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:07.954208+00:00",
+        "checked_at": "2026-12-18T17:38:54.255977+00:00",
+        "consecutive_failures": 0,
+        "next_attempt_at": "2026-12-25T17:38:54.255977+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 8,
@@ -154250,201 +154250,14 @@
           "bytes": 21290793,
           "http_status": 200
         },
-        "status": "failed",
-        "error": "pending asset not visible; waiting for source availability",
-        "pending_publication": {
-          "version": "86.10-81100",
-          "package_model": 8,
-          "url": "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-8.upd",
-          "filename": "86.10-81100-1-8.upd",
-          "source": "saved-archive-observation",
-          "advertised_by": null,
-          "available": true,
-          "http_status": 200,
-          "bytes": 21290793,
-          "resolved_url": "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-8.upd",
-          "etag": null,
-          "last_modified": null,
-          "attempt_sequence": 37300,
-          "local_file": "86.10-81100-1-8--a03d75cba8877c06ea6b8eb35d75416bdd2c3445b03987269eb86f8a3c076ace.upd",
-          "release_asset": "86.10-81100-1-8--a03d75cba8877c06ea6b8eb35d75416bdd2c3445b03987269eb86f8a3c076ace.upd",
-          "sha256": "a03d75cba8877c06ea6b8eb35d75416bdd2c3445b03987269eb86f8a3c076ace",
-          "downloaded": true,
-          "fetched_from": "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-8.upd",
-          "candidate": {
-            "version": "86.10-81100",
-            "package_model": 8,
-            "url": "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-8.upd",
-            "filename": "86.10-81100-1-8.upd",
-            "source": "saved-archive-observation",
-            "advertised_by": null,
-            "available": true,
-            "http_status": 200,
-            "bytes": 21290793,
-            "resolved_url": "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-8.upd",
-            "etag": null,
-            "last_modified": null,
-            "attempt_sequence": 37300
-          },
-          "sections": [
-            {
-              "index": 0,
-              "offset": 0,
-              "section_type": 1,
-              "name": "unknown",
-              "length": 28,
-              "payload_length": 12,
-              "flags": 0,
-              "encrypted": false,
-              "sha256": "2b4732420314d30b541f11cecbc407296ff0cd56b22c08973bcc36ce6c6a9cf1",
-              "payload_magic": "560000000a000000",
-              "recipient_id": null
-            },
-            {
-              "index": 1,
-              "offset": 28,
-              "section_type": 21,
-              "name": "capabilities",
-              "length": 144,
-              "payload_length": 128,
-              "flags": 0,
-              "encrypted": false,
-              "sha256": "14274137933edaf29f96fa76f40718ee7934d5fc123bc60b723d928bae5fada4",
-              "payload_magic": "323032315f31315f",
-              "recipient_id": null
-            },
-            {
-              "index": 2,
-              "offset": 172,
-              "section_type": 2,
-              "name": "unknown",
-              "length": 44,
-              "payload_length": 28,
-              "flags": 0,
-              "encrypted": false,
-              "sha256": "ef2da9a975f907eb41768e92f8dddfb7ae2dd2fc9b4dd9fd4af11d7de03c516d",
-              "payload_magic": "0100000008000000",
-              "recipient_id": null
-            },
-            {
-              "index": 3,
-              "offset": 216,
-              "section_type": 2,
-              "name": "unknown",
-              "length": 148,
-              "payload_length": 132,
-              "flags": 0,
-              "encrypted": false,
-              "sha256": "b4183ae7a503b6d41c6bf067c37c4808e2f25d3efba0a9fa1a75e746aca552d9",
-              "payload_magic": "fdffffff02000000",
-              "recipient_id": null
-            },
-            {
-              "index": 4,
-              "offset": 364,
-              "section_type": 2,
-              "name": "unknown",
-              "length": 44,
-              "payload_length": 28,
-              "flags": 0,
-              "encrypted": false,
-              "sha256": "1dfcb8ec3f72b5f7576057857d14a9d47f67d0c7a0ebf16cb7d06165dbd77cd6",
-              "payload_magic": "feffffff60000000",
-              "recipient_id": null
-            },
-            {
-              "index": 5,
-              "offset": 408,
-              "section_type": 22,
-              "name": "signature",
-              "length": 149527,
-              "payload_length": 149511,
-              "flags": 0,
-              "encrypted": false,
-              "sha256": "3b2e7146bb019dbfb9f5816924692b2d3a955c5af5996307148cff3dc2fdcac3",
-              "payload_magic": "621da74d0000016c",
-              "recipient_id": null
-            },
-            {
-              "index": 6,
-              "offset": 149935,
-              "section_type": 23,
-              "name": "application-archive",
-              "length": 14182416,
-              "payload_length": 14182400,
-              "flags": 0,
-              "encrypted": false,
-              "sha256": "d3775d8bbe5b9b98c38e245a78209c800968c5a02240fae7f8590516462b1e9a",
-              "payload_magic": "62696e2f00000000",
-              "recipient_id": null
-            },
-            {
-              "index": 7,
-              "offset": 14332351,
-              "section_type": 3,
-              "name": "preinstall",
-              "length": 1946,
-              "payload_length": 1930,
-              "flags": 4,
-              "encrypted": true,
-              "sha256": "28b73f4b31b505a65f8a48d310ca7cd066d6ff72388f4ceaaac49d9f64ca4f76",
-              "payload_magic": "886499ca0000013a",
-              "recipient_id": "346ce6e38225ca8177024fbebfaad7043344b3bd"
-            },
-            {
-              "index": 8,
-              "offset": 14334297,
-              "section_type": 6,
-              "name": "kernel",
-              "length": 1495786,
-              "payload_length": 1495770,
-              "flags": 4,
-              "encrypted": true,
-              "sha256": "11f57c761f62365a82ee71f00ca8979fb2345481220864cab229368a57973b84",
-              "payload_magic": "886499ca0000013a",
-              "recipient_id": "346ce6e38225ca8177024fbebfaad7043344b3bd"
-            },
-            {
-              "index": 9,
-              "offset": 15830083,
-              "section_type": 4,
-              "name": "rootfs",
-              "length": 5460330,
-              "payload_length": 5460314,
-              "flags": 4,
-              "encrypted": true,
-              "sha256": "7f8e0d962e3edb4f4e3d0ab26145e29ff09e6fd40e44735beeb36c53078275fd",
-              "payload_magic": "886499ca0000013a",
-              "recipient_id": "346ce6e38225ca8177024fbebfaad7043344b3bd"
-            },
-            {
-              "index": 10,
-              "offset": 21290413,
-              "section_type": 17,
-              "name": "application",
-              "length": 380,
-              "payload_length": 364,
-              "flags": 1,
-              "encrypted": false,
-              "sha256": "366614c312c43a7ac9f8c77f56daf9e6587875bbcf196a151afec369b10388fd",
-              "payload_magic": "621da74d0000016c",
-              "recipient_id": null
-            }
-          ],
-          "observation_revision": {
-            "version": "86.10-81100",
-            "package_model": 8,
-            "bytes": 21290793,
-            "http_status": 200
-          },
-          "release_tag": "firmware-86.10-81100",
-          "embedded_version": "86.10-81100"
-        }
+        "sha256": "a03d75cba8877c06ea6b8eb35d75416bdd2c3445b03987269eb86f8a3c076ace",
+        "package_id": "86.10-81100-1-8",
+        "status": "preserved"
       },
       "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-9.upd": {
-        "checked_at": "2026-12-17T12:41:08.222223+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:08.222223+00:00",
+        "checked_at": "2026-12-18T17:38:54.931404+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:54.931404+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 9,
@@ -154658,9 +154471,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-12.upd": {
-        "checked_at": "2026-12-17T12:41:08.574048+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:08.574048+00:00",
+        "checked_at": "2026-12-18T17:38:55.593601+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:55.593601+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 12,
@@ -154861,9 +154674,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-13.upd": {
-        "checked_at": "2026-12-17T12:41:08.824891+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:08.824891+00:00",
+        "checked_at": "2026-12-18T17:38:56.223244+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:56.223244+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 13,
@@ -155077,9 +154890,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-14.upd": {
-        "checked_at": "2026-12-17T12:41:09.104255+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:09.104255+00:00",
+        "checked_at": "2026-12-18T17:38:57.021474+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:57.021474+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 14,
@@ -155306,9 +155119,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-17.upd": {
-        "checked_at": "2026-12-17T12:41:09.549979+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:09.549979+00:00",
+        "checked_at": "2026-12-18T17:38:57.597640+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:57.597640+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 17,
@@ -155522,9 +155335,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-20.upd": {
-        "checked_at": "2026-12-17T12:41:09.807000+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:09.807000+00:00",
+        "checked_at": "2026-12-18T17:38:58.335596+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:58.335596+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 20,
@@ -155738,9 +155551,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/86.10-81100-v17.2.7-q1e6TdHTIb-RC-2-SP1/86.10-81100-1-22.upd": {
-        "checked_at": "2026-12-17T12:41:10.203493+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:10.203493+00:00",
+        "checked_at": "2026-12-18T17:38:59.115823+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:59.115823+00:00",
         "candidate": {
           "version": "86.10-81100",
           "package_model": 22,
@@ -155954,9 +155767,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-21.upd": {
-        "checked_at": "2026-12-17T12:41:10.473798+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:10.473798+00:00",
+        "checked_at": "2026-12-18T17:38:59.437082+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:59.437082+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 21,
@@ -156170,9 +155983,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-23.upd": {
-        "checked_at": "2026-12-17T12:41:10.805505+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:10.805505+00:00",
+        "checked_at": "2026-12-18T17:38:59.741570+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:38:59.741570+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 23,
@@ -156412,9 +156225,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-24.upd": {
-        "checked_at": "2026-12-17T12:41:11.188412+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:11.188412+00:00",
+        "checked_at": "2026-12-18T17:39:00.163735+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:00.163735+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 24,
@@ -156654,9 +156467,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-25.upd": {
-        "checked_at": "2026-12-17T12:41:11.446046+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:11.446046+00:00",
+        "checked_at": "2026-12-18T17:39:00.507533+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:00.507533+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 25,
@@ -156870,9 +156683,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-26.upd": {
-        "checked_at": "2026-12-17T12:41:11.819003+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:11.819003+00:00",
+        "checked_at": "2026-12-18T17:39:00.885108+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:00.885108+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 26,
@@ -157086,9 +156899,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-27.upd": {
-        "checked_at": "2026-12-17T12:41:12.074842+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:12.074842+00:00",
+        "checked_at": "2026-12-18T17:39:01.176679+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:01.176679+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 27,
@@ -157302,9 +157115,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-28.upd": {
-        "checked_at": "2026-12-17T12:41:12.328550+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:12.328550+00:00",
+        "checked_at": "2026-12-18T17:39:01.459894+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:01.459894+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 28,
@@ -157518,9 +157331,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-29.upd": {
-        "checked_at": "2026-12-17T12:41:12.577255+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:12.577255+00:00",
+        "checked_at": "2026-12-18T17:39:01.775953+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:01.775953+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 29,
@@ -157734,9 +157547,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-30.upd": {
-        "checked_at": "2026-12-17T12:41:12.863191+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:12.863191+00:00",
+        "checked_at": "2026-12-18T17:39:02.071976+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:02.071976+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 30,
@@ -157976,9 +157789,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-32.upd": {
-        "checked_at": "2026-12-17T12:41:13.131718+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:13.131718+00:00",
+        "checked_at": "2026-12-18T17:39:02.384872+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:02.384872+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 32,
@@ -158192,9 +158005,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-33.upd": {
-        "checked_at": "2026-12-17T12:41:13.392562+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:13.392562+00:00",
+        "checked_at": "2026-12-18T17:39:02.675410+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:02.675410+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 33,
@@ -158408,9 +158221,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-34.upd": {
-        "checked_at": "2026-12-17T12:41:13.762341+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:13.762341+00:00",
+        "checked_at": "2026-12-18T17:39:03.092805+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:03.092805+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 34,
@@ -158624,9 +158437,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-35.upd": {
-        "checked_at": "2026-12-17T12:41:14.023263+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:14.023263+00:00",
+        "checked_at": "2026-12-18T17:39:03.351726+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:03.351726+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 35,
@@ -158879,9 +158692,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-36.upd": {
-        "checked_at": "2026-12-17T12:41:14.361881+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:14.361881+00:00",
+        "checked_at": "2026-12-18T17:39:03.676843+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:03.676843+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 36,
@@ -159095,9 +158908,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-37.upd": {
-        "checked_at": "2026-12-17T12:41:14.636462+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:14.636462+00:00",
+        "checked_at": "2026-12-18T17:39:03.997497+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:03.997497+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 37,
@@ -159311,9 +159124,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-38.upd": {
-        "checked_at": "2026-12-17T12:41:14.901820+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:14.901820+00:00",
+        "checked_at": "2026-12-18T17:39:04.444185+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:04.444185+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 38,
@@ -159527,9 +159340,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-40.upd": {
-        "checked_at": "2026-12-17T12:41:15.152302+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:15.152302+00:00",
+        "checked_at": "2026-12-18T17:39:04.741131+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:04.741131+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 40,
@@ -159743,9 +159556,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-41.upd": {
-        "checked_at": "2026-12-17T12:41:15.481397+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:15.481397+00:00",
+        "checked_at": "2026-12-18T17:39:05.059132+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:05.059132+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 41,
@@ -159959,9 +159772,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-42.upd": {
-        "checked_at": "2026-12-17T12:41:15.729584+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:15.729584+00:00",
+        "checked_at": "2026-12-18T17:39:05.335272+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:05.335272+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 42,
@@ -160175,9 +159988,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-46.upd": {
-        "checked_at": "2026-12-17T12:41:16.013608+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:16.013608+00:00",
+        "checked_at": "2026-12-18T17:39:05.672004+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:05.672004+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 46,
@@ -160404,9 +160217,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-49.upd": {
-        "checked_at": "2026-12-17T12:41:16.320658+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:16.320658+00:00",
+        "checked_at": "2026-12-18T17:39:05.962117+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:05.962117+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 49,
@@ -160620,9 +160433,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-51.upd": {
-        "checked_at": "2026-12-17T12:41:16.577925+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:16.577925+00:00",
+        "checked_at": "2026-12-18T17:39:06.245488+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:06.245488+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 51,
@@ -160836,9 +160649,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/97.2-81220-v27.1-eX9W4Ux6xI-RC-3/97.2-81220-1-52.upd": {
-        "checked_at": "2026-12-17T12:41:16.920706+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:16.920706+00:00",
+        "checked_at": "2026-12-18T17:39:06.540905+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:06.540905+00:00",
         "candidate": {
           "version": "97.2-81220",
           "package_model": 52,
@@ -161065,9 +160878,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController40.dmg": {
-        "checked_at": "2026-12-17T12:41:17.995995+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:17.995995+00:00",
+        "checked_at": "2026-12-18T17:39:07.555215+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:07.555215+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -161136,9 +160949,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController41.dmg": {
-        "checked_at": "2026-12-17T12:41:18.816324+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:18.816324+00:00",
+        "checked_at": "2026-12-18T17:39:08.541032+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:08.541032+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -161207,9 +161020,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController42.dmg": {
-        "checked_at": "2026-12-17T12:41:19.650683+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:19.650683+00:00",
+        "checked_at": "2026-12-18T17:39:09.560599+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:09.560599+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -161278,9 +161091,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController43.dmg": {
-        "checked_at": "2026-12-17T12:41:20.563792+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:20.563792+00:00",
+        "checked_at": "2026-12-18T17:39:10.706107+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:10.706107+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -161349,9 +161162,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController50.dmg": {
-        "checked_at": "2026-12-17T12:41:21.745970+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:21.745970+00:00",
+        "checked_at": "2026-12-18T17:39:11.481372+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:11.481372+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -161420,9 +161233,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController51.dmg": {
-        "checked_at": "2026-12-17T12:41:22.844957+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:22.844957+00:00",
+        "checked_at": "2026-12-18T17:39:11.655275+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:11.655275+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -161491,9 +161304,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController40.exe": {
-        "checked_at": "2026-12-17T12:41:23.875792+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:23.875792+00:00",
+        "checked_at": "2026-12-18T17:39:11.842972+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:11.842972+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -161562,9 +161375,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController41.exe": {
-        "checked_at": "2026-12-17T12:41:25.067033+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:25.067033+00:00",
+        "checked_at": "2026-12-18T17:39:12.019592+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:12.019592+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -161633,9 +161446,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController42.exe": {
-        "checked_at": "2026-12-17T12:41:26.223712+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:26.223712+00:00",
+        "checked_at": "2026-12-18T17:39:12.557905+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:12.557905+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -161704,9 +161517,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController43.exe": {
-        "checked_at": "2026-12-17T12:41:27.226056+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:27.226056+00:00",
+        "checked_at": "2026-12-18T17:39:12.744578+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:12.744578+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -161775,9 +161588,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController50.exe": {
-        "checked_at": "2026-12-17T12:41:28.498773+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:28.498773+00:00",
+        "checked_at": "2026-12-18T17:39:12.930729+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:12.930729+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -161846,9 +161659,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController51.exe": {
-        "checked_at": "2026-12-17T12:41:29.327464+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:29.327464+00:00",
+        "checked_at": "2026-12-18T17:39:13.403267+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:13.403267+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -161917,9 +161730,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/57.22-68080-v11.15.6-NUPz7mPXln-SP-8/57.22-68080-1-4.dmg": {
-        "checked_at": "2026-12-17T12:41:29.833034+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:29.833034+00:00",
+        "checked_at": "2026-12-18T17:39:13.768204+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:13.768204+00:00",
         "candidate": {
           "version": "57.22-68080",
           "package_model": 4,
@@ -161990,9 +161803,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/57.22-65130-v11.15.3-2TxNp6BQia-SP-5/57.22-65130-1-3.exe": {
-        "checked_at": "2026-12-17T12:41:30.528384+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:30.528384+00:00",
+        "checked_at": "2026-12-18T17:39:14.251113+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:14.251113+00:00",
         "candidate": {
           "version": "57.22-65130",
           "package_model": 3,
@@ -162093,9 +161906,9 @@
         "status": "preserved"
       },
       "https://update.sonos.com/firmware/Prod/90.0-79210-v17.2.3-HBVQeC4A1l-RC-1/90.0-79210-1-3.exe": {
-        "checked_at": "2026-12-17T12:41:31.062915+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:31.062915+00:00",
+        "checked_at": "2026-12-18T17:39:14.579298+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:14.579298+00:00",
         "candidate": {
           "version": "90.0-79210",
           "package_model": 3,
@@ -162166,9 +161979,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/90.0-82050-v17.2.5-vHbjDs9q4X-RC-1/90.0-82050-1-3.exe": {
-        "checked_at": "2026-12-17T12:41:31.691942+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:31.691942+00:00",
+        "checked_at": "2026-12-18T17:39:14.900468+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:14.900468+00:00",
         "candidate": {
           "version": "90.0-82050",
           "package_model": 3,
@@ -162239,9 +162052,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController101.dmg": {
-        "checked_at": "2026-12-17T12:41:32.693009+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:32.693009+00:00",
+        "checked_at": "2026-12-18T17:39:15.395096+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:15.395096+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -162310,9 +162123,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController103.dmg": {
-        "checked_at": "2026-12-17T12:41:33.665860+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:33.665860+00:00",
+        "checked_at": "2026-12-18T17:39:15.772527+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:15.772527+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -162410,9 +162223,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController511.dmg": {
-        "checked_at": "2026-12-17T12:41:34.683478+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:34.683478+00:00",
+        "checked_at": "2026-12-18T17:39:15.958948+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:15.958948+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -162481,9 +162294,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController53.dmg": {
-        "checked_at": "2026-12-17T12:41:35.608610+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:35.608610+00:00",
+        "checked_at": "2026-12-18T17:39:16.462893+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:16.462893+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -162552,9 +162365,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController62.dmg": {
-        "checked_at": "2026-12-17T12:41:36.540681+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:36.540681+00:00",
+        "checked_at": "2026-12-18T17:39:16.646466+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:16.646466+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -162623,9 +162436,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController63.dmg": {
-        "checked_at": "2026-12-17T12:41:37.493560+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:37.493560+00:00",
+        "checked_at": "2026-12-18T17:39:16.833122+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:16.833122+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -162694,9 +162507,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController72.dmg": {
-        "checked_at": "2026-12-17T12:41:38.501908+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:38.501908+00:00",
+        "checked_at": "2026-12-18T17:39:17.009582+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:17.009582+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -162765,9 +162578,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController73.dmg": {
-        "checked_at": "2026-12-17T12:41:39.511120+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:39.511120+00:00",
+        "checked_at": "2026-12-18T17:39:17.515093+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:17.515093+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -162836,9 +162649,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/mac/mdcr/SonosDesktopController74.dmg": {
-        "checked_at": "2026-12-17T12:41:40.403473+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:40.403473+00:00",
+        "checked_at": "2026-12-18T17:39:17.705371+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:17.705371+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -162907,9 +162720,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController101.exe": {
-        "checked_at": "2026-12-17T12:41:41.840784+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:41.840784+00:00",
+        "checked_at": "2026-12-18T17:39:18.449786+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:18.449786+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -162978,9 +162791,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController103.exe": {
-        "checked_at": "2026-12-17T12:41:42.669788+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:42.669788+00:00",
+        "checked_at": "2026-12-18T17:39:19.442595+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:19.442595+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163049,9 +162862,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController361.exe": {
-        "checked_at": "2026-12-17T12:41:43.502470+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:43.502470+00:00",
+        "checked_at": "2026-12-18T17:39:20.424277+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:20.424277+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163120,9 +162933,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController37.exe": {
-        "checked_at": "2026-12-17T12:41:44.351252+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:44.351252+00:00",
+        "checked_at": "2026-12-18T17:39:21.614051+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:21.614051+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163191,9 +163004,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController38.exe": {
-        "checked_at": "2026-12-17T12:41:45.215382+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:45.215382+00:00",
+        "checked_at": "2026-12-18T17:39:22.751571+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:22.751571+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163262,9 +163075,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController511.exe": {
-        "checked_at": "2026-12-17T12:41:46.211271+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:46.211271+00:00",
+        "checked_at": "2026-12-18T17:39:23.915400+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:23.915400+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163333,9 +163146,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController52.exe": {
-        "checked_at": "2026-12-17T12:41:47.162941+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:47.162941+00:00",
+        "checked_at": "2026-12-18T17:39:24.877473+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:24.877473+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163404,9 +163217,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController53.exe": {
-        "checked_at": "2026-12-17T12:41:48.035264+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:48.035264+00:00",
+        "checked_at": "2026-12-18T17:39:25.875243+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:25.875243+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163475,9 +163288,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController54.exe": {
-        "checked_at": "2026-12-17T12:41:48.998007+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:48.998007+00:00",
+        "checked_at": "2026-12-18T17:39:26.960161+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:26.960161+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163546,9 +163359,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController60.exe": {
-        "checked_at": "2026-12-17T12:41:49.920353+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:49.920353+00:00",
+        "checked_at": "2026-12-18T17:39:27.923187+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:27.923187+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163617,9 +163430,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController62.exe": {
-        "checked_at": "2026-12-17T12:41:50.842084+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:50.842084+00:00",
+        "checked_at": "2026-12-18T17:39:28.880522+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:28.880522+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163688,9 +163501,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController63.exe": {
-        "checked_at": "2026-12-17T12:41:51.680753+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:51.680753+00:00",
+        "checked_at": "2026-12-18T17:39:29.968174+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:29.968174+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163759,9 +163572,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController72.exe": {
-        "checked_at": "2026-12-17T12:41:52.639091+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:52.639091+00:00",
+        "checked_at": "2026-12-18T17:39:30.971696+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:30.971696+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163830,9 +163643,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController73.exe": {
-        "checked_at": "2026-12-17T12:41:53.458281+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:53.458281+00:00",
+        "checked_at": "2026-12-18T17:39:31.986428+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:31.986428+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163901,9 +163714,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController74.exe": {
-        "checked_at": "2026-12-17T12:41:54.364657+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:54.364657+00:00",
+        "checked_at": "2026-12-18T17:39:32.966819+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:32.966819+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -163972,9 +163785,9 @@
         }
       },
       "https://update-firmware.sonos.com/software/pc/dcr/SonosDesktopController811.exe": {
-        "checked_at": "2026-12-17T12:41:55.253961+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:55.253961+00:00",
+        "checked_at": "2026-12-18T17:39:33.847274+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:33.847274+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": null,
@@ -164072,9 +163885,9 @@
         "status": "preserved"
       },
       "https://update.sonos.com/firmware/Prod/62.1-88070-v13.0.5-lqipsm-GA-1/62.1-88070-1-33.upd": {
-        "checked_at": "2026-12-17T12:41:55.512420+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:55.512420+00:00",
+        "checked_at": "2026-12-18T17:39:34.123492+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:34.123492+00:00",
         "candidate": {
           "version": "62.1-88070",
           "package_model": 33,
@@ -164262,9 +164075,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-3.exe": {
-        "checked_at": "2026-12-17T12:41:55.864232+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:55.864232+00:00",
+        "checked_at": "2026-12-18T17:39:34.424023+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:34.424023+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 3,
@@ -164335,9 +164148,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-4.dmg": {
-        "checked_at": "2026-12-17T12:41:56.125422+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:56.125422+00:00",
+        "checked_at": "2026-12-18T17:39:34.796500+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:34.796500+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 4,
@@ -164408,9 +164221,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-8.upd": {
-        "checked_at": "2026-12-17T12:41:56.367577+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:56.367577+00:00",
+        "checked_at": "2026-12-18T17:39:35.057693+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:35.057693+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 8,
@@ -164585,9 +164398,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-9.upd": {
-        "checked_at": "2026-12-17T12:41:56.616961+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:56.616961+00:00",
+        "checked_at": "2026-12-18T17:39:35.328900+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:35.328900+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 9,
@@ -164775,9 +164588,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-12.upd": {
-        "checked_at": "2026-12-17T12:41:56.853567+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:56.853567+00:00",
+        "checked_at": "2026-12-18T17:39:35.599613+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:35.599613+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 12,
@@ -164939,9 +164752,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-13.upd": {
-        "checked_at": "2026-12-17T12:41:57.090796+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:57.090796+00:00",
+        "checked_at": "2026-12-18T17:39:35.992849+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:35.992849+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 13,
@@ -165129,9 +164942,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-14.upd": {
-        "checked_at": "2026-12-17T12:41:57.352609+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:57.352609+00:00",
+        "checked_at": "2026-12-18T17:39:36.283158+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:36.283158+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 14,
@@ -165332,9 +165145,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-17.upd": {
-        "checked_at": "2026-12-17T12:41:57.601414+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:57.601414+00:00",
+        "checked_at": "2026-12-18T17:39:36.549377+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:36.549377+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 17,
@@ -165509,9 +165322,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-20.upd": {
-        "checked_at": "2026-12-17T12:41:57.964689+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:57.964689+00:00",
+        "checked_at": "2026-12-18T17:39:36.908643+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:36.908643+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 20,
@@ -165699,9 +165512,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-21.upd": {
-        "checked_at": "2026-12-17T12:41:58.328119+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:58.328119+00:00",
+        "checked_at": "2026-12-18T17:39:37.182001+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:37.182001+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 21,
@@ -165889,9 +165702,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-22.upd": {
-        "checked_at": "2026-12-17T12:41:58.662509+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:58.662509+00:00",
+        "checked_at": "2026-12-18T17:39:37.477265+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:37.477265+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 22,
@@ -166079,9 +165892,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-23.upd": {
-        "checked_at": "2026-12-17T12:41:59.213809+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:59.213809+00:00",
+        "checked_at": "2026-12-18T17:39:37.746966+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:37.746966+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 23,
@@ -166295,9 +166108,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-24.upd": {
-        "checked_at": "2026-12-17T12:41:59.497926+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:59.497926+00:00",
+        "checked_at": "2026-12-18T17:39:38.035908+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:38.035908+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 24,
@@ -166511,9 +166324,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-25.upd": {
-        "checked_at": "2026-12-17T12:41:59.745756+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:41:59.745756+00:00",
+        "checked_at": "2026-12-18T17:39:38.384657+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:38.384657+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 25,
@@ -166701,9 +166514,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-26.upd": {
-        "checked_at": "2026-12-17T12:42:00.146777+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:42:00.146777+00:00",
+        "checked_at": "2026-12-18T17:39:38.736070+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:38.736070+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 26,
@@ -166891,9 +166704,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-27.upd": {
-        "checked_at": "2026-12-17T12:42:00.445317+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:42:00.445317+00:00",
+        "checked_at": "2026-12-18T17:39:39.011803+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:39.011803+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 27,
@@ -167081,9 +166894,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-28.upd": {
-        "checked_at": "2026-12-17T12:42:00.755091+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:42:00.755091+00:00",
+        "checked_at": "2026-12-18T17:39:39.348439+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:39.348439+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 28,
@@ -167271,9 +167084,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-29.upd": {
-        "checked_at": "2026-12-17T12:42:01.055429+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:42:01.055429+00:00",
+        "checked_at": "2026-12-18T17:39:39.639579+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:39.639579+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 29,
@@ -167461,9 +167274,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-30.upd": {
-        "checked_at": "2026-12-17T12:42:01.335002+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:42:01.335002+00:00",
+        "checked_at": "2026-12-18T17:39:39.896811+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:39.896811+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 30,
@@ -167677,9 +167490,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-32.upd": {
-        "checked_at": "2026-12-17T12:42:01.613263+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:42:01.613263+00:00",
+        "checked_at": "2026-12-18T17:39:40.286733+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:40.286733+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 32,
@@ -167867,9 +167680,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-33.upd": {
-        "checked_at": "2026-12-17T12:42:01.986897+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:42:01.986897+00:00",
+        "checked_at": "2026-12-18T17:39:40.565590+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:40.565590+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 33,
@@ -168057,9 +167870,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-34.upd": {
-        "checked_at": "2026-12-17T12:42:02.303094+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:42:02.303094+00:00",
+        "checked_at": "2026-12-18T17:39:40.854219+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:40.854219+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 34,
@@ -168247,9 +168060,9 @@
         }
       },
       "https://update.sonos.com/firmware/Prod/63.2-90210-v13.1.4-jaffit-GA-1/63.2-90210-1-35.upd": {
-        "checked_at": "2026-12-17T12:42:02.560885+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-18T12:42:02.560885+00:00",
+        "checked_at": "2026-12-18T17:39:41.134290+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-19T17:39:41.134290+00:00",
         "candidate": {
           "version": "63.2-90210",
           "package_model": 35,
@@ -229448,9 +229261,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/fenway.upd": {
-        "checked_at": "2026-12-18T08:56:43.276521+00:00",
+        "checked_at": "2026-12-18T17:56:08.608393+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-18T14:56:43.276521+00:00",
+        "next_attempt_at": "2026-12-18T23:56:08.608393+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": 8,
@@ -229465,7 +229278,7 @@
           "resolved_url": "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/fenway.upd",
           "etag": null,
           "last_modified": null,
-          "attempt_sequence": 70166
+          "attempt_sequence": 74792
         },
         "revision": {
           "version": "unknown",
@@ -229478,9 +229291,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/fillmore.upd": {
-        "checked_at": "2026-12-18T08:56:45.289587+00:00",
+        "checked_at": "2026-12-18T17:56:10.118153+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-18T14:56:45.289587+00:00",
+        "next_attempt_at": "2026-12-18T23:56:10.118153+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": 12,
@@ -229495,7 +229308,7 @@
           "resolved_url": "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/fillmore.upd",
           "etag": null,
           "last_modified": null,
-          "attempt_sequence": 70167
+          "attempt_sequence": 74793
         },
         "revision": {
           "version": "unknown",
@@ -242382,9 +242195,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/connectx.upd": {
-        "checked_at": "2026-12-18T09:00:16.357303+00:00",
+        "checked_at": "2026-12-18T17:59:20.606450+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-18T15:00:16.357303+00:00",
+        "next_attempt_at": "2026-12-18T23:59:20.606450+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": 17,
@@ -242399,7 +242212,7 @@
           "resolved_url": "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/connectx.upd",
           "etag": null,
           "last_modified": null,
-          "attempt_sequence": 70611
+          "attempt_sequence": 75237
         },
         "revision": {
           "version": "unknown",
@@ -250388,6 +250201,6 @@
     "ReverseTelnet/sonos-firmware-archive": {}
   },
   "unpublished_captures": [],
-  "updated": "2026-12-18T12:15:31.076227+00:00",
+  "updated": "2026-12-18T19:47:00.783041+00:00",
   "last_job_kind": "source"
 }
