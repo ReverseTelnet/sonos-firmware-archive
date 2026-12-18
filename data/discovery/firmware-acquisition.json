@@ -229448,9 +229448,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/fenway.upd": {
-        "checked_at": "2026-12-17T12:58:24.010497+00:00",
+        "checked_at": "2026-12-18T01:52:29.645231+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-17T18:58:24.010497+00:00",
+        "next_attempt_at": "2026-12-18T07:52:29.645231+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": 8,
@@ -229465,7 +229465,7 @@
           "resolved_url": "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/fenway.upd",
           "etag": null,
           "last_modified": null,
-          "attempt_sequence": 62846
+          "attempt_sequence": 66178
         },
         "revision": {
           "version": "unknown",
@@ -229478,9 +229478,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/fillmore.upd": {
-        "checked_at": "2026-12-17T12:58:25.423578+00:00",
+        "checked_at": "2026-12-18T01:52:31.159536+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-17T18:58:25.423578+00:00",
+        "next_attempt_at": "2026-12-18T07:52:31.159536+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": 12,
@@ -229495,7 +229495,7 @@
           "resolved_url": "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/fillmore.upd",
           "etag": null,
           "last_modified": null,
-          "attempt_sequence": 62847
+          "attempt_sequence": 66179
         },
         "revision": {
           "version": "unknown",
@@ -242382,9 +242382,9 @@
         "status": "preserved"
       },
       "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/connectx.upd": {
-        "checked_at": "2026-12-17T13:01:33.117299+00:00",
+        "checked_at": "2026-12-18T01:56:00.205665+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-17T19:01:33.117299+00:00",
+        "next_attempt_at": "2026-12-18T07:56:00.205665+00:00",
         "candidate": {
           "version": "unknown",
           "package_model": 17,
@@ -242399,7 +242399,7 @@
           "resolved_url": "https://update-firmware.sonos.com/firmware/Prod/JFFS_Static_Link/connectx.upd",
           "etag": null,
           "last_modified": null,
-          "attempt_sequence": 63291
+          "attempt_sequence": 66623
         },
         "revision": {
           "version": "unknown",
@@ -250388,6 +250388,6 @@
     "ReverseTelnet/sonos-firmware-archive": {}
   },
   "unpublished_captures": [],
-  "updated": "2026-12-17T21:14:00.179586+00:00",
+  "updated": "2026-12-18T05:30:00.528441+00:00",
   "last_job_kind": "source"
 }
