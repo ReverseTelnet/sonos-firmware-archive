@@ -4,7 +4,7 @@
   "provider": "web",
   "status": "partial",
   "executed": true,
-  "started_at": "2026-12-18T01:30:49.689377+00:00",
+  "started_at": "2026-12-18T08:16:01.204273+00:00",
   "steps": [
     {
       "name": "archive_web_apps",
@@ -21,6 +21,6 @@
       "reason": "source reports incomplete work"
     }
   ],
-  "finished_at": "2026-12-18T01:31:05.514340+00:00",
-  "next_due": "2026-12-18T02:31:05.514340+00:00"
+  "finished_at": "2026-12-18T08:16:19.613396+00:00",
+  "next_due": "2026-12-18T09:16:19.613396+00:00"
 }
