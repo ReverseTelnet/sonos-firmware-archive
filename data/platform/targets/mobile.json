@@ -4,7 +4,7 @@
   "provider": "mobile",
   "status": "partial",
   "executed": true,
-  "started_at": "2026-12-19T00:30:48.601871+00:00",
+  "started_at": "2026-12-19T06:13:18.866677+00:00",
   "steps": [
     {
       "name": "discover_mobile_installers",
@@ -17,7 +17,7 @@
       "name": "archive_mobile_installers",
       "status": "partial",
       "exit_code": 0,
-      "output_tail": "hash-verified artifacts=111 signature-checked=111 attempted=7 new=0\n",
+      "output_tail": "hash-verified artifacts=111 signature-checked=111 attempted=1 new=0\n",
       "source_status": "partial"
     },
     {
@@ -39,6 +39,6 @@
       "reason": "source reports incomplete work"
     }
   ],
-  "finished_at": "2026-12-19T00:31:35.658181+00:00",
-  "next_due": "2026-12-19T01:31:35.658181+00:00"
+  "finished_at": "2026-12-19T06:13:50.543278+00:00",
+  "next_due": "2026-12-19T07:13:50.543278+00:00"
 }
