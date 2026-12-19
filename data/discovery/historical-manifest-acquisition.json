@@ -20141,9 +20141,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20260921"
         },
-        "checked_at": "2026-12-12T15:40:29.475963+00:00",
+        "checked_at": "2026-12-19T17:39:00.877489+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T15:40:29.475963+00:00"
+        "next_attempt_at": "2026-12-26T17:39:00.877489+00:00"
       },
       "b8e98a59c0643b0d6fac0189e713f201917ff464d215bf7ec62e3e2f3438aee4": {
         "status": "preserved",
@@ -20819,9 +20819,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20261025"
         },
-        "checked_at": "2026-12-12T15:40:33.792611+00:00",
+        "checked_at": "2026-12-19T17:39:01.435509+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T15:40:33.792611+00:00"
+        "next_attempt_at": "2026-12-26T17:39:01.435509+00:00"
       },
       "fdea198d21ada70bb7824f9e7c37723f5d1edae39ab8e26b19c8b65e2b3e1f94": {
         "status": "preserved",
@@ -21940,9 +21940,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20260910"
         },
-        "checked_at": "2026-12-12T15:40:41.422814+00:00",
+        "checked_at": "2026-12-19T17:39:01.916057+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T15:40:41.422814+00:00"
+        "next_attempt_at": "2026-12-26T17:39:01.916057+00:00"
       },
       "a8bd8bb08b764e590c7bbf52d439652ac790e6e75f4793a51d411575fae11d67": {
         "status": "preserved",
@@ -30224,9 +30224,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20260910"
         },
-        "checked_at": "2026-12-12T15:48:03.166220+00:00",
+        "checked_at": "2026-12-19T17:39:02.208581+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T15:48:03.166220+00:00"
+        "next_attempt_at": "2026-12-26T17:39:02.208581+00:00"
       }
     }
   },
