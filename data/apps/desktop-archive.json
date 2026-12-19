@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T06:23:22.499690+00:00",
+  "updated": "2026-12-19T12:29:11.625329+00:00",
   "discovery": "data/apps/desktop-history-index.json",
   "artifact_total": 526,
   "artifacts": [
@@ -86071,7 +86071,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/57.18-44230-v11.11-rdiahrpn-GA-1/57.18-44230-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/57.18-44230-v11.11-rdiahrpn-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/57.18-45134-v11.11.1-pkwqymkl-SP-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 49046390,
@@ -86106,7 +86106,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Prod/57.18-44230-v11.11-rdiahrpn-GA-1/57.18-44230-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/57.18-45134-v11.11.1-pkwqymkl-SP-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/57.18-44230-v11.11-rdiahrpn-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 49046390,
@@ -86141,7 +86141,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/57.19-46310-v11.12-rozcvdwa-GA-1/57.19-46310-1-4.dmg"
           ],
-          "advertised_by": "https://update-test.sonos.com/firmware/Prod/57.19-46310-v11.12-rozcvdwa-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/57.19-46310-v11.12-rozcvdwa-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 49054506,
@@ -87287,7 +87287,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/57.23-80060-v11.16.2-9tmT45qD4t-SP-1/57.23-80060-1-4.dmg"
           ],
-          "advertised_by": "https://update-firmware.sonos.com/firmware/Prod/57.23-80060-v11.16.2-9tmT45qD4t-SP-1/update_1787082718.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/57.23-80060-v11.16.2-9tmT45qD4t-SP-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 56051852,
@@ -87474,9 +87474,9 @@
         "release_asset": "57.23-83121-1-4--20244698b45bb8cd14d2cd5ade4aa322ec518e77c2da23abd256c3a2dd9f7f3e.dmg"
       },
       "https://update-software.sonos.com/software/40G2W5Dpkq/Sonos_57.23-83121.dmg": {
-        "checked_at": "2026-12-19T00:31:19.463697+00:00",
+        "checked_at": "2026-12-19T12:28:03.356193+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T06:31:19.463697+00:00",
+        "next_attempt_at": "2026-12-19T18:28:03.356193+00:00",
         "candidate": {
           "family": "s1",
           "platform": "macos",
@@ -87871,7 +87871,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/57.5-87010-v11.2.6-aocdfj-GA-1/57.5-87010-1-4.dmg"
           ],
-          "advertised_by": "https://update-test.sonos.com/firmware/Prod/57.5-87010-v11.2.6-aocdfj-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/57.5-87010-v11.2.6-aocdfj-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 47628321,
@@ -88679,7 +88679,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/57.5-87010-v11.2.6-aocdfj-GA-1/57.5-87010-1-3.exe"
           ],
-          "advertised_by": "https://update-test.sonos.com/firmware/Prod/57.5-87010-v11.2.6-aocdfj-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/57.5-87010-v11.2.6-aocdfj-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 38302000,
@@ -89233,7 +89233,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/57.18-44230-v11.11-rdiahrpn-GA-1/57.18-44230-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/57.18-44230-v11.11-rdiahrpn-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/57.18-45134-v11.11.1-pkwqymkl-SP-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 37948432,
@@ -89268,7 +89268,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Prod/57.18-44230-v11.11-rdiahrpn-GA-1/57.18-44230-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/57.18-45134-v11.11.1-pkwqymkl-SP-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/57.18-44230-v11.11-rdiahrpn-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 37948432,
@@ -89303,7 +89303,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/57.19-46310-v11.12-rozcvdwa-GA-1/57.19-46310-1-3.exe"
           ],
-          "advertised_by": "https://update-test.sonos.com/firmware/Prod/57.19-46310-v11.12-rozcvdwa-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/57.19-46310-v11.12-rozcvdwa-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 37947368,
@@ -89804,7 +89804,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/57.22-59130-v11.15-72ynP0v9lu-GA-2/57.22-59130-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/57.22-65130-v11.15.3-2TxNp6BQia-SP-5/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/57.22-63071-v11.15.3-pkAzZSYXYB-SP-4/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 37953416,
@@ -90442,9 +90442,9 @@
         "release_asset": "57.23-83121-1-3--907f218e537dd18dd89e76cad10caf48af46a93c1fce749f38d6e9a490bc4a60.exe"
       },
       "https://update-software.sonos.com/software/40G2W5Dpkq/Sonos_57.23-83121.exe": {
-        "checked_at": "2026-12-19T00:31:20.318070+00:00",
+        "checked_at": "2026-12-19T12:28:04.533245+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T06:31:20.318070+00:00",
+        "next_attempt_at": "2026-12-19T18:28:04.533245+00:00",
         "candidate": {
           "family": "s1",
           "platform": "windows",
@@ -90479,9 +90479,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "package-metadata:854ea5eea32343eaaf1fafdba6324b4658a002a1a5a9d529f40c38cf638e9b57": {
-        "checked_at": "2026-12-19T00:31:20.596143+00:00",
+        "checked_at": "2026-12-19T12:28:05.043212+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T06:31:20.596143+00:00",
+        "next_attempt_at": "2026-12-19T18:28:05.043212+00:00",
         "candidate": {
           "family": "s1",
           "platform": "windows",
@@ -90572,7 +90572,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/57.23-74170-v11.16.1-DILU1Q33hC-GA-1/57.23-74170-1-3.exe"
           ],
-          "advertised_by": "https://update-firmware.sonos.com/firmware/Prod/57.23-80060-v11.16.2-9tmT45qD4t-SP-1/update_1787082718.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/57.23-80060-v11.16.2-9tmT45qD4t-SP-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 37946736,
@@ -92873,9 +92873,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "https://update-software.sonos.com/software/vHbjDs9q4X/Sonos_90.0-82050.dmg": {
-        "checked_at": "2026-12-19T00:31:16.193927+00:00",
+        "checked_at": "2026-12-19T12:28:00.682915+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T06:31:16.193927+00:00",
+        "next_attempt_at": "2026-12-19T18:28:00.682915+00:00",
         "candidate": {
           "family": "s2",
           "platform": "macos",
@@ -92911,9 +92911,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "package-metadata:0551a46a3a19ec52e79d166cf19ae4d9d990b442241e727e73972251a320afa7": {
-        "checked_at": "2026-12-19T00:31:21.290977+00:00",
+        "checked_at": "2026-12-19T12:28:05.913802+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T06:31:21.290977+00:00",
+        "next_attempt_at": "2026-12-19T18:28:05.913802+00:00",
         "candidate": {
           "family": "s2",
           "platform": "macos",
@@ -97297,9 +97297,9 @@
         }
       },
       "https://update-software.sonos.com/software/rT0797IawE/Sonos_90.0-77070.exe": {
-        "checked_at": "2026-12-19T00:31:17.290326+00:00",
+        "checked_at": "2026-12-19T12:28:02.037466+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T06:31:17.290326+00:00",
+        "next_attempt_at": "2026-12-19T18:28:02.037466+00:00",
         "candidate": {
           "family": "s2",
           "platform": "windows",
@@ -97335,9 +97335,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "package-metadata:d2dded2d7775ea94bf763921eb11d92535f2a9816b948bac7d87ec22242586dc": {
-        "checked_at": "2026-12-19T00:31:21.949785+00:00",
+        "checked_at": "2026-12-19T12:28:06.606433+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T06:31:21.949785+00:00",
+        "next_attempt_at": "2026-12-19T18:28:06.606433+00:00",
         "candidate": {
           "family": "s2",
           "platform": "windows",
@@ -97847,7 +97847,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/28.1-86141-v5.3.2-twphva-LR-1/28.1-86141-1-4.dmg"
           ],
-          "advertised_by": "https://update-stage.sonos.com/firmware/Prod/57.3-79200-v11.2.2-vjulqe-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Dev/86.8-78270-v17.2.6-HlGdHczqmy-RC-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 14570415,
@@ -98202,7 +98202,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/47.2-59120-v9.3-fctsul-LR-1/47.2-59120-1-4.dmg"
           ],
-          "advertised_by": "https://update-stage.sonos.com/firmware/Prod/57.3-79200-v11.2.2-vjulqe-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Dev/86.8-78270-v17.2.6-HlGdHczqmy-RC-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 33984908,
@@ -98489,7 +98489,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/62.1-86220-v13.0-mtbvge-GA-1/62.1-86220-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/62.1-87200-v13.0.2-vqwxip-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/62.1-88070-v13.0.5-lqipsm-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 57041732,
@@ -98524,7 +98524,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Prod/62.1-86220-v13.0-mtbvge-GA-1/62.1-86220-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/62.1-87200-v13.0.2-vqwxip-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/62.1-86220-v13.0-mtbvge-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 57041732,
@@ -98629,7 +98629,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/64.3-19080-v13.2-udvsve-GA-1/64.3-19080-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/64.3-19080-v13.2-udvsve-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/64.3-21150-v13.2.3-hkzgqn-LR-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 58704871,
@@ -98664,7 +98664,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Prod/64.3-19080-v13.2-udvsve-GA-1/64.3-19080-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/64.3-21150-v13.2.3-hkzgqn-LR-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/64.3-19080-v13.2-udvsve-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 58704871,
@@ -98769,7 +98769,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/66.4-23090-v13.4-xgqmdq-GA-1/66.4-23090-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/66.4-23130-v13.4-ezhbor-GA-2/update.upm",
+          "advertised_by": "https://update-firmware.sonos.com/firmware/Prod/66.4-23130-v13.4-ezhbor-GA-2/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 62564020,
@@ -98804,7 +98804,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Prod/66.4-23090-v13.4-xgqmdq-GA-1/66.4-23090-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/66.4-23130-v13.4-ezhbor-GA-2/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/66.4-23090-v13.4-xgqmdq-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 62564020,
@@ -98909,7 +98909,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-4.dmg"
           ],
-          "advertised_by": "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 63265508,
@@ -99119,7 +99119,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/73.0-42060-v15.5-eqsrsbpq-GA-1/73.0-42060-1-4.dmg"
           ],
-          "advertised_by": "https://update-test.sonos.com/firmware/Prod/73.0-42060-v15.5-eqsrsbpq-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/73.0-42060-v15.5-eqsrsbpq-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 62691502,
@@ -100134,7 +100134,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Dev/85.0-64200-v17.0-2dVdiIkMSm-RC-1/85.0-64200-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Dev/85.0-64200-v17.0-2dVdiIkMSm-RC-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/85.0-64200-v17.0-6aE5Z4LEEK-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 63014291,
@@ -100169,7 +100169,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Dev/85.0-64200-v17.0-2dVdiIkMSm-RC-1/85.0-64200-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/85.0-64200-v17.0-6aE5Z4LEEK-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Dev/85.0-64200-v17.0-2dVdiIkMSm-RC-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 63014291,
@@ -100204,7 +100204,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/90.0-67171-v17.2-ZethjbGivZ-GA-1/90.0-67171-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-67171-v17.2-ZethjbGivZ-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/91.0-69300-v17.4-cCClQUh55Z-RC-2/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 63021038,
@@ -100411,7 +100411,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/90.0-75190-v17.2.3-lDpGfsxQdy-RC-5/90.0-75190-1-4.dmg"
           ],
-          "advertised_by": "https://update-test.sonos.com/releases/alpha/c6f38e9f884349afba786f630ead94ca/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-75190-v17.2.3-lDpGfsxQdy-RC-5/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 63194611,
@@ -100481,7 +100481,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/90.0-77070-v17.2.3-rT0797IawE-RC-6/90.0-77070-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Dev/96.0-78270-v18.6-xhPUjlijVZ-RC-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/2026-Sonos-16-oTC1hrxrvi-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 63196467,
@@ -100516,7 +100516,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Prod/90.0-77070-v17.2.3-rT0797IawE-RC-6/90.0-77070-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/2026-Sonos-14-WyD18XznPL-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-77070-v17.2.3-rT0797IawE-RC-6/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 63196467,
@@ -100721,7 +100721,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Prod/90.0-81181-v17.2.4-7GphjB3HVD-RC-1/90.0-81181-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-82050-v17.2.5-vHbjDs9q4X-RC-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-81181-v17.2.4-7GphjB3HVD-RC-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 71830690,
@@ -100757,7 +100757,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/90.0-82050-v17.2.5-vHbjDs9q4X-RC-1/90.0-82050-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/releases/ga1/364081f68d074ebdae86729c21a9efe4/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/2026-Sonos-22-vd4jBpORK9-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 71829492,
@@ -101191,7 +101191,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/62.1-86220-v13.0-mtbvge-GA-1/62.1-86220-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/62.1-87200-v13.0.2-vqwxip-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/62.1-88070-v13.0.5-lqipsm-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 47252112,
@@ -101226,7 +101226,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Prod/62.1-86220-v13.0-mtbvge-GA-1/62.1-86220-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/62.1-87200-v13.0.2-vqwxip-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/62.1-86220-v13.0-mtbvge-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 47252112,
@@ -101331,7 +101331,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/64.3-19080-v13.2-qelzft-LR-1/64.3-19080-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/65.1-21040-v13.3-maswnk-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/64.3-21150-v13.2.3-hkzgqn-LR-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 48117944,
@@ -101366,7 +101366,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Prod/64.3-19080-v13.2-qelzft-LR-1/64.3-19080-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/64.3-21150-v13.2.3-hkzgqn-LR-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/64.3-19080-v13.2-udvsve-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 48117944,
@@ -101402,7 +101402,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/64.3-21150-v13.2.3-hkzgqn-LR-1/64.3-21150-1-3.exe"
           ],
-          "advertised_by": "https://update-test.sonos.com/releases/alpha/c6f38e9f884349afba786f630ead94ca/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Dev/86.8-78270-v17.2.6-HlGdHczqmy-RC-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 48124216,
@@ -101619,7 +101619,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/66.4-23090-v13.4-xgqmdq-GA-1/66.4-23090-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/66.4-23130-v13.4-ezhbor-GA-2/update.upm",
+          "advertised_by": "https://update-firmware.sonos.com/firmware/Prod/66.4-23130-v13.4-ezhbor-GA-2/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 52540744,
@@ -101654,7 +101654,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Prod/66.4-23090-v13.4-xgqmdq-GA-1/66.4-23090-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/66.4-23130-v13.4-ezhbor-GA-2/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/66.4-23090-v13.4-xgqmdq-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 52540744,
@@ -101759,7 +101759,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/70.1-34112-1-3.exe"
           ],
-          "advertised_by": "https://update-firmware.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/70.1-34112-v14.18-imaqiycw-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 56580528,
@@ -101969,7 +101969,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/73.0-42060-v15.5-eqsrsbpq-GA-1/73.0-42060-1-3.exe"
           ],
-          "advertised_by": "https://update-test.sonos.com/firmware/Prod/73.0-42060-v15.5-eqsrsbpq-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/73.0-42060-v15.5-eqsrsbpq-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 57191792,
@@ -102984,7 +102984,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Dev/85.0-64200-v17.0-2dVdiIkMSm-RC-1/85.0-64200-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Dev/85.0-64200-v17.0-2dVdiIkMSm-RC-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/85.0-64200-v17.0-6aE5Z4LEEK-GA-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 57513168,
@@ -103019,7 +103019,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Dev/85.0-64200-v17.0-2dVdiIkMSm-RC-1/85.0-64200-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/85.0-64200-v17.0-6aE5Z4LEEK-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Dev/85.0-64200-v17.0-2dVdiIkMSm-RC-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 57513168,
@@ -103160,7 +103160,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/90.0-67300-v17.2.1-Lp7WoQPkxr-RC-1/90.0-67300-1-3.exe"
           ],
-          "advertised_by": "https://update-test.sonos.com/releases/alpha/c6f38e9f884349afba786f630ead94ca/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Dev/86.8-78270-v17.2.6-HlGdHczqmy-RC-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 57509160,
@@ -103342,7 +103342,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Prod/90.0-68190-v17.2.2-y0RcLefNNu-RC-1/90.0-68190-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-82050-v17.2.5-vHbjDs9q4X-RC-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-79210-v17.2.3-HBVQeC4A1l-RC-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 57528736,
@@ -103447,7 +103447,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/90.0-77070-v17.2.3-rT0797IawE-RC-6/90.0-77070-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/releases/ga1/364081f68d074ebdae86729c21a9efe4/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Dev/86.8-78270-v17.2.6-HlGdHczqmy-RC-1/update.upm",
           "current": false,
           "http_status": 200,
           "content_length": 57599144,
@@ -105141,7 +105141,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/34.16-37101-v7.1-nzhemz-LR-1/34.16-37101-1-4.dmg"
           ],
-          "advertised_by": "https://update-stage.sonos.com/firmware/Prod/57.3-79200-v11.2.2-vjulqe-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Dev/86.8-78270-v17.2.6-HlGdHczqmy-RC-1/update.upm",
           "current": false,
           "http_status": 404,
           "content_length": null,
@@ -105446,7 +105446,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/38.9-46251-v8.1.1-mvckho-LR-1/38.9-46251-1-4.dmg"
           ],
-          "advertised_by": "https://update-stage.sonos.com/firmware/Prod/57.3-79200-v11.2.2-vjulqe-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Dev/86.8-78270-v17.2.6-HlGdHczqmy-RC-1/update.upm",
           "current": false,
           "http_status": 404,
           "content_length": null,
@@ -106082,7 +106082,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Dev/90.0-65110-v17.2-whwYLjEZmn-Alpha-4/90.0-65110-1-4.dmg"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-75190-v17.2.3-lDpGfsxQdy-RC-5/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-68190-v17.2.2-y0RcLefNNu-RC-1/update.upm",
           "current": false,
           "http_status": 404,
           "content_length": null,
@@ -106568,7 +106568,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Prod/34.16-37101-v7.1-nzhemz-LR-1/34.16-37101-1-3.exe"
           ],
-          "advertised_by": "https://update-stage.sonos.com/firmware/Prod/57.3-79200-v11.2.2-vjulqe-GA-1/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Dev/86.8-78270-v17.2.6-HlGdHczqmy-RC-1/update.upm",
           "current": false,
           "http_status": 404,
           "content_length": null,
@@ -107474,7 +107474,7 @@
           "advertised_urls": [
             "https://update-firmware.sonos.com/firmware/Dev/90.0-65110-v17.2-whwYLjEZmn-Alpha-4/90.0-65110-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-75190-v17.2.3-lDpGfsxQdy-RC-5/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-68190-v17.2.2-y0RcLefNNu-RC-1/update.upm",
           "current": false,
           "http_status": 404,
           "content_length": null,
@@ -107535,7 +107535,7 @@
           "advertised_urls": [
             "https://update.sonos.com/firmware/Dev/90.0-65110-v17.2-whwYLjEZmn-Alpha-4/90.0-65110-1-3.exe"
           ],
-          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-77070-v17.2.3-rT0797IawE-RC-6/update.upm",
+          "advertised_by": "https://update.sonos.com/firmware/Prod/90.0-75190-v17.2.3-lDpGfsxQdy-RC-5/update.upm",
           "current": false,
           "http_status": 404,
           "content_length": null,
@@ -112121,5 +112121,5 @@
   "unpublished_captures": [],
   "last_job_kind": "source",
   "not_found_total": 123,
-  "discovery_error_total": 145
+  "discovery_error_total": 146
 }
