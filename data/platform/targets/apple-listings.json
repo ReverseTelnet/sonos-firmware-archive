@@ -4,7 +4,7 @@
   "provider": "apple-listings",
   "status": "ok",
   "executed": true,
-  "started_at": "2026-12-19T12:27:01.978424+00:00",
+  "started_at": "2026-12-19T21:19:06.356766+00:00",
   "steps": [
     {
       "name": "check_new_apple_apps",
@@ -22,6 +22,6 @@
   ],
   "errors": [],
   "pending": [],
-  "finished_at": "2026-12-19T12:27:02.477392+00:00",
-  "next_due": "2026-12-19T18:27:02.477392+00:00"
+  "finished_at": "2026-12-19T21:19:06.698559+00:00",
+  "next_due": "2026-12-20T03:19:06.698559+00:00"
 }
