@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "source_manifests": [
     {
       "version": "80.1-56190",
@@ -4277,7 +4277,7 @@
       "sha256": "e7ffac98d4e2757bab25c3643d99469f1b0314676fbf8bceaa6eea4dfd7f0dff",
       "bytes": 6362,
       "source_url": "https://update.sonos.com/firmware/Prod/57.23-83121-v11.16.2-40G2W5Dpkq-GA-1/update.upm",
-      "advertised_by": "https://update.sonos.com/firmware/swgen/1/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=41&cmin=0&cbld=48092&subm=100&rev=1&reg=2",
+      "advertised_by": "https://update.sonos.com/firmware/swgen/1/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=25&cmin=0&cbld=34",
       "publications": {
         "BookCatKid/sonos-firmware-archive": {
           "status": "verified",
@@ -4330,7 +4330,7 @@
       "sha256": "014e44af9216545561c2be346cf988b5c885d1b460e48f3ee0094882c19d73b5",
       "bytes": 5829,
       "source_url": "https://update-stage.sonos.com/firmware/Prod/57.3-79200-v11.2.2-vjulqe-GA-1/update.upm",
-      "advertised_by": "https://update-stage.sonos.com/firmware/swgen/1/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=4&cmin=1&cbld=1&subm=1420&rev=1&reg=2",
+      "advertised_by": "https://update-stage.sonos.com/firmware/swgen/1/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=4&cmin=1&cbld=1&subm=175&rev=1&reg=2",
       "publications": {
         "BookCatKid/sonos-firmware-archive": {
           "status": "verified",
@@ -4383,7 +4383,7 @@
       "sha256": "9cb9145e9e276706d2ba0cde06548b2dfbf8e433d9eb551982b66dd06fc58888",
       "bytes": 5654,
       "source_url": "https://update-stage.sonos.com/firmware/QAtest/70.1-12345-v12.0-SWGen1-FakeRelease1/update.upm",
-      "advertised_by": "https://update-stage.sonos.com/firmware/swgen/2/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=4&cmin=1&cbld=1&subm=1420&rev=1&reg=2",
+      "advertised_by": "https://update-stage.sonos.com/firmware/swgen/2/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=4&cmin=774&cbld=1&subm=100&rev=1&reg=2",
       "publications": {
         "BookCatKid/sonos-firmware-archive": {
           "status": "verified",
@@ -4436,7 +4436,7 @@
       "sha256": "2524e17d818e3764a7e2c7c4bf7c7202a6e87e962b3167626713ba8aab69efce",
       "bytes": 14366,
       "source_url": "https://update-test.sonos.com/releases/alpha/c6f38e9f884349afba786f630ead94ca/update.upm",
-      "advertised_by": "https://update-test.sonos.com/firmware/swgen/2/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=4&cmin=1&cbld=2085&subm=100&rev=1&reg=2",
+      "advertised_by": "https://update-test.sonos.com/firmware/swgen/2/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=4&cmin=1&cbld=1&subm=1769&rev=1&reg=2",
       "publications": {
         "BookCatKid/sonos-firmware-archive": {
           "status": "verified",
@@ -9223,7 +9223,7 @@
       "sha256": "5697de63074999fdc8c0b70208f1b6fa75d117e2fd7cdef705860731eafe818a",
       "bytes": 14217,
       "source_url": "https://update.sonos.com/releases/ga1/364081f68d074ebdae86729c21a9efe4/update.upm",
-      "advertised_by": "https://update.sonos.com/firmware/swgen/2/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=98&cmin=1&cbld=83231&subm=100&rev=1&reg=2",
+      "advertised_by": "https://update.sonos.com/firmware/swgen/2/latest/update.upm?sonosid=Anonymous&householdid=nohhid&cmaj=81&cmin=0&cbld=52",
       "publications": {
         "BookCatKid/sonos-firmware-archive": {
           "status": "verified",
@@ -252527,6 +252527,1443 @@
         "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-18/page-3ff16f9706ae06da44e2e760fff338aa30d06fdb3906d072b1344f2a3d2536c8-67526cf621783670a5c586a5e401a9e5b67250ac20a0559f8bb041fe0fbc7249.html",
         "sha256": "3ff16f9706ae06da44e2e760fff338aa30d06fdb3906d072b1344f2a3d2536c8",
         "bytes": 121589
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "45d98a30177987e052dabe5fd70c38a50545efdd6e39fd20d84646ee892f09fd",
+      "bytes": 13478,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/9059-053d20b04d63d006.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 0,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-45d98a30177987e052dabe5fd70c38a50545efdd6e39fd20d84646ee892f09fd-45e3c2529d164ec47d68fdf08758c51ebe381bcbefbb257344704f19ee26e458.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-45d98a30177987e052dabe5fd70c38a50545efdd6e39fd20d84646ee892f09fd-45e3c2529d164ec47d68fdf08758c51ebe381bcbefbb257344704f19ee26e458.js",
+          "sha256": "45d98a30177987e052dabe5fd70c38a50545efdd6e39fd20d84646ee892f09fd",
+          "bytes": 13478
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-45d98a30177987e052dabe5fd70c38a50545efdd6e39fd20d84646ee892f09fd-45e3c2529d164ec47d68fdf08758c51ebe381bcbefbb257344704f19ee26e458.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-45d98a30177987e052dabe5fd70c38a50545efdd6e39fd20d84646ee892f09fd-45e3c2529d164ec47d68fdf08758c51ebe381bcbefbb257344704f19ee26e458.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-45d98a30177987e052dabe5fd70c38a50545efdd6e39fd20d84646ee892f09fd-45e3c2529d164ec47d68fdf08758c51ebe381bcbefbb257344704f19ee26e458.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-45d98a30177987e052dabe5fd70c38a50545efdd6e39fd20d84646ee892f09fd-45e3c2529d164ec47d68fdf08758c51ebe381bcbefbb257344704f19ee26e458.js",
+        "sha256": "45d98a30177987e052dabe5fd70c38a50545efdd6e39fd20d84646ee892f09fd",
+        "bytes": 13478
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "5e4e73398ab925cf3a109a044f70a05687ce587b4fdd7b58375df59706a4a63d",
+      "bytes": 12615,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/9375-d086e9fc94b23e6f.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 0,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-5e4e73398ab925cf3a109a044f70a05687ce587b4fdd7b58375df59706a4a63d-ae3a640f6713e0e26e0cc7af7dc7880141e18bdfada5814ede1422910aa09da0.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-5e4e73398ab925cf3a109a044f70a05687ce587b4fdd7b58375df59706a4a63d-ae3a640f6713e0e26e0cc7af7dc7880141e18bdfada5814ede1422910aa09da0.js",
+          "sha256": "5e4e73398ab925cf3a109a044f70a05687ce587b4fdd7b58375df59706a4a63d",
+          "bytes": 12615
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-5e4e73398ab925cf3a109a044f70a05687ce587b4fdd7b58375df59706a4a63d-ae3a640f6713e0e26e0cc7af7dc7880141e18bdfada5814ede1422910aa09da0.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-5e4e73398ab925cf3a109a044f70a05687ce587b4fdd7b58375df59706a4a63d-ae3a640f6713e0e26e0cc7af7dc7880141e18bdfada5814ede1422910aa09da0.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-5e4e73398ab925cf3a109a044f70a05687ce587b4fdd7b58375df59706a4a63d-ae3a640f6713e0e26e0cc7af7dc7880141e18bdfada5814ede1422910aa09da0.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-5e4e73398ab925cf3a109a044f70a05687ce587b4fdd7b58375df59706a4a63d-ae3a640f6713e0e26e0cc7af7dc7880141e18bdfada5814ede1422910aa09da0.js",
+        "sha256": "5e4e73398ab925cf3a109a044f70a05687ce587b4fdd7b58375df59706a4a63d",
+        "bytes": 12615
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "0c69d1e9108262f0446eb093600b705ce30302608ddebc08c8b6a234239fb069",
+      "bytes": 658,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/articles/[articleSlug]-af258904463210dc.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-0c69d1e9108262f0446eb093600b705ce30302608ddebc08c8b6a234239fb069-886e4b8176f4c39922ff1e2e65487ea04a6c9cd9dec5d278d7953bcd3129d5d0.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-0c69d1e9108262f0446eb093600b705ce30302608ddebc08c8b6a234239fb069-886e4b8176f4c39922ff1e2e65487ea04a6c9cd9dec5d278d7953bcd3129d5d0.js",
+          "sha256": "0c69d1e9108262f0446eb093600b705ce30302608ddebc08c8b6a234239fb069",
+          "bytes": 658
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-0c69d1e9108262f0446eb093600b705ce30302608ddebc08c8b6a234239fb069-886e4b8176f4c39922ff1e2e65487ea04a6c9cd9dec5d278d7953bcd3129d5d0.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-0c69d1e9108262f0446eb093600b705ce30302608ddebc08c8b6a234239fb069-886e4b8176f4c39922ff1e2e65487ea04a6c9cd9dec5d278d7953bcd3129d5d0.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-0c69d1e9108262f0446eb093600b705ce30302608ddebc08c8b6a234239fb069-886e4b8176f4c39922ff1e2e65487ea04a6c9cd9dec5d278d7953bcd3129d5d0.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-0c69d1e9108262f0446eb093600b705ce30302608ddebc08c8b6a234239fb069-886e4b8176f4c39922ff1e2e65487ea04a6c9cd9dec5d278d7953bcd3129d5d0.js",
+        "sha256": "0c69d1e9108262f0446eb093600b705ce30302608ddebc08c8b6a234239fb069",
+        "bytes": 658
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "63a1f0ffda072d9cb67b469e1c0ac0d3b1b0083426e376b312d53309c43ad490",
+      "bytes": 2865,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/collections/[collectionSlug]-e9f56aa908328343.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-63a1f0ffda072d9cb67b469e1c0ac0d3b1b0083426e376b312d53309c43ad490-c91b821c91f57cd3a59065221496e7e93fa0a0ced45766b094ccfbb1d8a5a4f0.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-63a1f0ffda072d9cb67b469e1c0ac0d3b1b0083426e376b312d53309c43ad490-c91b821c91f57cd3a59065221496e7e93fa0a0ced45766b094ccfbb1d8a5a4f0.js",
+          "sha256": "63a1f0ffda072d9cb67b469e1c0ac0d3b1b0083426e376b312d53309c43ad490",
+          "bytes": 2865
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-63a1f0ffda072d9cb67b469e1c0ac0d3b1b0083426e376b312d53309c43ad490-c91b821c91f57cd3a59065221496e7e93fa0a0ced45766b094ccfbb1d8a5a4f0.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-63a1f0ffda072d9cb67b469e1c0ac0d3b1b0083426e376b312d53309c43ad490-c91b821c91f57cd3a59065221496e7e93fa0a0ced45766b094ccfbb1d8a5a4f0.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-63a1f0ffda072d9cb67b469e1c0ac0d3b1b0083426e376b312d53309c43ad490-c91b821c91f57cd3a59065221496e7e93fa0a0ced45766b094ccfbb1d8a5a4f0.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-63a1f0ffda072d9cb67b469e1c0ac0d3b1b0083426e376b312d53309c43ad490-c91b821c91f57cd3a59065221496e7e93fa0a0ced45766b094ccfbb1d8a5a4f0.js",
+        "sha256": "63a1f0ffda072d9cb67b469e1c0ac0d3b1b0083426e376b312d53309c43ad490",
+        "bytes": 2865
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "3f4c5a757914081c83c601f8aa4b577ad3bf9817a1d460604c893bff2dc6eb4a",
+      "bytes": 8464,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/landing-b5a0534b31d6d5e9.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 3,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-3f4c5a757914081c83c601f8aa4b577ad3bf9817a1d460604c893bff2dc6eb4a-10f421e9d72858f3f0d5a534b1d2e8d50214fd05a3b16c2a810d365dd64eb3a3.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-3f4c5a757914081c83c601f8aa4b577ad3bf9817a1d460604c893bff2dc6eb4a-10f421e9d72858f3f0d5a534b1d2e8d50214fd05a3b16c2a810d365dd64eb3a3.js",
+          "sha256": "3f4c5a757914081c83c601f8aa4b577ad3bf9817a1d460604c893bff2dc6eb4a",
+          "bytes": 8464
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-3f4c5a757914081c83c601f8aa4b577ad3bf9817a1d460604c893bff2dc6eb4a-10f421e9d72858f3f0d5a534b1d2e8d50214fd05a3b16c2a810d365dd64eb3a3.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-3f4c5a757914081c83c601f8aa4b577ad3bf9817a1d460604c893bff2dc6eb4a-10f421e9d72858f3f0d5a534b1d2e8d50214fd05a3b16c2a810d365dd64eb3a3.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-3f4c5a757914081c83c601f8aa4b577ad3bf9817a1d460604c893bff2dc6eb4a-10f421e9d72858f3f0d5a534b1d2e8d50214fd05a3b16c2a810d365dd64eb3a3.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-3f4c5a757914081c83c601f8aa4b577ad3bf9817a1d460604c893bff2dc6eb4a-10f421e9d72858f3f0d5a534b1d2e8d50214fd05a3b16c2a810d365dd64eb3a3.js",
+        "sha256": "3f4c5a757914081c83c601f8aa4b577ad3bf9817a1d460604c893bff2dc6eb4a",
+        "bytes": 8464
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "2def887ae9149232cc6f10272eab5861dc6b3bdb8c1440e3f227683e72fa0a92",
+      "bytes": 72906,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/preview-351644116699ae6d.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 30,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-2def887ae9149232cc6f10272eab5861dc6b3bdb8c1440e3f227683e72fa0a92-8158ad55123fe31e9e594ec10e3749cff711c8705d9802b349df4225d11954f1.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-2def887ae9149232cc6f10272eab5861dc6b3bdb8c1440e3f227683e72fa0a92-8158ad55123fe31e9e594ec10e3749cff711c8705d9802b349df4225d11954f1.js",
+          "sha256": "2def887ae9149232cc6f10272eab5861dc6b3bdb8c1440e3f227683e72fa0a92",
+          "bytes": 72906
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-2def887ae9149232cc6f10272eab5861dc6b3bdb8c1440e3f227683e72fa0a92-8158ad55123fe31e9e594ec10e3749cff711c8705d9802b349df4225d11954f1.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-2def887ae9149232cc6f10272eab5861dc6b3bdb8c1440e3f227683e72fa0a92-8158ad55123fe31e9e594ec10e3749cff711c8705d9802b349df4225d11954f1.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-2def887ae9149232cc6f10272eab5861dc6b3bdb8c1440e3f227683e72fa0a92-8158ad55123fe31e9e594ec10e3749cff711c8705d9802b349df4225d11954f1.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-2def887ae9149232cc6f10272eab5861dc6b3bdb8c1440e3f227683e72fa0a92-8158ad55123fe31e9e594ec10e3749cff711c8705d9802b349df4225d11954f1.js",
+        "sha256": "2def887ae9149232cc6f10272eab5861dc6b3bdb8c1440e3f227683e72fa0a92",
+        "bytes": 72906
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "00b0469eff660ed8c3e5db3372608a7644e437627533403a0db04d3ebf110463",
+      "bytes": 7529,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/search-172ce1b3a17ec375.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 20,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-00b0469eff660ed8c3e5db3372608a7644e437627533403a0db04d3ebf110463-6837f69fe2f32d324f508bfc8866a3e318879d5beb3e745b00f56cb8cb6e7497.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-00b0469eff660ed8c3e5db3372608a7644e437627533403a0db04d3ebf110463-6837f69fe2f32d324f508bfc8866a3e318879d5beb3e745b00f56cb8cb6e7497.js",
+          "sha256": "00b0469eff660ed8c3e5db3372608a7644e437627533403a0db04d3ebf110463",
+          "bytes": 7529
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-00b0469eff660ed8c3e5db3372608a7644e437627533403a0db04d3ebf110463-6837f69fe2f32d324f508bfc8866a3e318879d5beb3e745b00f56cb8cb6e7497.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-00b0469eff660ed8c3e5db3372608a7644e437627533403a0db04d3ebf110463-6837f69fe2f32d324f508bfc8866a3e318879d5beb3e745b00f56cb8cb6e7497.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-00b0469eff660ed8c3e5db3372608a7644e437627533403a0db04d3ebf110463-6837f69fe2f32d324f508bfc8866a3e318879d5beb3e745b00f56cb8cb6e7497.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-00b0469eff660ed8c3e5db3372608a7644e437627533403a0db04d3ebf110463-6837f69fe2f32d324f508bfc8866a3e318879d5beb3e745b00f56cb8cb6e7497.js",
+        "sha256": "00b0469eff660ed8c3e5db3372608a7644e437627533403a0db04d3ebf110463",
+        "bytes": 7529
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "0122d35b005a806f2a577b4bf7ff05a01f018c5bdeb69b0cbdc796bf45579ad3",
+      "bytes": 817,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/test/zendesk-sync-article-43ad1a4cc26476c9.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-0122d35b005a806f2a577b4bf7ff05a01f018c5bdeb69b0cbdc796bf45579ad3-c8f72484b9ff7377bc2a32e18d836c553bfed58845943726540ba91d13e722e4.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-0122d35b005a806f2a577b4bf7ff05a01f018c5bdeb69b0cbdc796bf45579ad3-c8f72484b9ff7377bc2a32e18d836c553bfed58845943726540ba91d13e722e4.js",
+          "sha256": "0122d35b005a806f2a577b4bf7ff05a01f018c5bdeb69b0cbdc796bf45579ad3",
+          "bytes": 817
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-0122d35b005a806f2a577b4bf7ff05a01f018c5bdeb69b0cbdc796bf45579ad3-c8f72484b9ff7377bc2a32e18d836c553bfed58845943726540ba91d13e722e4.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-0122d35b005a806f2a577b4bf7ff05a01f018c5bdeb69b0cbdc796bf45579ad3-c8f72484b9ff7377bc2a32e18d836c553bfed58845943726540ba91d13e722e4.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-0122d35b005a806f2a577b4bf7ff05a01f018c5bdeb69b0cbdc796bf45579ad3-c8f72484b9ff7377bc2a32e18d836c553bfed58845943726540ba91d13e722e4.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-0122d35b005a806f2a577b4bf7ff05a01f018c5bdeb69b0cbdc796bf45579ad3-c8f72484b9ff7377bc2a32e18d836c553bfed58845943726540ba91d13e722e4.js",
+        "sha256": "0122d35b005a806f2a577b4bf7ff05a01f018c5bdeb69b0cbdc796bf45579ad3",
+        "bytes": 817
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "3a477d98419fc848dc2b68fd9fb5a714875f4c9e119d6675b87d8a17c936ee33",
+      "bytes": 826,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/test/zendesk-sync-article-with-video-936dfda2a45866d0.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-3a477d98419fc848dc2b68fd9fb5a714875f4c9e119d6675b87d8a17c936ee33-eec7f29d1fa5700a31d22be9b28f59bd44b941a2cd57182f415ff5530fb2c82e.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-3a477d98419fc848dc2b68fd9fb5a714875f4c9e119d6675b87d8a17c936ee33-eec7f29d1fa5700a31d22be9b28f59bd44b941a2cd57182f415ff5530fb2c82e.js",
+          "sha256": "3a477d98419fc848dc2b68fd9fb5a714875f4c9e119d6675b87d8a17c936ee33",
+          "bytes": 826
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-3a477d98419fc848dc2b68fd9fb5a714875f4c9e119d6675b87d8a17c936ee33-eec7f29d1fa5700a31d22be9b28f59bd44b941a2cd57182f415ff5530fb2c82e.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-3a477d98419fc848dc2b68fd9fb5a714875f4c9e119d6675b87d8a17c936ee33-eec7f29d1fa5700a31d22be9b28f59bd44b941a2cd57182f415ff5530fb2c82e.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-3a477d98419fc848dc2b68fd9fb5a714875f4c9e119d6675b87d8a17c936ee33-eec7f29d1fa5700a31d22be9b28f59bd44b941a2cd57182f415ff5530fb2c82e.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-3a477d98419fc848dc2b68fd9fb5a714875f4c9e119d6675b87d8a17c936ee33-eec7f29d1fa5700a31d22be9b28f59bd44b941a2cd57182f415ff5530fb2c82e.js",
+        "sha256": "3a477d98419fc848dc2b68fd9fb5a714875f4c9e119d6675b87d8a17c936ee33",
+        "bytes": 826
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "f3ff3fc74ca911eae02e4f977910a8b3796b5fb12d1ebadc89afd146bfb537a1",
+      "bytes": 38364,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/tickets-portal/companies/[companyId]-d71a157e5d5b361a.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 2,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-f3ff3fc74ca911eae02e4f977910a8b3796b5fb12d1ebadc89afd146bfb537a1-008edb606a2627c32d1b70bfc846e5080f3f6b7e05e89cfac80c1377937de6c9.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-f3ff3fc74ca911eae02e4f977910a8b3796b5fb12d1ebadc89afd146bfb537a1-008edb606a2627c32d1b70bfc846e5080f3f6b7e05e89cfac80c1377937de6c9.js",
+          "sha256": "f3ff3fc74ca911eae02e4f977910a8b3796b5fb12d1ebadc89afd146bfb537a1",
+          "bytes": 38364
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-f3ff3fc74ca911eae02e4f977910a8b3796b5fb12d1ebadc89afd146bfb537a1-008edb606a2627c32d1b70bfc846e5080f3f6b7e05e89cfac80c1377937de6c9.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-f3ff3fc74ca911eae02e4f977910a8b3796b5fb12d1ebadc89afd146bfb537a1-008edb606a2627c32d1b70bfc846e5080f3f6b7e05e89cfac80c1377937de6c9.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-f3ff3fc74ca911eae02e4f977910a8b3796b5fb12d1ebadc89afd146bfb537a1-008edb606a2627c32d1b70bfc846e5080f3f6b7e05e89cfac80c1377937de6c9.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-f3ff3fc74ca911eae02e4f977910a8b3796b5fb12d1ebadc89afd146bfb537a1-008edb606a2627c32d1b70bfc846e5080f3f6b7e05e89cfac80c1377937de6c9.js",
+        "sha256": "f3ff3fc74ca911eae02e4f977910a8b3796b5fb12d1ebadc89afd146bfb537a1",
+        "bytes": 38364
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "33c13405da8cac01b62389db366c5becb6bc7733ad32771763600ef82b743e98",
+      "bytes": 7532,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/tickets-portal/companies/[companyId]/conversations/[conversationId]-82ed631fec6dbaa6.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 2,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-33c13405da8cac01b62389db366c5becb6bc7733ad32771763600ef82b743e98-db6c370fd079e60f6e589949af67515af18a47ff39e9b8ceb116155698c9c791.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-33c13405da8cac01b62389db366c5becb6bc7733ad32771763600ef82b743e98-db6c370fd079e60f6e589949af67515af18a47ff39e9b8ceb116155698c9c791.js",
+          "sha256": "33c13405da8cac01b62389db366c5becb6bc7733ad32771763600ef82b743e98",
+          "bytes": 7532
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-33c13405da8cac01b62389db366c5becb6bc7733ad32771763600ef82b743e98-db6c370fd079e60f6e589949af67515af18a47ff39e9b8ceb116155698c9c791.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-33c13405da8cac01b62389db366c5becb6bc7733ad32771763600ef82b743e98-db6c370fd079e60f6e589949af67515af18a47ff39e9b8ceb116155698c9c791.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-33c13405da8cac01b62389db366c5becb6bc7733ad32771763600ef82b743e98-db6c370fd079e60f6e589949af67515af18a47ff39e9b8ceb116155698c9c791.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-33c13405da8cac01b62389db366c5becb6bc7733ad32771763600ef82b743e98-db6c370fd079e60f6e589949af67515af18a47ff39e9b8ceb116155698c9c791.js",
+        "sha256": "33c13405da8cac01b62389db366c5becb6bc7733ad32771763600ef82b743e98",
+        "bytes": 7532
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "f8ef3b505dbb6c23e221eea89ae8b62f3b3c0e441cda8a1635fdd70be8f75c20",
+      "bytes": 31663,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/tickets-portal/companies/[companyId]/insights-7267dcd8ac8add84.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-f8ef3b505dbb6c23e221eea89ae8b62f3b3c0e441cda8a1635fdd70be8f75c20-12f98b1440a1493446f810e1531474da6e7a22b0be1f4670434fe77c7d2bde74.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-f8ef3b505dbb6c23e221eea89ae8b62f3b3c0e441cda8a1635fdd70be8f75c20-12f98b1440a1493446f810e1531474da6e7a22b0be1f4670434fe77c7d2bde74.js",
+          "sha256": "f8ef3b505dbb6c23e221eea89ae8b62f3b3c0e441cda8a1635fdd70be8f75c20",
+          "bytes": 31663
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-f8ef3b505dbb6c23e221eea89ae8b62f3b3c0e441cda8a1635fdd70be8f75c20-12f98b1440a1493446f810e1531474da6e7a22b0be1f4670434fe77c7d2bde74.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-f8ef3b505dbb6c23e221eea89ae8b62f3b3c0e441cda8a1635fdd70be8f75c20-12f98b1440a1493446f810e1531474da6e7a22b0be1f4670434fe77c7d2bde74.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-f8ef3b505dbb6c23e221eea89ae8b62f3b3c0e441cda8a1635fdd70be8f75c20-12f98b1440a1493446f810e1531474da6e7a22b0be1f4670434fe77c7d2bde74.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-f8ef3b505dbb6c23e221eea89ae8b62f3b3c0e441cda8a1635fdd70be8f75c20-12f98b1440a1493446f810e1531474da6e7a22b0be1f4670434fe77c7d2bde74.js",
+        "sha256": "f8ef3b505dbb6c23e221eea89ae8b62f3b3c0e441cda8a1635fdd70be8f75c20",
+        "bytes": 31663
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "1217892cf9f66a0488d9e25593e7b3581a8d1a906c2bcfd114b3f8c88ece1bc8",
+      "bytes": 12155,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/tickets-portal/companies/[companyId]/new-conversation-16923aca3aa1125b.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 2,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-1217892cf9f66a0488d9e25593e7b3581a8d1a906c2bcfd114b3f8c88ece1bc8-8e3bb6535d2814978afe788dc53ee828f1026976df478a8b92c86abc15e1c500.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-1217892cf9f66a0488d9e25593e7b3581a8d1a906c2bcfd114b3f8c88ece1bc8-8e3bb6535d2814978afe788dc53ee828f1026976df478a8b92c86abc15e1c500.js",
+          "sha256": "1217892cf9f66a0488d9e25593e7b3581a8d1a906c2bcfd114b3f8c88ece1bc8",
+          "bytes": 12155
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-1217892cf9f66a0488d9e25593e7b3581a8d1a906c2bcfd114b3f8c88ece1bc8-8e3bb6535d2814978afe788dc53ee828f1026976df478a8b92c86abc15e1c500.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-1217892cf9f66a0488d9e25593e7b3581a8d1a906c2bcfd114b3f8c88ece1bc8-8e3bb6535d2814978afe788dc53ee828f1026976df478a8b92c86abc15e1c500.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-1217892cf9f66a0488d9e25593e7b3581a8d1a906c2bcfd114b3f8c88ece1bc8-8e3bb6535d2814978afe788dc53ee828f1026976df478a8b92c86abc15e1c500.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-1217892cf9f66a0488d9e25593e7b3581a8d1a906c2bcfd114b3f8c88ece1bc8-8e3bb6535d2814978afe788dc53ee828f1026976df478a8b92c86abc15e1c500.js",
+        "sha256": "1217892cf9f66a0488d9e25593e7b3581a8d1a906c2bcfd114b3f8c88ece1bc8",
+        "bytes": 12155
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "44e0997f3d6a7c3a71c97c2a232798b200aa20177e34796ff2b21170e0fc76ec",
+      "bytes": 33663,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/tickets-portal/companies/[companyId]/new-ticket/[ticketTypeId]-ef0a5f7e3be2c858.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 2,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-44e0997f3d6a7c3a71c97c2a232798b200aa20177e34796ff2b21170e0fc76ec-215a34619bfc7b459730ab546e6984e78b7325d999acc7a3f7ce05a09950ac39.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-44e0997f3d6a7c3a71c97c2a232798b200aa20177e34796ff2b21170e0fc76ec-215a34619bfc7b459730ab546e6984e78b7325d999acc7a3f7ce05a09950ac39.js",
+          "sha256": "44e0997f3d6a7c3a71c97c2a232798b200aa20177e34796ff2b21170e0fc76ec",
+          "bytes": 33663
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-44e0997f3d6a7c3a71c97c2a232798b200aa20177e34796ff2b21170e0fc76ec-215a34619bfc7b459730ab546e6984e78b7325d999acc7a3f7ce05a09950ac39.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-44e0997f3d6a7c3a71c97c2a232798b200aa20177e34796ff2b21170e0fc76ec-215a34619bfc7b459730ab546e6984e78b7325d999acc7a3f7ce05a09950ac39.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-44e0997f3d6a7c3a71c97c2a232798b200aa20177e34796ff2b21170e0fc76ec-215a34619bfc7b459730ab546e6984e78b7325d999acc7a3f7ce05a09950ac39.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-44e0997f3d6a7c3a71c97c2a232798b200aa20177e34796ff2b21170e0fc76ec-215a34619bfc7b459730ab546e6984e78b7325d999acc7a3f7ce05a09950ac39.js",
+        "sha256": "44e0997f3d6a7c3a71c97c2a232798b200aa20177e34796ff2b21170e0fc76ec",
+        "bytes": 33663
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "7c03c8363043adb7e6606c54c740ebc868febed86a85d60be4db71c9be56338d",
+      "bytes": 14827,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/tickets-portal/companies/[companyId]/tickets/[ticketId]-b731721906feb5d3.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 2,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-7c03c8363043adb7e6606c54c740ebc868febed86a85d60be4db71c9be56338d-7f0f6b49a88e16afbd66d52af120e48f1361cc4f51aca06ba4bf19c54a3fd5c9.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-7c03c8363043adb7e6606c54c740ebc868febed86a85d60be4db71c9be56338d-7f0f6b49a88e16afbd66d52af120e48f1361cc4f51aca06ba4bf19c54a3fd5c9.js",
+          "sha256": "7c03c8363043adb7e6606c54c740ebc868febed86a85d60be4db71c9be56338d",
+          "bytes": 14827
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-7c03c8363043adb7e6606c54c740ebc868febed86a85d60be4db71c9be56338d-7f0f6b49a88e16afbd66d52af120e48f1361cc4f51aca06ba4bf19c54a3fd5c9.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-7c03c8363043adb7e6606c54c740ebc868febed86a85d60be4db71c9be56338d-7f0f6b49a88e16afbd66d52af120e48f1361cc4f51aca06ba4bf19c54a3fd5c9.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-7c03c8363043adb7e6606c54c740ebc868febed86a85d60be4db71c9be56338d-7f0f6b49a88e16afbd66d52af120e48f1361cc4f51aca06ba4bf19c54a3fd5c9.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-7c03c8363043adb7e6606c54c740ebc868febed86a85d60be4db71c9be56338d-7f0f6b49a88e16afbd66d52af120e48f1361cc4f51aca06ba4bf19c54a3fd5c9.js",
+        "sha256": "7c03c8363043adb7e6606c54c740ebc868febed86a85d60be4db71c9be56338d",
+        "bytes": 14827
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "16c21e94ad5bb5b89bb84b354fb39921d6e810f7a1ba695c5d95e2509909b38c",
+      "bytes": 7587,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/_error-1060540ec897d3d2.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 2,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-16c21e94ad5bb5b89bb84b354fb39921d6e810f7a1ba695c5d95e2509909b38c-243e4c321b4bb55194b5f22ef137342e1a2fde192e6a6c5a6af4532a448b7d96.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-16c21e94ad5bb5b89bb84b354fb39921d6e810f7a1ba695c5d95e2509909b38c-243e4c321b4bb55194b5f22ef137342e1a2fde192e6a6c5a6af4532a448b7d96.js",
+          "sha256": "16c21e94ad5bb5b89bb84b354fb39921d6e810f7a1ba695c5d95e2509909b38c",
+          "bytes": 7587
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-16c21e94ad5bb5b89bb84b354fb39921d6e810f7a1ba695c5d95e2509909b38c-243e4c321b4bb55194b5f22ef137342e1a2fde192e6a6c5a6af4532a448b7d96.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-16c21e94ad5bb5b89bb84b354fb39921d6e810f7a1ba695c5d95e2509909b38c-243e4c321b4bb55194b5f22ef137342e1a2fde192e6a6c5a6af4532a448b7d96.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-16c21e94ad5bb5b89bb84b354fb39921d6e810f7a1ba695c5d95e2509909b38c-243e4c321b4bb55194b5f22ef137342e1a2fde192e6a6c5a6af4532a448b7d96.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-16c21e94ad5bb5b89bb84b354fb39921d6e810f7a1ba695c5d95e2509909b38c-243e4c321b4bb55194b5f22ef137342e1a2fde192e6a6c5a6af4532a448b7d96.js",
+        "sha256": "16c21e94ad5bb5b89bb84b354fb39921d6e810f7a1ba695c5d95e2509909b38c",
+        "bytes": 7587
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "48bfc435d3642f9f22a5c9702b4882e9eda4f5b2458931ffff7d46ec4de80c04",
+      "bytes": 706,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/elb-ping-97e534b61e1988cf.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-48bfc435d3642f9f22a5c9702b4882e9eda4f5b2458931ffff7d46ec4de80c04-18a97830f8080bf6224cb661662b5b182b57a28960f6663c07b9122792e4151b.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-48bfc435d3642f9f22a5c9702b4882e9eda4f5b2458931ffff7d46ec4de80c04-18a97830f8080bf6224cb661662b5b182b57a28960f6663c07b9122792e4151b.js",
+          "sha256": "48bfc435d3642f9f22a5c9702b4882e9eda4f5b2458931ffff7d46ec4de80c04",
+          "bytes": 706
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-48bfc435d3642f9f22a5c9702b4882e9eda4f5b2458931ffff7d46ec4de80c04-18a97830f8080bf6224cb661662b5b182b57a28960f6663c07b9122792e4151b.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-48bfc435d3642f9f22a5c9702b4882e9eda4f5b2458931ffff7d46ec4de80c04-18a97830f8080bf6224cb661662b5b182b57a28960f6663c07b9122792e4151b.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-48bfc435d3642f9f22a5c9702b4882e9eda4f5b2458931ffff7d46ec4de80c04-18a97830f8080bf6224cb661662b5b182b57a28960f6663c07b9122792e4151b.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-48bfc435d3642f9f22a5c9702b4882e9eda4f5b2458931ffff7d46ec4de80c04-18a97830f8080bf6224cb661662b5b182b57a28960f6663c07b9122792e4151b.js",
+        "sha256": "48bfc435d3642f9f22a5c9702b4882e9eda4f5b2458931ffff7d46ec4de80c04",
+        "bytes": 706
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "17243665a2e13347a40ab8d720651c4578352476ca8a061375d183c5a72dc794",
+      "bytes": 3926,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/index-1772b4b5b55fa7d1.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 19,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-17243665a2e13347a40ab8d720651c4578352476ca8a061375d183c5a72dc794-cdc729f936db0fc6375118a4f3d4d2780c1ee72fed8c4c3b8dbaa9c9ebca8be2.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-17243665a2e13347a40ab8d720651c4578352476ca8a061375d183c5a72dc794-cdc729f936db0fc6375118a4f3d4d2780c1ee72fed8c4c3b8dbaa9c9ebca8be2.js",
+          "sha256": "17243665a2e13347a40ab8d720651c4578352476ca8a061375d183c5a72dc794",
+          "bytes": 3926
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-17243665a2e13347a40ab8d720651c4578352476ca8a061375d183c5a72dc794-cdc729f936db0fc6375118a4f3d4d2780c1ee72fed8c4c3b8dbaa9c9ebca8be2.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-17243665a2e13347a40ab8d720651c4578352476ca8a061375d183c5a72dc794-cdc729f936db0fc6375118a4f3d4d2780c1ee72fed8c4c3b8dbaa9c9ebca8be2.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-17243665a2e13347a40ab8d720651c4578352476ca8a061375d183c5a72dc794-cdc729f936db0fc6375118a4f3d4d2780c1ee72fed8c4c3b8dbaa9c9ebca8be2.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-17243665a2e13347a40ab8d720651c4578352476ca8a061375d183c5a72dc794-cdc729f936db0fc6375118a4f3d4d2780c1ee72fed8c4c3b8dbaa9c9ebca8be2.js",
+        "sha256": "17243665a2e13347a40ab8d720651c4578352476ca8a061375d183c5a72dc794",
+        "bytes": 3926
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "d848975dec54e69439af851117da367f5c35ffc085e3967b0045e482768d7e85",
+      "bytes": 11631,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/live-data-preview-758025036d1c1bf8.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 24,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-d848975dec54e69439af851117da367f5c35ffc085e3967b0045e482768d7e85-0a7005e6274eb846c16c0413b7518c16c088965342aa7020ae482172ca3850dc.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-d848975dec54e69439af851117da367f5c35ffc085e3967b0045e482768d7e85-0a7005e6274eb846c16c0413b7518c16c088965342aa7020ae482172ca3850dc.js",
+          "sha256": "d848975dec54e69439af851117da367f5c35ffc085e3967b0045e482768d7e85",
+          "bytes": 11631
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-d848975dec54e69439af851117da367f5c35ffc085e3967b0045e482768d7e85-0a7005e6274eb846c16c0413b7518c16c088965342aa7020ae482172ca3850dc.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-d848975dec54e69439af851117da367f5c35ffc085e3967b0045e482768d7e85-0a7005e6274eb846c16c0413b7518c16c088965342aa7020ae482172ca3850dc.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-d848975dec54e69439af851117da367f5c35ffc085e3967b0045e482768d7e85-0a7005e6274eb846c16c0413b7518c16c088965342aa7020ae482172ca3850dc.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-d848975dec54e69439af851117da367f5c35ffc085e3967b0045e482768d7e85-0a7005e6274eb846c16c0413b7518c16c088965342aa7020ae482172ca3850dc.js",
+        "sha256": "d848975dec54e69439af851117da367f5c35ffc085e3967b0045e482768d7e85",
+        "bytes": 11631
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "444b233f47b8d7771a3a75104306f066e019ea3e94c4a059f1837da7e22b3ed5",
+      "bytes": 3165,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/not-authorized-aedd8e23322df3a9.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-444b233f47b8d7771a3a75104306f066e019ea3e94c4a059f1837da7e22b3ed5-b3dd5278981de258103cd05e2414490f22a03dac4785ab308857eb75a48ced7f.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-444b233f47b8d7771a3a75104306f066e019ea3e94c4a059f1837da7e22b3ed5-b3dd5278981de258103cd05e2414490f22a03dac4785ab308857eb75a48ced7f.js",
+          "sha256": "444b233f47b8d7771a3a75104306f066e019ea3e94c4a059f1837da7e22b3ed5",
+          "bytes": 3165
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-444b233f47b8d7771a3a75104306f066e019ea3e94c4a059f1837da7e22b3ed5-b3dd5278981de258103cd05e2414490f22a03dac4785ab308857eb75a48ced7f.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-444b233f47b8d7771a3a75104306f066e019ea3e94c4a059f1837da7e22b3ed5-b3dd5278981de258103cd05e2414490f22a03dac4785ab308857eb75a48ced7f.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-444b233f47b8d7771a3a75104306f066e019ea3e94c4a059f1837da7e22b3ed5-b3dd5278981de258103cd05e2414490f22a03dac4785ab308857eb75a48ced7f.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-444b233f47b8d7771a3a75104306f066e019ea3e94c4a059f1837da7e22b3ed5-b3dd5278981de258103cd05e2414490f22a03dac4785ab308857eb75a48ced7f.js",
+        "sha256": "444b233f47b8d7771a3a75104306f066e019ea3e94c4a059f1837da7e22b3ed5",
+        "bytes": 3165
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "8b4f06c89338469e0461f578eed03cc056179d29b6631976100e3c02b8fca01e",
+      "bytes": 3224,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/not-found-f33eb2acc6d970fb.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-8b4f06c89338469e0461f578eed03cc056179d29b6631976100e3c02b8fca01e-d8b1766c6e089baaec2560c93b7cf807926d24e9400331911bf18aa2ae2855ba.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-8b4f06c89338469e0461f578eed03cc056179d29b6631976100e3c02b8fca01e-d8b1766c6e089baaec2560c93b7cf807926d24e9400331911bf18aa2ae2855ba.js",
+          "sha256": "8b4f06c89338469e0461f578eed03cc056179d29b6631976100e3c02b8fca01e",
+          "bytes": 3224
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-8b4f06c89338469e0461f578eed03cc056179d29b6631976100e3c02b8fca01e-d8b1766c6e089baaec2560c93b7cf807926d24e9400331911bf18aa2ae2855ba.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-8b4f06c89338469e0461f578eed03cc056179d29b6631976100e3c02b8fca01e-d8b1766c6e089baaec2560c93b7cf807926d24e9400331911bf18aa2ae2855ba.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-8b4f06c89338469e0461f578eed03cc056179d29b6631976100e3c02b8fca01e-d8b1766c6e089baaec2560c93b7cf807926d24e9400331911bf18aa2ae2855ba.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-8b4f06c89338469e0461f578eed03cc056179d29b6631976100e3c02b8fca01e-d8b1766c6e089baaec2560c93b7cf807926d24e9400331911bf18aa2ae2855ba.js",
+        "sha256": "8b4f06c89338469e0461f578eed03cc056179d29b6631976100e3c02b8fca01e",
+        "bytes": 3224
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "4799b430ea47e8e7493f21a09f4f7d58a581e4a1ef60a4ef01399fd5d3a0f280",
+      "bytes": 3087,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/sentry_sample_error-d019f2573c332987.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 3,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-4799b430ea47e8e7493f21a09f4f7d58a581e4a1ef60a4ef01399fd5d3a0f280-17a7ba102aeb8759c57c467c8f7d52af75ebd48efb876f20cd83538a3485696f.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-4799b430ea47e8e7493f21a09f4f7d58a581e4a1ef60a4ef01399fd5d3a0f280-17a7ba102aeb8759c57c467c8f7d52af75ebd48efb876f20cd83538a3485696f.js",
+          "sha256": "4799b430ea47e8e7493f21a09f4f7d58a581e4a1ef60a4ef01399fd5d3a0f280",
+          "bytes": 3087
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-4799b430ea47e8e7493f21a09f4f7d58a581e4a1ef60a4ef01399fd5d3a0f280-17a7ba102aeb8759c57c467c8f7d52af75ebd48efb876f20cd83538a3485696f.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-4799b430ea47e8e7493f21a09f4f7d58a581e4a1ef60a4ef01399fd5d3a0f280-17a7ba102aeb8759c57c467c8f7d52af75ebd48efb876f20cd83538a3485696f.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-4799b430ea47e8e7493f21a09f4f7d58a581e4a1ef60a4ef01399fd5d3a0f280-17a7ba102aeb8759c57c467c8f7d52af75ebd48efb876f20cd83538a3485696f.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-4799b430ea47e8e7493f21a09f4f7d58a581e4a1ef60a4ef01399fd5d3a0f280-17a7ba102aeb8759c57c467c8f7d52af75ebd48efb876f20cd83538a3485696f.js",
+        "sha256": "4799b430ea47e8e7493f21a09f4f7d58a581e4a1ef60a4ef01399fd5d3a0f280",
+        "bytes": 3087
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "091b967282963998f8ee373b8030d87894c6e8ebf2b4f3dba20ab8ed04d1a7a6",
+      "bytes": 3360,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/tickets-portal-no-access-f352cbf49765b67b.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 3,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-091b967282963998f8ee373b8030d87894c6e8ebf2b4f3dba20ab8ed04d1a7a6-f09d229abf7c2bb193659a1dee22796501666016283f3f904b94aa9ac7861383.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-091b967282963998f8ee373b8030d87894c6e8ebf2b4f3dba20ab8ed04d1a7a6-f09d229abf7c2bb193659a1dee22796501666016283f3f904b94aa9ac7861383.js",
+          "sha256": "091b967282963998f8ee373b8030d87894c6e8ebf2b4f3dba20ab8ed04d1a7a6",
+          "bytes": 3360
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-091b967282963998f8ee373b8030d87894c6e8ebf2b4f3dba20ab8ed04d1a7a6-f09d229abf7c2bb193659a1dee22796501666016283f3f904b94aa9ac7861383.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-091b967282963998f8ee373b8030d87894c6e8ebf2b4f3dba20ab8ed04d1a7a6-f09d229abf7c2bb193659a1dee22796501666016283f3f904b94aa9ac7861383.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-091b967282963998f8ee373b8030d87894c6e8ebf2b4f3dba20ab8ed04d1a7a6-f09d229abf7c2bb193659a1dee22796501666016283f3f904b94aa9ac7861383.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-091b967282963998f8ee373b8030d87894c6e8ebf2b4f3dba20ab8ed04d1a7a6-f09d229abf7c2bb193659a1dee22796501666016283f3f904b94aa9ac7861383.js",
+        "sha256": "091b967282963998f8ee373b8030d87894c6e8ebf2b4f3dba20ab8ed04d1a7a6",
+        "bytes": 3360
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "372ae0df05ef985eee8748e28727d77024e779329c277858f3e95b57b55f46de",
+      "bytes": 17596,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/3283-51f8da932c15d56a.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-372ae0df05ef985eee8748e28727d77024e779329c277858f3e95b57b55f46de-0a283ae6e813f316adb7d22b7bb95f3ce76b136e4a3cbf436ba5a471235486d8.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-372ae0df05ef985eee8748e28727d77024e779329c277858f3e95b57b55f46de-0a283ae6e813f316adb7d22b7bb95f3ce76b136e4a3cbf436ba5a471235486d8.js",
+          "sha256": "372ae0df05ef985eee8748e28727d77024e779329c277858f3e95b57b55f46de",
+          "bytes": 17596
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-372ae0df05ef985eee8748e28727d77024e779329c277858f3e95b57b55f46de-0a283ae6e813f316adb7d22b7bb95f3ce76b136e4a3cbf436ba5a471235486d8.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-372ae0df05ef985eee8748e28727d77024e779329c277858f3e95b57b55f46de-0a283ae6e813f316adb7d22b7bb95f3ce76b136e4a3cbf436ba5a471235486d8.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-372ae0df05ef985eee8748e28727d77024e779329c277858f3e95b57b55f46de-0a283ae6e813f316adb7d22b7bb95f3ce76b136e4a3cbf436ba5a471235486d8.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-372ae0df05ef985eee8748e28727d77024e779329c277858f3e95b57b55f46de-0a283ae6e813f316adb7d22b7bb95f3ce76b136e4a3cbf436ba5a471235486d8.js",
+        "sha256": "372ae0df05ef985eee8748e28727d77024e779329c277858f3e95b57b55f46de",
+        "bytes": 17596
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "d286007f3905f4e27f3e5b93a7f422a33e5cecbbee7e4a57e038383ae03d55c4",
+      "bytes": 53889,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/3665-90e0e04fe7f9dc83.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [
+          "https://static.intercomassets.com/_next/static/chunks/3665-90e0e04fe7f9dc83.js"
+        ],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-d286007f3905f4e27f3e5b93a7f422a33e5cecbbee7e4a57e038383ae03d55c4-9af5df48dfdc400b78e3048b73f8da26358851c03d7652e9596cfabc788460ac.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-d286007f3905f4e27f3e5b93a7f422a33e5cecbbee7e4a57e038383ae03d55c4-9af5df48dfdc400b78e3048b73f8da26358851c03d7652e9596cfabc788460ac.js",
+          "sha256": "d286007f3905f4e27f3e5b93a7f422a33e5cecbbee7e4a57e038383ae03d55c4",
+          "bytes": 53889
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-d286007f3905f4e27f3e5b93a7f422a33e5cecbbee7e4a57e038383ae03d55c4-9af5df48dfdc400b78e3048b73f8da26358851c03d7652e9596cfabc788460ac.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-d286007f3905f4e27f3e5b93a7f422a33e5cecbbee7e4a57e038383ae03d55c4-9af5df48dfdc400b78e3048b73f8da26358851c03d7652e9596cfabc788460ac.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-d286007f3905f4e27f3e5b93a7f422a33e5cecbbee7e4a57e038383ae03d55c4-9af5df48dfdc400b78e3048b73f8da26358851c03d7652e9596cfabc788460ac.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-d286007f3905f4e27f3e5b93a7f422a33e5cecbbee7e4a57e038383ae03d55c4-9af5df48dfdc400b78e3048b73f8da26358851c03d7652e9596cfabc788460ac.js",
+        "sha256": "d286007f3905f4e27f3e5b93a7f422a33e5cecbbee7e4a57e038383ae03d55c4",
+        "bytes": 53889
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "e7b5be4664a5513a7683e989d43fcda741206519f480257d7eb1fd9a5a5325f1",
+      "bytes": 36793,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/4610-625b77e8fcf94a60.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 0,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-e7b5be4664a5513a7683e989d43fcda741206519f480257d7eb1fd9a5a5325f1-4bee93bc52213435a5ba0897204b777cb0d7644e69c1223c97608da4bedb547e.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-e7b5be4664a5513a7683e989d43fcda741206519f480257d7eb1fd9a5a5325f1-4bee93bc52213435a5ba0897204b777cb0d7644e69c1223c97608da4bedb547e.js",
+          "sha256": "e7b5be4664a5513a7683e989d43fcda741206519f480257d7eb1fd9a5a5325f1",
+          "bytes": 36793
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-e7b5be4664a5513a7683e989d43fcda741206519f480257d7eb1fd9a5a5325f1-4bee93bc52213435a5ba0897204b777cb0d7644e69c1223c97608da4bedb547e.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-e7b5be4664a5513a7683e989d43fcda741206519f480257d7eb1fd9a5a5325f1-4bee93bc52213435a5ba0897204b777cb0d7644e69c1223c97608da4bedb547e.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-e7b5be4664a5513a7683e989d43fcda741206519f480257d7eb1fd9a5a5325f1-4bee93bc52213435a5ba0897204b777cb0d7644e69c1223c97608da4bedb547e.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-e7b5be4664a5513a7683e989d43fcda741206519f480257d7eb1fd9a5a5325f1-4bee93bc52213435a5ba0897204b777cb0d7644e69c1223c97608da4bedb547e.js",
+        "sha256": "e7b5be4664a5513a7683e989d43fcda741206519f480257d7eb1fd9a5a5325f1",
+        "bytes": 36793
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "6e9ecc7ee31eadb3ff939999fdc4d560b5b6e824dc9109b21be45b3f3a8f6346",
+      "bytes": 19769,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/6761-ed4880b4e72d58c0.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 2,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-6e9ecc7ee31eadb3ff939999fdc4d560b5b6e824dc9109b21be45b3f3a8f6346-adc0586d378a1872f561232630643a57d90a8b38fa8aa0d7033969d3c9ff7495.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-6e9ecc7ee31eadb3ff939999fdc4d560b5b6e824dc9109b21be45b3f3a8f6346-adc0586d378a1872f561232630643a57d90a8b38fa8aa0d7033969d3c9ff7495.js",
+          "sha256": "6e9ecc7ee31eadb3ff939999fdc4d560b5b6e824dc9109b21be45b3f3a8f6346",
+          "bytes": 19769
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-6e9ecc7ee31eadb3ff939999fdc4d560b5b6e824dc9109b21be45b3f3a8f6346-adc0586d378a1872f561232630643a57d90a8b38fa8aa0d7033969d3c9ff7495.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-6e9ecc7ee31eadb3ff939999fdc4d560b5b6e824dc9109b21be45b3f3a8f6346-adc0586d378a1872f561232630643a57d90a8b38fa8aa0d7033969d3c9ff7495.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-6e9ecc7ee31eadb3ff939999fdc4d560b5b6e824dc9109b21be45b3f3a8f6346-adc0586d378a1872f561232630643a57d90a8b38fa8aa0d7033969d3c9ff7495.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-6e9ecc7ee31eadb3ff939999fdc4d560b5b6e824dc9109b21be45b3f3a8f6346-adc0586d378a1872f561232630643a57d90a8b38fa8aa0d7033969d3c9ff7495.js",
+        "sha256": "6e9ecc7ee31eadb3ff939999fdc4d560b5b6e824dc9109b21be45b3f3a8f6346",
+        "bytes": 19769
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "2619dfc41ce83f923ec56863ac7b9cf90bb925db72ecb989d2a8d8c536ddd8dc",
+      "bytes": 2855,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/collections/[collectionSlug]-54ce926c3b8c18b1.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-2619dfc41ce83f923ec56863ac7b9cf90bb925db72ecb989d2a8d8c536ddd8dc-ec3d513fbb20073948917c33f464dbb870acf23c973a95e235d389bcac06fb8f.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-2619dfc41ce83f923ec56863ac7b9cf90bb925db72ecb989d2a8d8c536ddd8dc-ec3d513fbb20073948917c33f464dbb870acf23c973a95e235d389bcac06fb8f.js",
+          "sha256": "2619dfc41ce83f923ec56863ac7b9cf90bb925db72ecb989d2a8d8c536ddd8dc",
+          "bytes": 2855
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-2619dfc41ce83f923ec56863ac7b9cf90bb925db72ecb989d2a8d8c536ddd8dc-ec3d513fbb20073948917c33f464dbb870acf23c973a95e235d389bcac06fb8f.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-2619dfc41ce83f923ec56863ac7b9cf90bb925db72ecb989d2a8d8c536ddd8dc-ec3d513fbb20073948917c33f464dbb870acf23c973a95e235d389bcac06fb8f.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-2619dfc41ce83f923ec56863ac7b9cf90bb925db72ecb989d2a8d8c536ddd8dc-ec3d513fbb20073948917c33f464dbb870acf23c973a95e235d389bcac06fb8f.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-2619dfc41ce83f923ec56863ac7b9cf90bb925db72ecb989d2a8d8c536ddd8dc-ec3d513fbb20073948917c33f464dbb870acf23c973a95e235d389bcac06fb8f.js",
+        "sha256": "2619dfc41ce83f923ec56863ac7b9cf90bb925db72ecb989d2a8d8c536ddd8dc",
+        "bytes": 2855
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "9317c925f344294d605ee03ebe9e21f740a698edeff5c7bc3027c05135206bcb",
+      "bytes": 8291,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/landing-68f509c936d14b20.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 3,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-9317c925f344294d605ee03ebe9e21f740a698edeff5c7bc3027c05135206bcb-24239993285517fb9afc37498e70f5e28f01b1b0ddb6dd3ca3c7a1dd1c20fe70.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-9317c925f344294d605ee03ebe9e21f740a698edeff5c7bc3027c05135206bcb-24239993285517fb9afc37498e70f5e28f01b1b0ddb6dd3ca3c7a1dd1c20fe70.js",
+          "sha256": "9317c925f344294d605ee03ebe9e21f740a698edeff5c7bc3027c05135206bcb",
+          "bytes": 8291
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-9317c925f344294d605ee03ebe9e21f740a698edeff5c7bc3027c05135206bcb-24239993285517fb9afc37498e70f5e28f01b1b0ddb6dd3ca3c7a1dd1c20fe70.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-9317c925f344294d605ee03ebe9e21f740a698edeff5c7bc3027c05135206bcb-24239993285517fb9afc37498e70f5e28f01b1b0ddb6dd3ca3c7a1dd1c20fe70.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-9317c925f344294d605ee03ebe9e21f740a698edeff5c7bc3027c05135206bcb-24239993285517fb9afc37498e70f5e28f01b1b0ddb6dd3ca3c7a1dd1c20fe70.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-9317c925f344294d605ee03ebe9e21f740a698edeff5c7bc3027c05135206bcb-24239993285517fb9afc37498e70f5e28f01b1b0ddb6dd3ca3c7a1dd1c20fe70.js",
+        "sha256": "9317c925f344294d605ee03ebe9e21f740a698edeff5c7bc3027c05135206bcb",
+        "bytes": 8291
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "b6bd8e59c46302f1b5f7cc802700c2977209b0e00a848e26db9280a642e8bbb3",
+      "bytes": 72896,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/preview-00704cc5562c8daf.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 30,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-b6bd8e59c46302f1b5f7cc802700c2977209b0e00a848e26db9280a642e8bbb3-8c5b298a5b8969d06f6c93bae7c70f2de65349a761bd51d8773396db4933c4ef.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-b6bd8e59c46302f1b5f7cc802700c2977209b0e00a848e26db9280a642e8bbb3-8c5b298a5b8969d06f6c93bae7c70f2de65349a761bd51d8773396db4933c4ef.js",
+          "sha256": "b6bd8e59c46302f1b5f7cc802700c2977209b0e00a848e26db9280a642e8bbb3",
+          "bytes": 72896
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-b6bd8e59c46302f1b5f7cc802700c2977209b0e00a848e26db9280a642e8bbb3-8c5b298a5b8969d06f6c93bae7c70f2de65349a761bd51d8773396db4933c4ef.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-b6bd8e59c46302f1b5f7cc802700c2977209b0e00a848e26db9280a642e8bbb3-8c5b298a5b8969d06f6c93bae7c70f2de65349a761bd51d8773396db4933c4ef.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-b6bd8e59c46302f1b5f7cc802700c2977209b0e00a848e26db9280a642e8bbb3-8c5b298a5b8969d06f6c93bae7c70f2de65349a761bd51d8773396db4933c4ef.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-b6bd8e59c46302f1b5f7cc802700c2977209b0e00a848e26db9280a642e8bbb3-8c5b298a5b8969d06f6c93bae7c70f2de65349a761bd51d8773396db4933c4ef.js",
+        "sha256": "b6bd8e59c46302f1b5f7cc802700c2977209b0e00a848e26db9280a642e8bbb3",
+        "bytes": 72896
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "04ea8505f0e5a9523c6da4c8f64a9c9f3ecfd87aaf64c90ee3b7450fafd37138",
+      "bytes": 7544,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/search-09982dafd39a9fa4.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 20,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-04ea8505f0e5a9523c6da4c8f64a9c9f3ecfd87aaf64c90ee3b7450fafd37138-5bbcac162240b28349a9f9e7deb7d55682be92914bc534818a7e14ab1efc44d2.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-04ea8505f0e5a9523c6da4c8f64a9c9f3ecfd87aaf64c90ee3b7450fafd37138-5bbcac162240b28349a9f9e7deb7d55682be92914bc534818a7e14ab1efc44d2.js",
+          "sha256": "04ea8505f0e5a9523c6da4c8f64a9c9f3ecfd87aaf64c90ee3b7450fafd37138",
+          "bytes": 7544
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-04ea8505f0e5a9523c6da4c8f64a9c9f3ecfd87aaf64c90ee3b7450fafd37138-5bbcac162240b28349a9f9e7deb7d55682be92914bc534818a7e14ab1efc44d2.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-04ea8505f0e5a9523c6da4c8f64a9c9f3ecfd87aaf64c90ee3b7450fafd37138-5bbcac162240b28349a9f9e7deb7d55682be92914bc534818a7e14ab1efc44d2.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-04ea8505f0e5a9523c6da4c8f64a9c9f3ecfd87aaf64c90ee3b7450fafd37138-5bbcac162240b28349a9f9e7deb7d55682be92914bc534818a7e14ab1efc44d2.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-04ea8505f0e5a9523c6da4c8f64a9c9f3ecfd87aaf64c90ee3b7450fafd37138-5bbcac162240b28349a9f9e7deb7d55682be92914bc534818a7e14ab1efc44d2.js",
+        "sha256": "04ea8505f0e5a9523c6da4c8f64a9c9f3ecfd87aaf64c90ee3b7450fafd37138",
+        "bytes": 7544
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "7a4b3a3286209172792945776eda41b691c9d08b46e9b6d200e46e046e18159d",
+      "bytes": 31123,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/[helpCenterIdentifier]/[locale]/tickets-portal/companies/[companyId]/new-ticket/[ticketTypeId]-0ca07803c08d2136.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 2,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-7a4b3a3286209172792945776eda41b691c9d08b46e9b6d200e46e046e18159d-fb787be5d78b67666ddeb779f5d7f4e71eac18072ee633c412550c865051ff5a.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-7a4b3a3286209172792945776eda41b691c9d08b46e9b6d200e46e046e18159d-fb787be5d78b67666ddeb779f5d7f4e71eac18072ee633c412550c865051ff5a.js",
+          "sha256": "7a4b3a3286209172792945776eda41b691c9d08b46e9b6d200e46e046e18159d",
+          "bytes": 31123
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-7a4b3a3286209172792945776eda41b691c9d08b46e9b6d200e46e046e18159d-fb787be5d78b67666ddeb779f5d7f4e71eac18072ee633c412550c865051ff5a.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-7a4b3a3286209172792945776eda41b691c9d08b46e9b6d200e46e046e18159d-fb787be5d78b67666ddeb779f5d7f4e71eac18072ee633c412550c865051ff5a.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-7a4b3a3286209172792945776eda41b691c9d08b46e9b6d200e46e046e18159d-fb787be5d78b67666ddeb779f5d7f4e71eac18072ee633c412550c865051ff5a.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-7a4b3a3286209172792945776eda41b691c9d08b46e9b6d200e46e046e18159d-fb787be5d78b67666ddeb779f5d7f4e71eac18072ee633c412550c865051ff5a.js",
+        "sha256": "7a4b3a3286209172792945776eda41b691c9d08b46e9b6d200e46e046e18159d",
+        "bytes": 31123
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "6299fda457d6049b32ee21231b25a334a6fe7cbef5ee5bbbec6599989d67691c",
+      "bytes": 11636,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/live-data-preview-00a1187b0e013833.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 24,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-6299fda457d6049b32ee21231b25a334a6fe7cbef5ee5bbbec6599989d67691c-618612b0b3dbb7c6f95847ab0d48e02003ffde5aa53c405f922574de82e5d6fd.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-6299fda457d6049b32ee21231b25a334a6fe7cbef5ee5bbbec6599989d67691c-618612b0b3dbb7c6f95847ab0d48e02003ffde5aa53c405f922574de82e5d6fd.js",
+          "sha256": "6299fda457d6049b32ee21231b25a334a6fe7cbef5ee5bbbec6599989d67691c",
+          "bytes": 11636
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-6299fda457d6049b32ee21231b25a334a6fe7cbef5ee5bbbec6599989d67691c-618612b0b3dbb7c6f95847ab0d48e02003ffde5aa53c405f922574de82e5d6fd.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-6299fda457d6049b32ee21231b25a334a6fe7cbef5ee5bbbec6599989d67691c-618612b0b3dbb7c6f95847ab0d48e02003ffde5aa53c405f922574de82e5d6fd.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-6299fda457d6049b32ee21231b25a334a6fe7cbef5ee5bbbec6599989d67691c-618612b0b3dbb7c6f95847ab0d48e02003ffde5aa53c405f922574de82e5d6fd.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-6299fda457d6049b32ee21231b25a334a6fe7cbef5ee5bbbec6599989d67691c-618612b0b3dbb7c6f95847ab0d48e02003ffde5aa53c405f922574de82e5d6fd.js",
+        "sha256": "6299fda457d6049b32ee21231b25a334a6fe7cbef5ee5bbbec6599989d67691c",
+        "bytes": 11636
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "3b3123c1527fbd9e27ca9a4045d37806952b3dc7c8e64b6c4ef8d7e6483b6551",
+      "bytes": 3155,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/not-authorized-16bff774d7da3105.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-3b3123c1527fbd9e27ca9a4045d37806952b3dc7c8e64b6c4ef8d7e6483b6551-e105461a5e5e5e1e6c81dd348dd00b3b7be5e79f44c382427c6462626e526c64.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-3b3123c1527fbd9e27ca9a4045d37806952b3dc7c8e64b6c4ef8d7e6483b6551-e105461a5e5e5e1e6c81dd348dd00b3b7be5e79f44c382427c6462626e526c64.js",
+          "sha256": "3b3123c1527fbd9e27ca9a4045d37806952b3dc7c8e64b6c4ef8d7e6483b6551",
+          "bytes": 3155
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-3b3123c1527fbd9e27ca9a4045d37806952b3dc7c8e64b6c4ef8d7e6483b6551-e105461a5e5e5e1e6c81dd348dd00b3b7be5e79f44c382427c6462626e526c64.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-3b3123c1527fbd9e27ca9a4045d37806952b3dc7c8e64b6c4ef8d7e6483b6551-e105461a5e5e5e1e6c81dd348dd00b3b7be5e79f44c382427c6462626e526c64.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-3b3123c1527fbd9e27ca9a4045d37806952b3dc7c8e64b6c4ef8d7e6483b6551-e105461a5e5e5e1e6c81dd348dd00b3b7be5e79f44c382427c6462626e526c64.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-3b3123c1527fbd9e27ca9a4045d37806952b3dc7c8e64b6c4ef8d7e6483b6551-e105461a5e5e5e1e6c81dd348dd00b3b7be5e79f44c382427c6462626e526c64.js",
+        "sha256": "3b3123c1527fbd9e27ca9a4045d37806952b3dc7c8e64b6c4ef8d7e6483b6551",
+        "bytes": 3155
+      },
+      "provenance": "independent-public-protocol-discovery"
+    },
+    {
+      "sha256": "d7dc5b0360dcd325ececd86fe6c6b4008a7a46c3379f8c13ace660cfdef8c9d4",
+      "bytes": 3214,
+      "source_url": "https://static.intercomassets.com/_next/static/chunks/pages/not-found-8065597acea10de3.js",
+      "advertised_by": "https://www.sonos.com/icr2_appstore",
+      "document_type": "landing-page",
+      "metadata": {
+        "format": "js",
+        "links": [],
+        "warnings": [],
+        "out_of_scope_link_total": 1,
+        "link_scope": "software-distribution"
+      },
+      "publications": {
+        "ReverseTelnet/sonos-firmware-archive": {
+          "status": "verified",
+          "repository": "ReverseTelnet/sonos-firmware-archive",
+          "release_tag": "manifest-snapshots-2026-12-19",
+          "release_asset": "page-d7dc5b0360dcd325ececd86fe6c6b4008a7a46c3379f8c13ace660cfdef8c9d4-40b69915c47044598eba6a52728859d2b5b9fdd65c9d3935538efad375b33bf2.js",
+          "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-d7dc5b0360dcd325ececd86fe6c6b4008a7a46c3379f8c13ace660cfdef8c9d4-40b69915c47044598eba6a52728859d2b5b9fdd65c9d3935538efad375b33bf2.js",
+          "sha256": "d7dc5b0360dcd325ececd86fe6c6b4008a7a46c3379f8c13ace660cfdef8c9d4",
+          "bytes": 3214
+        }
+      },
+      "version": "unknown",
+      "default_version": null,
+      "revision": null,
+      "filename": "page-d7dc5b0360dcd325ececd86fe6c6b4008a7a46c3379f8c13ace660cfdef8c9d4-40b69915c47044598eba6a52728859d2b5b9fdd65c9d3935538efad375b33bf2.js",
+      "release_tag": "manifest-snapshots-2026-12-19",
+      "release_asset": "page-d7dc5b0360dcd325ececd86fe6c6b4008a7a46c3379f8c13ace660cfdef8c9d4-40b69915c47044598eba6a52728859d2b5b9fdd65c9d3935538efad375b33bf2.js",
+      "publication": {
+        "status": "verified",
+        "repository": "ReverseTelnet/sonos-firmware-archive",
+        "release_tag": "manifest-snapshots-2026-12-19",
+        "release_asset": "page-d7dc5b0360dcd325ececd86fe6c6b4008a7a46c3379f8c13ace660cfdef8c9d4-40b69915c47044598eba6a52728859d2b5b9fdd65c9d3935538efad375b33bf2.js",
+        "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/manifest-snapshots-2026-12-19/page-d7dc5b0360dcd325ececd86fe6c6b4008a7a46c3379f8c13ace660cfdef8c9d4-40b69915c47044598eba6a52728859d2b5b9fdd65c9d3935538efad375b33bf2.js",
+        "sha256": "d7dc5b0360dcd325ececd86fe6c6b4008a7a46c3379f8c13ace660cfdef8c9d4",
+        "bytes": 3214
       },
       "provenance": "independent-public-protocol-discovery"
     }
