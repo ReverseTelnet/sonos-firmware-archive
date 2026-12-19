@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T17:58:26.362957+00:00",
+  "updated": "2026-12-19T21:19:59.492081+00:00",
   "discovery": "data/apps/mobile-history-index.json",
   "artifact_total": 112,
   "gap_total": 50,
@@ -17735,9 +17735,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk": {
-        "checked_at": "2026-12-19T12:27:15.397145+00:00",
+        "checked_at": "2026-12-19T21:19:19.766484+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T18:27:15.397145+00:00",
+        "next_attempt_at": "2026-12-20T03:19:19.766484+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk",
           "family": "s2",
@@ -19703,5 +19703,5 @@
   "unpublished_captures": [],
   "last_job_kind": "source",
   "not_found_total": 19,
-  "discovery_error_total": 69
+  "discovery_error_total": 68
 }
