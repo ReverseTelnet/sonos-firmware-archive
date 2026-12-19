@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T17:50:07.138668+00:00",
+  "updated": "2026-12-19T21:20:24.634919+00:00",
   "discovery": "data/apps/desktop-history-index.json",
   "artifact_total": 526,
   "artifacts": [
@@ -14786,7 +14786,7 @@
       "release_asset": "57.23-83121-1-4--20244698b45bb8cd14d2cd5ade4aa322ec518e77c2da23abd256c3a2dd9f7f3e.dmg",
       "acquired_at": "2026-12-12T15:55:02.981219+00:00",
       "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-s1-macos/57.23-83121-1-4--20244698b45bb8cd14d2cd5ade4aa322ec518e77c2da23abd256c3a2dd9f7f3e.dmg",
-      "fetched_from": "https://update.sonos.com/firmware/Prod/57.23-83121-v11.16.2-40G2W5Dpkq-GA-1/57.23-83121-1-4.dmg",
+      "fetched_from": "https://update-software.sonos.com/software/40G2W5Dpkq/Sonos_57.23-83121.dmg",
       "versions": [
         "57.23-83121"
       ],
@@ -19235,7 +19235,7 @@
       "release_asset": "57.23-83121-1-3--907f218e537dd18dd89e76cad10caf48af46a93c1fce749f38d6e9a490bc4a60.exe",
       "acquired_at": "2026-12-12T15:56:21.350106+00:00",
       "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-s1-windows/57.23-83121-1-3--907f218e537dd18dd89e76cad10caf48af46a93c1fce749f38d6e9a490bc4a60.exe",
-      "fetched_from": "https://update.sonos.com/firmware/Prod/57.23-83121-v11.16.2-40G2W5Dpkq-GA-1/57.23-83121-1-3.exe",
+      "fetched_from": "https://update-software.sonos.com/software/40G2W5Dpkq/Sonos_57.23-83121.exe",
       "versions": [
         "57.23-83121",
         "57.23.83121"
@@ -87492,9 +87492,9 @@
         "release_asset": "57.23-83121-1-4--20244698b45bb8cd14d2cd5ade4aa322ec518e77c2da23abd256c3a2dd9f7f3e.dmg"
       },
       "https://update-software.sonos.com/software/40G2W5Dpkq/Sonos_57.23-83121.dmg": {
-        "checked_at": "2026-12-19T12:28:03.356193+00:00",
+        "checked_at": "2026-12-19T21:19:36.407274+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T18:28:03.356193+00:00",
+        "next_attempt_at": "2026-12-20T03:19:36.407274+00:00",
         "candidate": {
           "family": "s1",
           "platform": "macos",
@@ -90460,9 +90460,9 @@
         "release_asset": "57.23-83121-1-3--907f218e537dd18dd89e76cad10caf48af46a93c1fce749f38d6e9a490bc4a60.exe"
       },
       "https://update-software.sonos.com/software/40G2W5Dpkq/Sonos_57.23-83121.exe": {
-        "checked_at": "2026-12-19T12:28:04.533245+00:00",
+        "checked_at": "2026-12-19T21:19:37.201901+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T18:28:04.533245+00:00",
+        "next_attempt_at": "2026-12-20T03:19:37.201901+00:00",
         "candidate": {
           "family": "s1",
           "platform": "windows",
@@ -90497,9 +90497,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "package-metadata:854ea5eea32343eaaf1fafdba6324b4658a002a1a5a9d529f40c38cf638e9b57": {
-        "checked_at": "2026-12-19T12:28:05.043212+00:00",
+        "checked_at": "2026-12-19T21:19:37.426495+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T18:28:05.043212+00:00",
+        "next_attempt_at": "2026-12-20T03:19:37.426495+00:00",
         "candidate": {
           "family": "s1",
           "platform": "windows",
@@ -92891,9 +92891,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "https://update-software.sonos.com/software/vHbjDs9q4X/Sonos_90.0-82050.dmg": {
-        "checked_at": "2026-12-19T12:28:00.682915+00:00",
+        "checked_at": "2026-12-19T21:19:34.682914+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T18:28:00.682915+00:00",
+        "next_attempt_at": "2026-12-20T03:19:34.682914+00:00",
         "candidate": {
           "family": "s2",
           "platform": "macos",
@@ -92929,9 +92929,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "package-metadata:0551a46a3a19ec52e79d166cf19ae4d9d990b442241e727e73972251a320afa7": {
-        "checked_at": "2026-12-19T12:28:05.913802+00:00",
+        "checked_at": "2026-12-19T21:19:38.018640+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T18:28:05.913802+00:00",
+        "next_attempt_at": "2026-12-20T03:19:38.018640+00:00",
         "candidate": {
           "family": "s2",
           "platform": "macos",
@@ -97315,9 +97315,9 @@
         }
       },
       "https://update-software.sonos.com/software/rT0797IawE/Sonos_90.0-77070.exe": {
-        "checked_at": "2026-12-19T12:28:02.037466+00:00",
+        "checked_at": "2026-12-19T21:19:35.519726+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T18:28:02.037466+00:00",
+        "next_attempt_at": "2026-12-20T03:19:35.519726+00:00",
         "candidate": {
           "family": "s2",
           "platform": "windows",
@@ -97353,9 +97353,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "package-metadata:d2dded2d7775ea94bf763921eb11d92535f2a9816b948bac7d87ec22242586dc": {
-        "checked_at": "2026-12-19T12:28:06.606433+00:00",
+        "checked_at": "2026-12-19T21:19:38.613386+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-19T18:28:06.606433+00:00",
+        "next_attempt_at": "2026-12-20T03:19:38.613386+00:00",
         "candidate": {
           "family": "s2",
           "platform": "windows",
