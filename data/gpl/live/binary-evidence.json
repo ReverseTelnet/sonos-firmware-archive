@@ -137,7 +137,7 @@
     }
   },
   "schema_version": 1,
-  "updated": "2026-12-19T18:07:47.526705+00:00",
+  "updated": "2026-12-20T00:59:53.422517+00:00",
   "version_evidence": {},
   "repositories": {
     "BookCatKid/sonos-firmware-archive": {
@@ -61174,214 +61174,119 @@
         "error": "GitHub Release download unavailable: apps-fireos-s2/28.1-86171-1-11--13f78fd49935fc28af91e1947389e487d44862c009991b34a6948da1aeb04551.apk"
       },
       "74a71e964bfc9eb66da33845648ca5f62e0b2388d974f560d00c855cd438962d": {
-        "checked_at": "2026-12-19T18:07:38.476549+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:38.476549+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "284b23679e87643f2a888846f8a8987074ea350c65618098a5b4201211cce5b5",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--base--74a71e964bfc9eb66da33845648ca5f62e0b2388d974f560d00c855cd438962d.apk"
+        "bytes_scanned": 45032545
       },
       "2aced9b18846ce169835013d7dd749b0b5a3c180c10442892b999742b0b06c1f": {
-        "checked_at": "2026-12-19T18:07:38.991199+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:38.991199+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "cf9c19663aca70e55e177954bd8c8534254852bc38dcf258aa881540bae996f2",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.armeabi_v7a--2aced9b18846ce169835013d7dd749b0b5a3c180c10442892b999742b0b06c1f.apk"
+        "bytes_scanned": 55315276
       },
       "9e4381b92d261c4f990a5b9604f862ac2e9e19ddd1eb6be6c90835b7d23443f0": {
-        "checked_at": "2026-12-19T18:07:39.305486+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:39.305486+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "ff4ff5159d1b8340f37c327563097490e1034df9a3583ffbf7d35234f97bfc42",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.de--9e4381b92d261c4f990a5b9604f862ac2e9e19ddd1eb6be6c90835b7d23443f0.apk"
+        "bytes_scanned": 1136
       },
       "f9f9ab1388ae81330fd4788586dba17162c0a3b03bbe2f63fd7dc8e0ff76e94b": {
-        "checked_at": "2026-12-19T18:07:39.620108+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:39.620108+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "22d5f8c51dc05481df1aecf1cc00be0b1e19ca583ce617ae079c093fe439d3aa",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.es--f9f9ab1388ae81330fd4788586dba17162c0a3b03bbe2f63fd7dc8e0ff76e94b.apk"
+        "bytes_scanned": 1136
       },
       "5a69662705ef3c753c8eb86e36c3a49000ba4f5fcb0e4f121b0222f7a55dc8ec": {
-        "checked_at": "2026-12-19T18:07:39.934872+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:39.934872+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "ea4abd3fbe31a9210c6b9a400210e74e572ea9e6a993b20c592ae76af7fbd6b5",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.fr--5a69662705ef3c753c8eb86e36c3a49000ba4f5fcb0e4f121b0222f7a55dc8ec.apk"
+        "bytes_scanned": 1136
       },
       "82827c140c4178fd0f29b876a745cfba2be11d418998bf55142c646bc6bbc8e7": {
-        "checked_at": "2026-12-19T18:07:40.349697+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:40.349697+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "f48a4905fdfa1080db8ef91057e6138ce34dd15627249f5c94f67d6d105d2eb4",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.it--82827c140c4178fd0f29b876a745cfba2be11d418998bf55142c646bc6bbc8e7.apk"
+        "bytes_scanned": 1136
       },
       "0465bc4a53e20f89675eefe0de11f65037d67ec41b9adc86756d98e8364d21a3": {
-        "checked_at": "2026-12-19T18:07:40.673271+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:40.673271+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "1052347c9eca67cd6f887cc623671fc7e25168dd85122715b102552fc039c2d0",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.ja--0465bc4a53e20f89675eefe0de11f65037d67ec41b9adc86756d98e8364d21a3.apk"
+        "bytes_scanned": 1136
       },
       "e6f5dfcb75d079455bcb513f31524e84ff92bccca45c69ccfc47e145d64c0f4a": {
-        "checked_at": "2026-12-19T18:07:40.987487+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:40.987487+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "97ab32df72ac9ee3a76471176378f47676faed3c75ea3dbf1b8d9ceb90c756d8",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.ko--e6f5dfcb75d079455bcb513f31524e84ff92bccca45c69ccfc47e145d64c0f4a.apk"
+        "bytes_scanned": 1136
       },
       "5f71023d43d9551345bf43502728a525a44d30b66de3f83f1fad4eb69b0e679a": {
-        "checked_at": "2026-12-19T18:07:41.502083+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:41.502083+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "5d9fcab1c2d7a34e034d32bb819acf118f924b0d39624806414497c9d59a8843",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.mdpi--5f71023d43d9551345bf43502728a525a44d30b66de3f83f1fad4eb69b0e679a.apk"
+        "bytes_scanned": 34448
       },
       "6a60da76765394e11f7d572e6a2558cfde3d95c34a6d3534bf2f8571315e4601": {
-        "checked_at": "2026-12-19T18:07:41.818632+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:41.818632+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "763932c8e785e4e7b5b6b25aff6336e5c9683388910c3ef3e607ae878662fc2d",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.pt--6a60da76765394e11f7d572e6a2558cfde3d95c34a6d3534bf2f8571315e4601.apk"
+        "bytes_scanned": 1136
       },
       "1fdd2bd28798f4515afa85265c2fb71b3c6ea6acec9b8021b7f1ea6a49fb7184": {
-        "checked_at": "2026-12-19T18:07:42.133344+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:42.133344+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "ff351284395f95b99ba0655e30b196902658ef3a8b2f72a9ecf4e20c6be8ceed",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.ru--1fdd2bd28798f4515afa85265c2fb71b3c6ea6acec9b8021b7f1ea6a49fb7184.apk"
+        "bytes_scanned": 1136
       },
       "fa04d5cca599f344305cacdc5aa1bca349da3959834ecef7f6ce0dda00a60704": {
-        "checked_at": "2026-12-19T18:07:42.447839+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:42.447839+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "deff01c7e3520a9b75be7e844938c39bedc331c46ad4a653153c59660056b1b0",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.tr--fa04d5cca599f344305cacdc5aa1bca349da3959834ecef7f6ce0dda00a60704.apk"
+        "bytes_scanned": 1136
       },
       "adf730d5956152920b5d99a6bdbe2c98f40d6e6e82afa0df633e6db7ee08e6b6": {
-        "checked_at": "2026-12-19T18:07:42.761516+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:42.761516+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "db0a0e2ff41a6ece1088f165e2bb2089c1f4469df9d4ef608e2ae153f7050fd1",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.zh--adf730d5956152920b5d99a6bdbe2c98f40d6e6e82afa0df633e6db7ee08e6b6.apk"
+        "bytes_scanned": 1136
       },
       "5e082685bb56d96fe8dbe7fc2f37cf4bfc616833a1d6119d225da6d9e18dcdfb": {
-        "checked_at": "2026-12-19T18:07:43.175904+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:43.175904+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "faf3ecbc969bb31965055d9d02f73b2e00d261d5ff52e883a024fee94cd7c548",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--manifest--5e082685bb56d96fe8dbe7fc2f37cf4bfc616833a1d6119d225da6d9e18dcdfb.json"
+        "bytes_scanned": 2349
       },
       "d0473184ea663953b95f7a280d89844fcddd26c62126d6a90a3478219e40d1bc": {
-        "checked_at": "2026-12-19T18:07:43.590242+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:43.590242+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "90587d53ff8f55442d3514b678c6b348b221c2f5a5587a37155f706e744173df",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--complete--d0473184ea663953b95f7a280d89844fcddd26c62126d6a90a3478219e40d1bc.xapk"
+        "bytes_scanned": 244780138
       },
       "08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617": {
-        "checked_at": "2026-12-19T18:07:45.739095+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:45.739095+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "0d42fa071db22c539f68e22a604938220aea9558ecf0a75dcb36870f463fd017",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-fireos-s2/28.1-85280-1-11--08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617.apk"
+        "bytes_scanned": 13562330
       },
       "52da6cd8ed1602ff3af4f61d570b6d60703767d27976fd1a811f1fb211c902e8": {
-        "checked_at": "2026-12-19T18:07:46.053129+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:46.053129+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "c830da0d83ef183897b8c2df152f7c191e16919b848486de8346acf05b329f63",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-fireos-s2/28.1-82291-1-11--52da6cd8ed1602ff3af4f61d570b6d60703767d27976fd1a811f1fb211c902e8.apk"
+        "bytes_scanned": 12832827
       },
       "bb2c669084267a9401e8bff216166ffe8c122d70cd7c458ed50d0b50a257eb52": {
-        "checked_at": "2026-12-19T18:07:46.467491+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:46.467491+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "fd4099ce3327a411f2b4c8575f75a3fb7aba3252a452b8aaa5b02428202eab63",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-fireos-s2/28.1-83040-1-11--bb2c669084267a9401e8bff216166ffe8c122d70cd7c458ed50d0b50a257eb52.apk"
+        "bytes_scanned": 12832843
       },
       "cbe5a52c410fd16ceedb278a2238d0c229824d7617b6de195860787bb988210c": {
-        "checked_at": "2026-12-19T18:07:46.781736+00:00",
-        "consecutive_failures": 3,
-        "next_attempt_at": "2026-12-19T22:07:46.781736+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "ea5f9b8a710d4e9bafc6470771133538d106b52c67c6c131a9da080fb34b5de6",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-fireos-s2/28.1-85100-1-11--cbe5a52c410fd16ceedb278a2238d0c229824d7617b6de195860787bb988210c.apk"
+        "bytes_scanned": 13560679
       },
       "2651d645b9587b21ea4fdfed73b0b535909e82057364968f6df077a1c7b8f0d2": {
-        "checked_at": "2026-12-19T18:07:47.096480+00:00",
-        "consecutive_failures": 2,
-        "next_attempt_at": "2026-12-19T20:07:47.096480+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "d1d4842e531fd67d2d140935801dbde26f31ebb5050b6c6e79160ef62b9a3d4e",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: firmware-unknown/round_dfu_2.8.36-4c1cc2bbb-prod--2651d645b9587b21ea4fdfed73b0b535909e82057364968f6df077a1c7b8f0d2.bin"
+        "bytes_scanned": 5346348
       },
       "a03d75cba8877c06ea6b8eb35d75416bdd2c3445b03987269eb86f8a3c076ace": {
-        "checked_at": "2026-12-19T18:07:47.510287+00:00",
-        "consecutive_failures": 1,
-        "next_attempt_at": "2026-12-19T19:07:47.510287+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "cccd444f02ae7b3e3f5989bf2e9dc2d75fdfcd605fdc5323c4127fca6e89cadf",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: firmware-86.10-81100/86.10-81100-1-8--a03d75cba8877c06ea6b8eb35d75416bdd2c3445b03987269eb86f8a3c076ace.upd"
+        "bytes_scanned": 21290793
+      },
+      "b3e9f1be7c4761b1a5bb99149add83b32eb63bd1239a097001ae1b461c0cb55a": {
+        "status": "scanned",
+        "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
+        "bytes_scanned": 33845219
+      },
+      "95cbdb83b597e8278cccb1c286eebb463daaf6b6daa3d3adb3bdcd55a99d100e": {
+        "status": "scanned",
+        "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
+        "bytes_scanned": 53594536
       }
     }
   },
@@ -61391,72 +61296,12 @@
     }
   },
   "repository": "ReverseTelnet/sonos-firmware-archive",
-  "attempted_this_run": 1545,
-  "pending_total": 1545,
+  "attempted_this_run": 23,
+  "pending_total": 1524,
   "errors": [
     {
       "sha256": "bf5a5bb225804b2a3ddf82389fc5d2662018145658866bcb9619bfe1e4354c7c",
       "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--icon--bf5a5bb225804b2a3ddf82389fc5d2662018145658866bcb9619bfe1e4354c7c.png"
-    },
-    {
-      "sha256": "74a71e964bfc9eb66da33845648ca5f62e0b2388d974f560d00c855cd438962d",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--base--74a71e964bfc9eb66da33845648ca5f62e0b2388d974f560d00c855cd438962d.apk"
-    },
-    {
-      "sha256": "2aced9b18846ce169835013d7dd749b0b5a3c180c10442892b999742b0b06c1f",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.armeabi_v7a--2aced9b18846ce169835013d7dd749b0b5a3c180c10442892b999742b0b06c1f.apk"
-    },
-    {
-      "sha256": "9e4381b92d261c4f990a5b9604f862ac2e9e19ddd1eb6be6c90835b7d23443f0",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.de--9e4381b92d261c4f990a5b9604f862ac2e9e19ddd1eb6be6c90835b7d23443f0.apk"
-    },
-    {
-      "sha256": "f9f9ab1388ae81330fd4788586dba17162c0a3b03bbe2f63fd7dc8e0ff76e94b",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.es--f9f9ab1388ae81330fd4788586dba17162c0a3b03bbe2f63fd7dc8e0ff76e94b.apk"
-    },
-    {
-      "sha256": "5a69662705ef3c753c8eb86e36c3a49000ba4f5fcb0e4f121b0222f7a55dc8ec",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.fr--5a69662705ef3c753c8eb86e36c3a49000ba4f5fcb0e4f121b0222f7a55dc8ec.apk"
-    },
-    {
-      "sha256": "82827c140c4178fd0f29b876a745cfba2be11d418998bf55142c646bc6bbc8e7",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.it--82827c140c4178fd0f29b876a745cfba2be11d418998bf55142c646bc6bbc8e7.apk"
-    },
-    {
-      "sha256": "0465bc4a53e20f89675eefe0de11f65037d67ec41b9adc86756d98e8364d21a3",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.ja--0465bc4a53e20f89675eefe0de11f65037d67ec41b9adc86756d98e8364d21a3.apk"
-    },
-    {
-      "sha256": "e6f5dfcb75d079455bcb513f31524e84ff92bccca45c69ccfc47e145d64c0f4a",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.ko--e6f5dfcb75d079455bcb513f31524e84ff92bccca45c69ccfc47e145d64c0f4a.apk"
-    },
-    {
-      "sha256": "5f71023d43d9551345bf43502728a525a44d30b66de3f83f1fad4eb69b0e679a",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.mdpi--5f71023d43d9551345bf43502728a525a44d30b66de3f83f1fad4eb69b0e679a.apk"
-    },
-    {
-      "sha256": "6a60da76765394e11f7d572e6a2558cfde3d95c34a6d3534bf2f8571315e4601",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.pt--6a60da76765394e11f7d572e6a2558cfde3d95c34a6d3534bf2f8571315e4601.apk"
-    },
-    {
-      "sha256": "1fdd2bd28798f4515afa85265c2fb71b3c6ea6acec9b8021b7f1ea6a49fb7184",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.ru--1fdd2bd28798f4515afa85265c2fb71b3c6ea6acec9b8021b7f1ea6a49fb7184.apk"
-    },
-    {
-      "sha256": "fa04d5cca599f344305cacdc5aa1bca349da3959834ecef7f6ce0dda00a60704",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.tr--fa04d5cca599f344305cacdc5aa1bca349da3959834ecef7f6ce0dda00a60704.apk"
-    },
-    {
-      "sha256": "adf730d5956152920b5d99a6bdbe2c98f40d6e6e82afa0df633e6db7ee08e6b6",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--split-config.zh--adf730d5956152920b5d99a6bdbe2c98f40d6e6e82afa0df633e6db7ee08e6b6.apk"
-    },
-    {
-      "sha256": "5e082685bb56d96fe8dbe7fc2f37cf4bfc616833a1d6119d225da6d9e18dcdfb",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--manifest--5e082685bb56d96fe8dbe7fc2f37cf4bfc616833a1d6119d225da6d9e18dcdfb.json"
-    },
-    {
-      "sha256": "d0473184ea663953b95f7a280d89844fcddd26c62126d6a90a3478219e40d1bc",
-      "error": "GitHub Release download unavailable: apps-google-play-recovery-s2/com.sonos.acr2--92.01.7-release+20261209.fe0834b--complete--d0473184ea663953b95f7a280d89844fcddd26c62126d6a90a3478219e40d1bc.xapk"
     },
     {
       "sha256": "d61f848df3f232ce1f42df177af45fc8474f68088d5e999399db3a7594db82cb",
@@ -61599,24 +61444,8 @@
       "error": "GitHub Release download unavailable: firmware-unknown/Sonos_92.01.7--b041b7f3fa5e88b2937bcdc635d8306972fc62b7486524706b1d626a33c31a6e.apk"
     },
     {
-      "sha256": "08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617",
-      "error": "GitHub Release download unavailable: apps-fireos-s2/28.1-85280-1-11--08e180c4cf5d2e990c3099148c330d8e8a4f2e1b3c1b37aabb8e6e15da5a8617.apk"
-    },
-    {
       "sha256": "13f78fd49935fc28af91e1947389e487d44862c009991b34a6948da1aeb04551",
       "error": "GitHub Release download unavailable: apps-fireos-s2/28.1-86171-1-11--13f78fd49935fc28af91e1947389e487d44862c009991b34a6948da1aeb04551.apk"
-    },
-    {
-      "sha256": "52da6cd8ed1602ff3af4f61d570b6d60703767d27976fd1a811f1fb211c902e8",
-      "error": "GitHub Release download unavailable: apps-fireos-s2/28.1-82291-1-11--52da6cd8ed1602ff3af4f61d570b6d60703767d27976fd1a811f1fb211c902e8.apk"
-    },
-    {
-      "sha256": "bb2c669084267a9401e8bff216166ffe8c122d70cd7c458ed50d0b50a257eb52",
-      "error": "GitHub Release download unavailable: apps-fireos-s2/28.1-83040-1-11--bb2c669084267a9401e8bff216166ffe8c122d70cd7c458ed50d0b50a257eb52.apk"
-    },
-    {
-      "sha256": "cbe5a52c410fd16ceedb278a2238d0c229824d7617b6de195860787bb988210c",
-      "error": "GitHub Release download unavailable: apps-fireos-s2/28.1-85100-1-11--cbe5a52c410fd16ceedb278a2238d0c229824d7617b6de195860787bb988210c.apk"
     },
     {
       "sha256": "c99c3d7ee78e51d9ffd40cf743f261e4fe21986fc5f5815588d3969b23cc2f39",
@@ -67561,14 +67390,6 @@
     {
       "sha256": "4657ba7af1d31fa1a24d0cbcd46a9a357b8f23c33e5607c7854aa5d8b46f02c1",
       "error": "GitHub Release download unavailable: firmware-80.1-56190/android.html"
-    },
-    {
-      "sha256": "a03d75cba8877c06ea6b8eb35d75416bdd2c3445b03987269eb86f8a3c076ace",
-      "error": "GitHub Release download unavailable: firmware-86.10-81100/86.10-81100-1-8--a03d75cba8877c06ea6b8eb35d75416bdd2c3445b03987269eb86f8a3c076ace.upd"
-    },
-    {
-      "sha256": "2651d645b9587b21ea4fdfed73b0b535909e82057364968f6df077a1c7b8f0d2",
-      "error": "GitHub Release download unavailable: firmware-unknown/round_dfu_2.8.36-4c1cc2bbb-prod--2651d645b9587b21ea4fdfed73b0b535909e82057364968f6df077a1c7b8f0d2.bin"
     },
     {
       "sha256": "600f085b3ab168e5caae12e074882ef9c38ed02bdc6aefa3e6fe8b0ccc06da5a",
