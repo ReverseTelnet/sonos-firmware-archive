@@ -48968,7 +48968,7 @@
   "observed_variants": {},
   "sdk_hints": [],
   "cooldown_failures": 0,
-  "updated": "2026-12-20T13:21:11.210060+00:00",
+  "updated": "2026-12-20T18:22:56.874118+00:00",
   "pending_selectors": [
     {
       "package": "com.sonos.acr",
@@ -70227,20 +70227,7 @@
   "attempt_total": 3569,
   "archived_total": 75,
   "failed_total": 0,
-  "discovery_errors": [
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    }
-  ],
+  "discovery_errors": [],
   "pending_total": 3494,
   "status": "partial",
   "discovery_pending_total": 0,
