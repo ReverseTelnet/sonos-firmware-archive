@@ -4,7 +4,7 @@
   "provider": "firmware",
   "status": "partial",
   "executed": true,
-  "started_at": "2026-12-20T00:59:25.380334+00:00",
+  "started_at": "2026-12-20T06:20:30.890179+00:00",
   "steps": [
     {
       "name": "archive-historical-firmware",
@@ -24,7 +24,7 @@
       "name": "discover_firmware",
       "status": "partial",
       "exit_code": 0,
-      "output_tail": "manifests=172 candidates=5658 checked=3332 pending=142319\n",
+      "output_tail": "manifests=172 candidates=5658 checked=3332 pending=155877\n",
       "source_status": "partial"
     }
   ],
@@ -39,6 +39,6 @@
       "reason": "source reports incomplete work"
     }
   ],
-  "finished_at": "2026-12-20T05:00:18.587244+00:00",
-  "next_due": "2026-12-20T06:00:18.587244+00:00"
+  "finished_at": "2026-12-20T10:21:13.932280+00:00",
+  "next_due": "2026-12-20T11:21:13.932280+00:00"
 }
