@@ -114229,9 +114229,9 @@
           }
         },
         "63.2-90210-1-17": {
-          "checked_at": "2026-12-19T12:44:31.263402+00:00",
-          "consecutive_failures": 7,
-          "next_attempt_at": "2026-12-20T12:44:31.263402+00:00",
+          "checked_at": "2026-12-20T13:37:14.074819+00:00",
+          "consecutive_failures": 8,
+          "next_attempt_at": "2026-12-21T13:37:14.074819+00:00",
           "status": "failed",
           "revision": {
             "source_sha256": "f3941376658fb55eebc934935466bc08c37ac67954dfaf972c1572e6e41b568b",
@@ -115203,9 +115203,9 @@
           }
         },
         "70.1-34112-1-17": {
-          "checked_at": "2026-12-19T12:44:31.706195+00:00",
-          "consecutive_failures": 7,
-          "next_attempt_at": "2026-12-20T12:44:31.706195+00:00",
+          "checked_at": "2026-12-20T13:37:14.416606+00:00",
+          "consecutive_failures": 8,
+          "next_attempt_at": "2026-12-21T13:37:14.416606+00:00",
           "status": "failed",
           "revision": {
             "source_sha256": "1f4be4c0fec2c130ea9e5915c94b9acdaca5f83f59b16a5e39585030a0b72ce4",
@@ -119313,9 +119313,9 @@
           }
         },
         "86.10-81100-1-17": {
-          "checked_at": "2026-12-19T12:44:32.149298+00:00",
-          "consecutive_failures": 7,
-          "next_attempt_at": "2026-12-20T12:44:32.149298+00:00",
+          "checked_at": "2026-12-20T13:37:14.858732+00:00",
+          "consecutive_failures": 8,
+          "next_attempt_at": "2026-12-21T13:37:14.858732+00:00",
           "status": "failed",
           "revision": {
             "source_sha256": "ce3733fa8174d948d1e8b05a5680e9d93784c640349d81069b6c8586209fd75f",
