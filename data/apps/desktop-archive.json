@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T21:20:24.634919+00:00",
+  "updated": "2026-12-20T00:59:56.007944+00:00",
   "discovery": "data/apps/desktop-history-index.json",
   "artifact_total": 526,
   "artifacts": [
@@ -78849,9 +78849,9 @@
         "error": "Common Crawl original Content-Length does not match its payload"
       },
       "commoncrawl:72848acde56fd502ec083dbc359c60cfdbf751b51b514d4f4a277b95274a1074": {
-        "checked_at": "2026-12-19T00:31:18.157356+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T00:31:18.157356+00:00",
+        "checked_at": "2026-12-20T00:59:45.103257+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T00:59:45.103257+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/mac/mdcr/SonosDesktopController32.dmg",
           "family": "legacy",
@@ -78880,9 +78880,9 @@
         "error": "Common Crawl original Content-Length does not match its payload"
       },
       "commoncrawl:f4d8569fd605bde935e0e3846d6d599fcf253a3da0aac6dcc2e8f1cbaebffa66": {
-        "checked_at": "2026-12-19T00:31:18.362089+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T00:31:18.362089+00:00",
+        "checked_at": "2026-12-20T00:59:45.311680+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T00:59:45.311680+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/mac/mdcr/SonosDesktopController362.dmg",
           "family": "legacy",
@@ -78911,9 +78911,9 @@
         "error": "Common Crawl original Content-Length does not match its payload"
       },
       "commoncrawl:4620ab6fc8f17810e843ed308831d15238a0527d32ee159405f8c3d7ff15af29": {
-        "checked_at": "2026-12-19T00:31:17.776867+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T00:31:17.776867+00:00",
+        "checked_at": "2026-12-20T00:59:44.865340+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T00:59:44.865340+00:00",
         "candidate": {
           "url": "https://update.sonos.com/software/mac/mdcr/SonosDesktopController37g.dmg",
           "family": "legacy",
@@ -111422,7 +111422,7 @@
         "length": "2083602"
       },
       "reason": "Common Crawl original Content-Length does not match its payload",
-      "checked_at": "2026-12-19T00:31:18.157356+00:00"
+      "checked_at": "2026-12-20T00:59:45.103257+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/mac/mdcr/SonosDesktopController362.dmg",
@@ -111444,7 +111444,7 @@
         "length": "524537"
       },
       "reason": "Common Crawl original Content-Length does not match its payload",
-      "checked_at": "2026-12-19T00:31:18.362089+00:00"
+      "checked_at": "2026-12-20T00:59:45.311680+00:00"
     },
     {
       "url": "https://update.sonos.com/software/mac/mdcr/SonosDesktopController37g.dmg",
@@ -111466,7 +111466,7 @@
         "length": "2089946"
       },
       "reason": "Common Crawl original Content-Length does not match its payload",
-      "checked_at": "2026-12-19T00:31:17.776867+00:00"
+      "checked_at": "2026-12-20T00:59:44.865340+00:00"
     },
     {
       "family": "s2",

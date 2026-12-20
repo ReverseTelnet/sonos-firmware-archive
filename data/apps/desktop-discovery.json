@@ -7,7 +7,7 @@
     "errors": []
   },
   "schema_version": 1,
-  "checked": "2026-12-19T21:19:33.531602+00:00",
+  "checked": "2026-12-20T00:59:44.386560+00:00",
   "sources": [
     "microsoft/winget-pkgs",
     "Homebrew/homebrew-cask",
