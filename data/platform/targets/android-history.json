@@ -4,7 +4,7 @@
   "provider": "android-history",
   "status": "partial",
   "executed": true,
-  "started_at": "2026-12-20T06:22:01.376109+00:00",
+  "started_at": "2026-12-20T13:20:06.295355+00:00",
   "steps": [
     {
       "name": "sweep_android_store_history",
@@ -21,6 +21,6 @@
       "reason": "source reports incomplete work"
     }
   ],
-  "finished_at": "2026-12-20T06:22:02.060348+00:00",
-  "next_due": "2026-12-20T07:22:02.060348+00:00"
+  "finished_at": "2026-12-20T13:20:06.988062+00:00",
+  "next_due": "2026-12-20T14:20:06.988062+00:00"
 }
