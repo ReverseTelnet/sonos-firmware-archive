@@ -47627,9 +47627,9 @@
   ],
   "discovery": {
     "com.sonos.acr2|arm64|Pv": {
-      "checked_at": "2026-12-20T06:20:50.557721+00:00",
+      "checked_at": "2026-12-20T13:21:10.572641+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:50.557721+00:00",
+      "next_attempt_at": "2026-12-20T19:21:10.572641+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47643,9 +47643,9 @@
       ]
     },
     "com.sonos.acr|arm64|Pv": {
-      "checked_at": "2026-12-20T06:20:33.309704+00:00",
+      "checked_at": "2026-12-20T13:20:57.323693+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:33.309704+00:00",
+      "next_attempt_at": "2026-12-20T19:20:57.323693+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47659,9 +47659,9 @@
       ]
     },
     "com.sonos.acr2|armv7|XK": {
-      "checked_at": "2026-12-20T06:20:49.084343+00:00",
+      "checked_at": "2026-12-20T13:21:09.570341+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:49.084343+00:00",
+      "next_attempt_at": "2026-12-20T19:21:09.570341+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -47675,9 +47675,9 @@
       ]
     },
     "com.sonos.acr|armv7|XK": {
-      "checked_at": "2026-12-20T06:20:34.102037+00:00",
-      "consecutive_failures": 1,
-      "next_attempt_at": "2026-12-20T07:20:34.102037+00:00",
+      "checked_at": "2026-12-20T13:20:57.873836+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-20T19:20:57.873836+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -47688,13 +47688,12 @@
           "version_selector": "572383121",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|x86_64|x8": {
-      "checked_at": "2026-12-20T06:20:49.720504+00:00",
-      "consecutive_failures": 1,
-      "next_attempt_at": "2026-12-20T07:20:49.720504+00:00",
+      "checked_at": "2026-12-20T13:21:09.690202+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-20T19:21:09.690202+00:00",
       "versions": [
         {
           "arch": "x86_64",
@@ -47705,13 +47704,12 @@
           "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|x86_64|x8": {
-      "checked_at": "2026-12-19T17:40:01.471925+00:00",
-      "consecutive_failures": 5,
-      "next_attempt_at": "2026-12-20T09:40:01.471925+00:00",
+      "checked_at": "2026-12-20T13:20:51.122299+00:00",
+      "consecutive_failures": 6,
+      "next_attempt_at": "2026-12-21T13:20:51.122299+00:00",
       "versions": [
         {
           "arch": "x86_64",
@@ -47726,9 +47724,9 @@
       "error": "GooglePlayAnonymousListingUnavailable"
     },
     "com.sonos.acr2|x86|x8": {
-      "checked_at": "2026-12-20T00:59:21.567320+00:00",
+      "checked_at": "2026-12-20T13:20:51.353383+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T06:59:21.567320+00:00",
+      "next_attempt_at": "2026-12-20T19:20:51.353383+00:00",
       "versions": [
         {
           "arch": "x86",
@@ -47742,9 +47740,9 @@
       ]
     },
     "com.sonos.acr|x86|x8": {
-      "checked_at": "2026-12-19T17:40:01.638949+00:00",
-      "consecutive_failures": 5,
-      "next_attempt_at": "2026-12-20T09:40:01.638949+00:00",
+      "checked_at": "2026-12-20T13:20:51.221865+00:00",
+      "consecutive_failures": 6,
+      "next_attempt_at": "2026-12-21T13:20:51.221865+00:00",
       "versions": [
         {
           "arch": "x86",
@@ -47771,9 +47769,9 @@
       "error": "GooglePlayAnonymousListingUnavailable"
     },
     "com.sonos.acr2|arm64|D2": {
-      "checked_at": "2026-12-20T06:20:34.943223+00:00",
+      "checked_at": "2026-12-20T13:20:57.991859+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:34.943223+00:00",
+      "next_attempt_at": "2026-12-20T19:20:57.991859+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47787,9 +47785,9 @@
       ]
     },
     "com.sonos.acr|arm64|D2": {
-      "checked_at": "2026-12-20T00:59:22.098564+00:00",
+      "checked_at": "2026-12-20T13:20:51.816274+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T06:59:22.098564+00:00",
+      "next_attempt_at": "2026-12-20T19:20:51.816274+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47803,9 +47801,9 @@
       ]
     },
     "com.sonos.acr2|armv7|Gj": {
-      "checked_at": "2026-12-20T06:20:31.830934+00:00",
+      "checked_at": "2026-12-20T13:20:55.558201+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:31.830934+00:00",
+      "next_attempt_at": "2026-12-20T19:20:55.558201+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -47819,9 +47817,9 @@
       ]
     },
     "com.sonos.acr|armv7|Gj": {
-      "checked_at": "2026-12-20T06:20:50.676966+00:00",
+      "checked_at": "2026-12-20T13:21:10.670228+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:50.676966+00:00",
+      "next_attempt_at": "2026-12-20T19:21:10.670228+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -47835,9 +47833,9 @@
       ]
     },
     "com.sonos.acr2|x86_64|7M": {
-      "checked_at": "2026-12-20T06:20:32.653151+00:00",
+      "checked_at": "2026-12-20T13:20:56.692602+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:32.653151+00:00",
+      "next_attempt_at": "2026-12-20T19:20:56.692602+00:00",
       "versions": [
         {
           "arch": "x86_64",
@@ -47851,9 +47849,9 @@
       ]
     },
     "com.sonos.acr|x86_64|7M": {
-      "checked_at": "2026-12-20T06:20:35.304145+00:00",
+      "checked_at": "2026-12-20T13:20:58.311574+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:35.304145+00:00",
+      "next_attempt_at": "2026-12-20T19:20:58.311574+00:00",
       "versions": [
         {
           "arch": "x86_64",
@@ -47867,9 +47865,9 @@
       ]
     },
     "com.sonos.acr2|x86|7M": {
-      "checked_at": "2026-12-20T06:20:35.459621+00:00",
+      "checked_at": "2026-12-20T13:20:58.423993+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:35.459621+00:00",
+      "next_attempt_at": "2026-12-20T19:20:58.423993+00:00",
       "versions": [
         {
           "arch": "x86",
@@ -47883,9 +47881,9 @@
       ]
     },
     "com.sonos.acr|x86|7M": {
-      "checked_at": "2026-12-20T06:20:35.823284+00:00",
+      "checked_at": "2026-12-20T13:20:58.506247+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:35.823284+00:00",
+      "next_attempt_at": "2026-12-20T19:20:58.506247+00:00",
       "versions": [
         {
           "arch": "x86",
@@ -47899,9 +47897,9 @@
       ]
     },
     "com.sonos.acr2|arm64|eV": {
-      "checked_at": "2026-12-20T06:20:36.337632+00:00",
+      "checked_at": "2026-12-20T13:20:59.090787+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:36.337632+00:00",
+      "next_attempt_at": "2026-12-20T19:20:59.090787+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47915,9 +47913,9 @@
       ]
     },
     "com.sonos.acr|arm64|eV": {
-      "checked_at": "2026-12-20T06:20:49.841958+00:00",
+      "checked_at": "2026-12-20T13:21:09.774695+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:49.841958+00:00",
+      "next_attempt_at": "2026-12-20T19:21:09.774695+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47931,9 +47929,9 @@
       ]
     },
     "com.sonos.acr2|armv7|IV": {
-      "checked_at": "2026-12-20T06:20:36.793499+00:00",
+      "checked_at": "2026-12-20T13:20:59.199197+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:36.793499+00:00",
+      "next_attempt_at": "2026-12-20T19:20:59.199197+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -47947,25 +47945,25 @@
       ]
     },
     "com.sonos.acr|armv7|IV": {
-      "checked_at": "2026-12-20T00:59:22.681013+00:00",
+      "checked_at": "2026-12-20T13:20:52.419539+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T06:59:22.681013+00:00",
+      "next_attempt_at": "2026-12-20T19:20:52.419539+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "IV",
           "package": "com.sonos.acr",
-          "version_code": "572383122",
+          "version_code": "572383121",
           "version_name": "11.16.2",
-          "version_selector": "572383122",
+          "version_selector": "572383121",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr2|arm64|iq": {
-      "checked_at": "2026-12-20T00:59:23.198196+00:00",
+      "checked_at": "2026-12-20T13:20:52.916561+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T06:59:23.198196+00:00",
+      "next_attempt_at": "2026-12-20T19:20:52.916561+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -47979,9 +47977,9 @@
       ]
     },
     "com.sonos.acr|arm64|iq": {
-      "checked_at": "2026-12-20T00:59:23.329054+00:00",
+      "checked_at": "2026-12-20T13:20:52.996922+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T06:59:23.329054+00:00",
+      "next_attempt_at": "2026-12-20T19:20:52.996922+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48007,25 +48005,25 @@
       "error": "GooglePlayAnonymousListingUnavailable"
     },
     "com.sonos.acr2|arm64|Fj": {
-      "checked_at": "2026-12-20T06:20:37.314410+00:00",
+      "checked_at": "2026-12-20T13:20:59.696780+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:37.314410+00:00",
+      "next_attempt_at": "2026-12-20T19:20:59.696780+00:00",
       "versions": [
         {
           "arch": "arm64",
           "profile": "Fj",
           "package": "com.sonos.acr2",
-          "version_code": "802900006",
-          "version_name": "80.29.6-release+20250918.549b8db",
-          "version_selector": "802900006",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|arm64|Fj": {
-      "checked_at": "2026-12-20T06:20:37.419928+00:00",
+      "checked_at": "2026-12-20T13:20:59.796269+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:37.419928+00:00",
+      "next_attempt_at": "2026-12-20T19:20:59.796269+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48039,9 +48037,9 @@
       ]
     },
     "com.sonos.acr2|armv7|1Z": {
-      "checked_at": "2026-12-20T06:20:49.952599+00:00",
+      "checked_at": "2026-12-20T13:21:09.897671+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:49.952599+00:00",
+      "next_attempt_at": "2026-12-20T19:21:09.897671+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48055,9 +48053,9 @@
       ]
     },
     "com.sonos.acr|armv7|1Z": {
-      "checked_at": "2026-12-20T06:20:37.964085+00:00",
+      "checked_at": "2026-12-20T13:21:00.453025+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:37.964085+00:00",
+      "next_attempt_at": "2026-12-20T19:21:00.453025+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48071,9 +48069,9 @@
       ]
     },
     "com.sonos.acr2|arm64|HE": {
-      "checked_at": "2026-12-20T06:20:50.074606+00:00",
+      "checked_at": "2026-12-20T13:21:10.011089+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:50.074606+00:00",
+      "next_attempt_at": "2026-12-20T19:21:10.011089+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48087,9 +48085,9 @@
       ]
     },
     "com.sonos.acr|arm64|HE": {
-      "checked_at": "2026-12-20T06:20:38.378863+00:00",
+      "checked_at": "2026-12-20T13:21:01.013209+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:38.378863+00:00",
+      "next_attempt_at": "2026-12-20T19:21:01.013209+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48103,9 +48101,9 @@
       ]
     },
     "com.sonos.acr2|armv7|7M": {
-      "checked_at": "2026-12-20T06:20:38.499843+00:00",
+      "checked_at": "2026-12-20T13:21:01.141046+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:38.499843+00:00",
+      "next_attempt_at": "2026-12-20T19:21:01.141046+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48119,9 +48117,9 @@
       ]
     },
     "com.sonos.acr|armv7|7M": {
-      "checked_at": "2026-12-20T06:20:38.641436+00:00",
+      "checked_at": "2026-12-20T13:21:01.236026+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:38.641436+00:00",
+      "next_attempt_at": "2026-12-20T19:21:01.236026+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48135,9 +48133,9 @@
       ]
     },
     "com.sonos.acr2|arm64|VP": {
-      "checked_at": "2026-12-20T06:20:39.091198+00:00",
+      "checked_at": "2026-12-20T13:21:01.808498+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:39.091198+00:00",
+      "next_attempt_at": "2026-12-20T19:21:01.808498+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48151,9 +48149,9 @@
       ]
     },
     "com.sonos.acr|arm64|VP": {
-      "checked_at": "2026-12-20T06:20:39.206321+00:00",
-      "consecutive_failures": 1,
-      "next_attempt_at": "2026-12-20T07:20:39.206321+00:00",
+      "checked_at": "2026-12-20T13:21:01.904508+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-20T19:21:01.904508+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48164,13 +48162,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|D2": {
-      "checked_at": "2026-12-20T06:20:39.336329+00:00",
+      "checked_at": "2026-12-20T13:21:02.022581+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:39.336329+00:00",
+      "next_attempt_at": "2026-12-20T19:21:02.022581+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48184,9 +48181,9 @@
       ]
     },
     "com.sonos.acr|armv7|D2": {
-      "checked_at": "2026-12-20T06:20:39.470241+00:00",
+      "checked_at": "2026-12-20T13:21:02.113154+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:39.470241+00:00",
+      "next_attempt_at": "2026-12-20T19:21:02.113154+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48200,9 +48197,9 @@
       ]
     },
     "com.sonos.acr2|arm64|Hb": {
-      "checked_at": "2026-12-20T00:59:23.761601+00:00",
+      "checked_at": "2026-12-20T13:20:53.579649+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T06:59:23.761601+00:00",
+      "next_attempt_at": "2026-12-20T19:20:53.579649+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48216,9 +48213,9 @@
       ]
     },
     "com.sonos.acr|arm64|Hb": {
-      "checked_at": "2026-12-20T06:20:39.930031+00:00",
+      "checked_at": "2026-12-20T13:21:02.207908+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:39.930031+00:00",
+      "next_attempt_at": "2026-12-20T19:21:02.207908+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48232,9 +48229,9 @@
       ]
     },
     "com.sonos.acr2|armv7|F-": {
-      "checked_at": "2026-12-20T06:20:50.192610+00:00",
+      "checked_at": "2026-12-20T13:21:10.114757+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:50.192610+00:00",
+      "next_attempt_at": "2026-12-20T19:21:10.114757+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48248,25 +48245,25 @@
       ]
     },
     "com.sonos.acr|armv7|F-": {
-      "checked_at": "2026-12-20T06:20:40.363366+00:00",
+      "checked_at": "2026-12-20T13:21:02.842326+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:40.363366+00:00",
+      "next_attempt_at": "2026-12-20T19:21:02.842326+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "F-",
           "package": "com.sonos.acr",
-          "version_code": "572383121",
+          "version_code": "572383122",
           "version_name": "11.16.2",
-          "version_selector": "572383121",
+          "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr2|arm64|p6": {
-      "checked_at": "2026-12-20T06:20:40.901082+00:00",
-      "consecutive_failures": 1,
-      "next_attempt_at": "2026-12-20T07:20:40.901082+00:00",
+      "checked_at": "2026-12-20T13:21:03.398120+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-20T19:21:03.398120+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48277,13 +48274,12 @@
           "version_selector": "802900006",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr|arm64|p6": {
-      "checked_at": "2026-12-20T06:20:41.026627+00:00",
+      "checked_at": "2026-12-20T13:21:03.474945+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:41.026627+00:00",
+      "next_attempt_at": "2026-12-20T19:21:03.474945+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48297,25 +48293,25 @@
       ]
     },
     "com.sonos.acr2|armv7|Fj": {
-      "checked_at": "2026-12-20T06:20:41.154085+00:00",
+      "checked_at": "2026-12-20T13:21:03.590369+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:41.154085+00:00",
+      "next_attempt_at": "2026-12-20T19:21:03.590369+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "Fj",
           "package": "com.sonos.acr2",
-          "version_code": "802900006",
-          "version_name": "80.29.6-release+20250918.549b8db",
-          "version_selector": "802900006",
+          "version_code": "1270601007",
+          "version_name": "92.01.7-release+20261209.fe0834b",
+          "version_selector": "1270601007",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|Fj": {
-      "checked_at": "2026-12-20T06:20:41.288979+00:00",
+      "checked_at": "2026-12-20T13:21:03.692409+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:41.288979+00:00",
+      "next_attempt_at": "2026-12-20T19:21:03.692409+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48329,9 +48325,9 @@
       ]
     },
     "com.sonos.acr2|arm64|B1": {
-      "checked_at": "2026-12-20T06:20:41.747906+00:00",
+      "checked_at": "2026-12-20T13:21:04.193351+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:41.747906+00:00",
+      "next_attempt_at": "2026-12-20T19:21:04.193351+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48345,9 +48341,9 @@
       ]
     },
     "com.sonos.acr|arm64|B1": {
-      "checked_at": "2026-12-20T06:20:50.833907+00:00",
+      "checked_at": "2026-12-20T13:21:10.752010+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:50.833907+00:00",
+      "next_attempt_at": "2026-12-20T19:21:10.752010+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48361,9 +48357,9 @@
       ]
     },
     "com.sonos.acr2|armv7|HE": {
-      "checked_at": "2026-12-20T06:20:41.881648+00:00",
+      "checked_at": "2026-12-20T13:21:04.302298+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:41.881648+00:00",
+      "next_attempt_at": "2026-12-20T19:21:04.302298+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48377,9 +48373,9 @@
       ]
     },
     "com.sonos.acr|armv7|HE": {
-      "checked_at": "2026-12-20T06:20:42.009679+00:00",
+      "checked_at": "2026-12-20T13:21:04.395130+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:42.009679+00:00",
+      "next_attempt_at": "2026-12-20T19:21:04.395130+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48393,9 +48389,9 @@
       ]
     },
     "com.sonos.acr2|arm64|1Z": {
-      "checked_at": "2026-12-20T06:20:42.142379+00:00",
+      "checked_at": "2026-12-20T13:21:04.503651+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:42.142379+00:00",
+      "next_attempt_at": "2026-12-20T19:21:04.503651+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48409,9 +48405,9 @@
       ]
     },
     "com.sonos.acr|arm64|1Z": {
-      "checked_at": "2026-12-20T06:20:42.338220+00:00",
+      "checked_at": "2026-12-20T13:21:04.594583+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:42.338220+00:00",
+      "next_attempt_at": "2026-12-20T19:21:04.594583+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48425,9 +48421,9 @@
       ]
     },
     "com.sonos.acr2|armv7|Hb": {
-      "checked_at": "2026-12-20T06:20:42.483793+00:00",
+      "checked_at": "2026-12-20T13:21:04.711991+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:42.483793+00:00",
+      "next_attempt_at": "2026-12-20T19:21:04.711991+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48441,9 +48437,9 @@
       ]
     },
     "com.sonos.acr|armv7|Hb": {
-      "checked_at": "2026-12-20T06:20:42.622162+00:00",
+      "checked_at": "2026-12-20T13:21:04.797610+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:42.622162+00:00",
+      "next_attempt_at": "2026-12-20T19:21:04.797610+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48457,9 +48453,9 @@
       ]
     },
     "com.sonos.acr2|arm64|7M": {
-      "checked_at": "2026-12-20T06:20:42.760640+00:00",
+      "checked_at": "2026-12-20T13:21:04.914558+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:42.760640+00:00",
+      "next_attempt_at": "2026-12-20T19:21:04.914558+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48473,9 +48469,9 @@
       ]
     },
     "com.sonos.acr|arm64|7M": {
-      "checked_at": "2026-12-20T06:20:42.876267+00:00",
+      "checked_at": "2026-12-20T13:21:05.026429+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:42.876267+00:00",
+      "next_attempt_at": "2026-12-20T19:21:05.026429+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48489,9 +48485,9 @@
       ]
     },
     "com.sonos.acr2|armv7|L8": {
-      "checked_at": "2026-12-20T06:20:43.338759+00:00",
+      "checked_at": "2026-12-20T13:21:05.613392+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:43.338759+00:00",
+      "next_attempt_at": "2026-12-20T19:21:05.613392+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48505,9 +48501,9 @@
       ]
     },
     "com.sonos.acr|armv7|L8": {
-      "checked_at": "2026-12-20T06:20:43.464713+00:00",
+      "checked_at": "2026-12-20T13:21:05.704815+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:43.464713+00:00",
+      "next_attempt_at": "2026-12-20T19:21:05.704815+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48521,9 +48517,9 @@
       ]
     },
     "com.sonos.acr2|arm64|8r": {
-      "checked_at": "2026-12-20T06:20:50.447955+00:00",
+      "checked_at": "2026-12-20T13:21:10.466488+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:50.447955+00:00",
+      "next_attempt_at": "2026-12-20T19:21:10.466488+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48537,9 +48533,9 @@
       ]
     },
     "com.sonos.acr|arm64|8r": {
-      "checked_at": "2026-12-20T06:20:44.228299+00:00",
+      "checked_at": "2026-12-20T13:21:06.526172+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:44.228299+00:00",
+      "next_attempt_at": "2026-12-20T19:21:06.526172+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48553,9 +48549,9 @@
       ]
     },
     "com.sonos.acr2|armv7|VP": {
-      "checked_at": "2026-12-20T06:20:44.355328+00:00",
+      "checked_at": "2026-12-20T13:21:06.644287+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:44.355328+00:00",
+      "next_attempt_at": "2026-12-20T19:21:06.644287+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48569,9 +48565,9 @@
       ]
     },
     "com.sonos.acr|armv7|VP": {
-      "checked_at": "2026-12-20T06:20:44.483843+00:00",
+      "checked_at": "2026-12-20T13:21:06.721178+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:44.483843+00:00",
+      "next_attempt_at": "2026-12-20T19:21:06.721178+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48585,9 +48581,9 @@
       ]
     },
     "com.sonos.acr2|arm64|F-": {
-      "checked_at": "2026-12-20T06:20:44.624374+00:00",
+      "checked_at": "2026-12-20T13:21:06.845664+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:44.624374+00:00",
+      "next_attempt_at": "2026-12-20T19:21:06.845664+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48601,9 +48597,9 @@
       ]
     },
     "com.sonos.acr|arm64|F-": {
-      "checked_at": "2026-12-20T06:20:44.869351+00:00",
+      "checked_at": "2026-12-20T13:21:06.936231+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:44.869351+00:00",
+      "next_attempt_at": "2026-12-20T19:21:06.936231+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48617,9 +48613,9 @@
       ]
     },
     "com.sonos.acr2|armv7|Yc": {
-      "checked_at": "2026-12-20T06:20:45.520886+00:00",
+      "checked_at": "2026-12-20T13:21:07.062216+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:45.520886+00:00",
+      "next_attempt_at": "2026-12-20T19:21:07.062216+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48633,9 +48629,9 @@
       ]
     },
     "com.sonos.acr|armv7|Yc": {
-      "checked_at": "2026-12-20T00:59:24.168944+00:00",
+      "checked_at": "2026-12-20T13:20:54.199450+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T06:59:24.168944+00:00",
+      "next_attempt_at": "2026-12-20T19:20:54.199450+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48649,9 +48645,9 @@
       ]
     },
     "com.sonos.acr2|arm64|L8": {
-      "checked_at": "2026-12-20T06:20:45.695529+00:00",
+      "checked_at": "2026-12-20T13:21:07.168702+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:45.695529+00:00",
+      "next_attempt_at": "2026-12-20T19:21:07.168702+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48665,9 +48661,9 @@
       ]
     },
     "com.sonos.acr|arm64|L8": {
-      "checked_at": "2026-12-20T06:20:45.825316+00:00",
+      "checked_at": "2026-12-20T13:21:07.257589+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:45.825316+00:00",
+      "next_attempt_at": "2026-12-20T19:21:07.257589+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48681,9 +48677,9 @@
       ]
     },
     "com.sonos.acr2|armv7|eV": {
-      "checked_at": "2026-12-20T06:20:45.942386+00:00",
+      "checked_at": "2026-12-20T13:21:07.371009+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:45.942386+00:00",
+      "next_attempt_at": "2026-12-20T19:21:07.371009+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48697,9 +48693,9 @@
       ]
     },
     "com.sonos.acr|armv7|eV": {
-      "checked_at": "2026-12-20T06:20:46.098686+00:00",
+      "checked_at": "2026-12-20T13:21:07.466573+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:46.098686+00:00",
+      "next_attempt_at": "2026-12-20T19:21:07.466573+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48713,9 +48709,9 @@
       ]
     },
     "com.sonos.acr2|arm64|Yc": {
-      "checked_at": "2026-12-20T06:20:46.252097+00:00",
+      "checked_at": "2026-12-20T13:21:07.617126+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:46.252097+00:00",
+      "next_attempt_at": "2026-12-20T19:21:07.617126+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48729,9 +48725,9 @@
       ]
     },
     "com.sonos.acr|arm64|Yc": {
-      "checked_at": "2026-12-20T00:59:24.301505+00:00",
+      "checked_at": "2026-12-20T13:20:54.306307+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T06:59:24.301505+00:00",
+      "next_attempt_at": "2026-12-20T19:20:54.306307+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48745,9 +48741,9 @@
       ]
     },
     "com.sonos.acr2|armv7|iq": {
-      "checked_at": "2026-12-20T06:20:46.747422+00:00",
+      "checked_at": "2026-12-20T13:21:07.750542+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:46.747422+00:00",
+      "next_attempt_at": "2026-12-20T19:21:07.750542+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48761,9 +48757,9 @@
       ]
     },
     "com.sonos.acr|armv7|iq": {
-      "checked_at": "2026-12-20T06:20:46.859293+00:00",
+      "checked_at": "2026-12-20T13:21:07.846537+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:46.859293+00:00",
+      "next_attempt_at": "2026-12-20T19:21:07.846537+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48777,9 +48773,9 @@
       ]
     },
     "com.sonos.acr2|arm64|b2": {
-      "checked_at": "2026-12-20T06:20:50.956198+00:00",
+      "checked_at": "2026-12-20T13:21:10.858911+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:50.956198+00:00",
+      "next_attempt_at": "2026-12-20T19:21:10.858911+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48793,9 +48789,9 @@
       ]
     },
     "com.sonos.acr|arm64|b2": {
-      "checked_at": "2026-12-20T06:20:47.394207+00:00",
-      "consecutive_failures": 1,
-      "next_attempt_at": "2026-12-20T07:20:47.394207+00:00",
+      "checked_at": "2026-12-20T13:21:08.392359+00:00",
+      "consecutive_failures": 0,
+      "next_attempt_at": "2026-12-20T19:21:08.392359+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48806,13 +48802,12 @@
           "version_selector": "572383122",
           "discovered_from": "google-play-profile"
         }
-      ],
-      "error": "GooglePlayAnonymousListingUnavailable"
+      ]
     },
     "com.sonos.acr2|armv7|lv": {
-      "checked_at": "2026-12-20T06:20:51.071815+00:00",
+      "checked_at": "2026-12-20T13:21:10.959631+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:51.071815+00:00",
+      "next_attempt_at": "2026-12-20T19:21:10.959631+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48826,9 +48821,9 @@
       ]
     },
     "com.sonos.acr|armv7|lv": {
-      "checked_at": "2026-12-20T06:20:51.201008+00:00",
+      "checked_at": "2026-12-20T13:21:11.034587+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:51.201008+00:00",
+      "next_attempt_at": "2026-12-20T19:21:11.034587+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48842,9 +48837,9 @@
       ]
     },
     "com.sonos.acr2|arm64|lv": {
-      "checked_at": "2026-12-20T06:20:51.340143+00:00",
+      "checked_at": "2026-12-20T13:21:11.178610+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:51.340143+00:00",
+      "next_attempt_at": "2026-12-20T19:21:11.178610+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48858,9 +48853,9 @@
       ]
     },
     "com.sonos.acr|arm64|lv": {
-      "checked_at": "2026-12-20T06:20:47.887018+00:00",
+      "checked_at": "2026-12-20T13:21:08.939719+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:47.887018+00:00",
+      "next_attempt_at": "2026-12-20T19:21:08.939719+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48874,25 +48869,25 @@
       ]
     },
     "com.sonos.acr2|armv7|p6": {
-      "checked_at": "2026-12-20T06:20:48.017025+00:00",
+      "checked_at": "2026-12-20T13:21:09.047673+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:48.017025+00:00",
+      "next_attempt_at": "2026-12-20T19:21:09.047673+00:00",
       "versions": [
         {
           "arch": "armv7",
           "profile": "p6",
           "package": "com.sonos.acr2",
-          "version_code": "1270601007",
-          "version_name": "92.01.7-release+20261209.fe0834b",
-          "version_selector": "1270601007",
+          "version_code": "802900006",
+          "version_name": "80.29.6-release+20250918.549b8db",
+          "version_selector": "802900006",
           "discovered_from": "google-play-profile"
         }
       ]
     },
     "com.sonos.acr|armv7|p6": {
-      "checked_at": "2026-12-20T06:20:48.123806+00:00",
+      "checked_at": "2026-12-20T13:21:09.131286+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:48.123806+00:00",
+      "next_attempt_at": "2026-12-20T19:21:09.131286+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48906,9 +48901,9 @@
       ]
     },
     "com.sonos.acr2|arm64|wD": {
-      "checked_at": "2026-12-20T06:20:48.700929+00:00",
+      "checked_at": "2026-12-20T13:21:09.248271+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:48.700929+00:00",
+      "next_attempt_at": "2026-12-20T19:21:09.248271+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48922,9 +48917,9 @@
       ]
     },
     "com.sonos.acr|arm64|wD": {
-      "checked_at": "2026-12-20T00:59:24.840417+00:00",
+      "checked_at": "2026-12-20T13:20:54.791451+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T06:59:24.840417+00:00",
+      "next_attempt_at": "2026-12-20T19:20:54.791451+00:00",
       "versions": [
         {
           "arch": "arm64",
@@ -48938,9 +48933,9 @@
       ]
     },
     "com.sonos.acr2|armv7|wD": {
-      "checked_at": "2026-12-20T06:20:48.815562+00:00",
+      "checked_at": "2026-12-20T13:21:09.370095+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:48.815562+00:00",
+      "next_attempt_at": "2026-12-20T19:21:09.370095+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48954,9 +48949,9 @@
       ]
     },
     "com.sonos.acr|armv7|wD": {
-      "checked_at": "2026-12-20T06:20:48.943121+00:00",
+      "checked_at": "2026-12-20T13:21:09.451255+00:00",
       "consecutive_failures": 0,
-      "next_attempt_at": "2026-12-20T12:20:48.943121+00:00",
+      "next_attempt_at": "2026-12-20T19:21:09.451255+00:00",
       "versions": [
         {
           "arch": "armv7",
@@ -48973,7 +48968,7 @@
   "observed_variants": {},
   "sdk_hints": [],
   "cooldown_failures": 0,
-  "updated": "2026-12-20T06:20:51.507762+00:00",
+  "updated": "2026-12-20T13:21:11.210060+00:00",
   "pending_selectors": [
     {
       "package": "com.sonos.acr",
@@ -69965,7 +69960,7 @@
       "profile": "Fj",
       "version_code": "1270601007",
       "version_name": "92.01.7-release+20261209.fe0834b",
-      "discovered_from": "google-play-delivery"
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
@@ -70046,7 +70041,7 @@
       "profile": "Fj",
       "version_code": "1270601007",
       "version_name": "92.01.7-release+20261209.fe0834b",
-      "discovered_from": "google-play-delivery"
+      "discovered_from": "google-play-profile"
     },
     {
       "package": "com.sonos.acr2",
@@ -70241,24 +70236,6 @@
     },
     {
       "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr",
-      "error": "GooglePlayAnonymousListingUnavailable",
-      "status_code": null,
-      "retry_after": null
-    },
-    {
-      "package": "com.sonos.acr2",
       "error": "GooglePlayAnonymousListingUnavailable",
       "status_code": null,
       "retry_after": null
