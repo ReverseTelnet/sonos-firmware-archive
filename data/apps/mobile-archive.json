@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T06:22:42.307648+00:00",
+  "updated": "2026-12-20T13:25:07.700703+00:00",
   "discovery": "data/apps/mobile-history-index.json",
   "artifact_total": 112,
   "gap_total": 50,
@@ -18,8 +18,8 @@
       "http_status": 200,
       "content_length": 8847654,
       "etag": "\"1079a96d195e1f6e5181eca9f962363e-2\"",
-      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-5dr9ioe8/sonos-app-archive-othqjozg/tmp_k74dygj/SonosAndroidController512.apk']' returned non-zero exit status 1.",
-      "checked_at": "2026-12-19T12:27:08.408872+00:00"
+      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-jhv6c996/sonos-app-archive-mq2p27f2/tmp5z2lhvg_/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+      "checked_at": "2026-12-20T13:22:01.163699+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1201.apk",
@@ -271,7 +271,7 @@
         "length": "1043131"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:02.463324+00:00"
+      "checked_at": "2026-12-20T13:21:58.073207+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
@@ -293,7 +293,7 @@
         "length": "1043134"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:02.659093+00:00"
+      "checked_at": "2026-12-20T13:21:58.148372+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1322.apk",
@@ -335,7 +335,7 @@
         "length": "1043130"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:02.931338+00:00"
+      "checked_at": "2026-12-20T13:21:58.405550+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1332.apk",
@@ -377,7 +377,7 @@
         "length": "1042893"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:03.326139+00:00"
+      "checked_at": "2026-12-20T13:21:58.478701+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController134.apk",
@@ -419,7 +419,7 @@
         "length": "1033540"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:03.623588+00:00"
+      "checked_at": "2026-12-20T13:21:58.557752+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
@@ -481,7 +481,7 @@
         "length": "1033540"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:03.881051+00:00"
+      "checked_at": "2026-12-20T13:21:58.774082+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
@@ -503,7 +503,7 @@
         "length": "1033541"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:04.165704+00:00"
+      "checked_at": "2026-12-20T13:21:58.843632+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1461.apk",
@@ -545,7 +545,7 @@
         "length": "1043533"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:04.394758+00:00"
+      "checked_at": "2026-12-20T13:21:58.919273+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/fgiespzv/Sonos_70.4-36090_32bit.apk",
@@ -587,7 +587,7 @@
         "length": "1044678"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:04.699335+00:00"
+      "checked_at": "2026-12-20T13:21:58.987515+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/flfowmpo/Sonos_69.1-31120_32bit.apk",
@@ -629,7 +629,7 @@
         "length": "1043498"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:04.968146+00:00"
+      "checked_at": "2026-12-20T13:21:59.225698+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
@@ -711,7 +711,7 @@
         "length": "1043509"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:05.193235+00:00"
+      "checked_at": "2026-12-20T13:21:59.299780+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
@@ -733,7 +733,7 @@
         "length": "1043519"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:05.519328+00:00"
+      "checked_at": "2026-12-20T13:21:59.380044+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
@@ -755,7 +755,7 @@
         "length": "1043514"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:05.762338+00:00"
+      "checked_at": "2026-12-20T13:21:59.609045+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/vgnciqkn/Sonos_72.2-39150_32bit.apk",
@@ -797,7 +797,7 @@
         "length": "1044517"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:06.003170+00:00"
+      "checked_at": "2026-12-20T13:21:59.684998+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/wfdshdmg/Sonos_76.2-46300_32bit.apk",
@@ -839,7 +839,7 @@
         "length": "1044461"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:06.341251+00:00"
+      "checked_at": "2026-12-20T13:21:59.768378+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
@@ -921,7 +921,7 @@
         "length": "1044668"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:06.710841+00:00"
+      "checked_at": "2026-12-20T13:21:59.988054+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
@@ -943,7 +943,7 @@
         "length": "1044669"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:07.015101+00:00"
+      "checked_at": "2026-12-20T13:22:00.061361+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
@@ -965,7 +965,7 @@
         "length": "1044671"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:07.225323+00:00"
+      "checked_at": "2026-12-20T13:22:00.130854+00:00"
     },
     {
       "url": "https://update.sonos.com/software/android/acr/SonosAndroidController104.apk",
@@ -1007,7 +1007,7 @@
         "length": "1046402"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-19T12:27:07.540028+00:00"
+      "checked_at": "2026-12-20T13:22:00.396757+00:00"
     },
     {
       "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
@@ -1043,8 +1043,8 @@
       "http_status": 200,
       "content_length": 8847654,
       "etag": "\"1079a96d195e1f6e5181eca9f962363e-2\"",
-      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-5dr9ioe8/sonos-app-archive-othqjozg/tmpn4s_4xd_/SonosAndroidController512.apk']' returned non-zero exit status 1.",
-      "checked_at": "2026-12-19T12:27:02.127055+00:00"
+      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-jhv6c996/sonos-app-archive-mq2p27f2/tmpop7hd35m/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+      "checked_at": "2026-12-20T13:21:57.962764+00:00"
     }
   ],
   "artifacts": [
@@ -13690,9 +13690,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:09ed6c24735535f425181c6442e6405a3c962bdb6e69284e9e2d1439f7c344d4": {
-        "checked_at": "2026-12-19T12:27:02.463324+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:02.463324+00:00",
+        "checked_at": "2026-12-20T13:21:58.073207+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:58.073207+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
           "family": "legacy",
@@ -13722,9 +13722,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:aa445f305224b240b8a466d2c3612983f385229c1d99b91a05aed0ad211675fe": {
-        "checked_at": "2026-12-19T12:27:02.659093+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:02.659093+00:00",
+        "checked_at": "2026-12-20T13:21:58.148372+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:58.148372+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
           "family": "legacy",
@@ -13786,9 +13786,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:b3eb579a665f1cf554d69dcab4f04944a3961c641fd6b50bc94a1730735ee45d": {
-        "checked_at": "2026-12-19T12:27:02.931338+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:02.931338+00:00",
+        "checked_at": "2026-12-20T13:21:58.405550+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:58.405550+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1322.apk",
           "family": "legacy",
@@ -13850,9 +13850,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:ff43870711a2be399e87e102b6ac79add71e9d855f099624678289f6733f189f": {
-        "checked_at": "2026-12-19T12:27:03.326139+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:03.326139+00:00",
+        "checked_at": "2026-12-20T13:21:58.478701+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:58.478701+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1332.apk",
           "family": "legacy",
@@ -13914,9 +13914,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:e430991a4c2fb5d4ccf6b8fdc18c2f89035794055b3e975b2f35fa3c371fccad": {
-        "checked_at": "2026-12-19T12:27:03.623588+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:03.623588+00:00",
+        "checked_at": "2026-12-20T13:21:58.557752+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:58.557752+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController134.apk",
           "family": "legacy",
@@ -14010,9 +14010,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:b65edb2340cfbb6fdecb69795bd56f85df8c46ef9659cdb78be0fb223f83249a": {
-        "checked_at": "2026-12-19T12:27:03.881051+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:03.881051+00:00",
+        "checked_at": "2026-12-20T13:21:58.774082+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:58.774082+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
           "family": "legacy",
@@ -14042,9 +14042,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:99a865ff2a4cc9e1d86e9d17db52a7458d1f8b910526c1233f669d08565ee076": {
-        "checked_at": "2026-12-19T12:27:04.165704+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:04.165704+00:00",
+        "checked_at": "2026-12-20T13:21:58.843632+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:58.843632+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
           "family": "legacy",
@@ -14106,9 +14106,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:474cbef84bc728fc005752bd4f06bb563a8c2bb8f953a8f7db852ff7f25e5463": {
-        "checked_at": "2026-12-19T12:27:04.394758+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:04.394758+00:00",
+        "checked_at": "2026-12-20T13:21:58.919273+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:58.919273+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1461.apk",
           "family": "legacy",
@@ -14170,9 +14170,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:7f4e6fab6d696ac3f321240cc81c9a6a8e327ebd7bfebaecbdbf349e17d3b22c": {
-        "checked_at": "2026-12-19T12:27:04.699335+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:04.699335+00:00",
+        "checked_at": "2026-12-20T13:21:58.987515+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:58.987515+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/fgiespzv/Sonos_70.4-36090_32bit.apk",
           "family": "s2",
@@ -14234,9 +14234,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:d3d4b9766abd01a751d96c80aa5c9575080f5e5a6fbe26548be5b72648727ffb": {
-        "checked_at": "2026-12-19T12:27:04.968146+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:04.968146+00:00",
+        "checked_at": "2026-12-20T13:21:59.225698+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:59.225698+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/flfowmpo/Sonos_69.1-31120_32bit.apk",
           "family": "s2",
@@ -14362,9 +14362,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:7c98425b7eb91abe0796b6b83b193c4ad0d50d527efe2b432a42ed12a3e4d408": {
-        "checked_at": "2026-12-19T12:27:05.193235+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:05.193235+00:00",
+        "checked_at": "2026-12-20T13:21:59.299780+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:59.299780+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
           "family": "s2",
@@ -14394,9 +14394,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:442e365e4c183c52aca2edeaa371c3830507d0e116724c48f6baa6eff16e70b0": {
-        "checked_at": "2026-12-19T12:27:05.519328+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:05.519328+00:00",
+        "checked_at": "2026-12-20T13:21:59.380044+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:59.380044+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
           "family": "s2",
@@ -14426,9 +14426,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:cbcf66b299eadef4c9d567016014b22b583cfe9e96910b151f92e8f2603d8743": {
-        "checked_at": "2026-12-19T12:27:05.762338+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:05.762338+00:00",
+        "checked_at": "2026-12-20T13:21:59.609045+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:59.609045+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
           "family": "s2",
@@ -14490,9 +14490,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:f54e92f05dd4e5df3a044d809841ebf042a765a8a171f0f70020d478991f5b6d": {
-        "checked_at": "2026-12-19T12:27:06.003170+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:06.003170+00:00",
+        "checked_at": "2026-12-20T13:21:59.684998+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:59.684998+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/vgnciqkn/Sonos_72.2-39150_32bit.apk",
           "family": "s2",
@@ -14554,9 +14554,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:96f1c9051c9aa927574a2b65b571a4b69448f56de97633764598d798433a86d0": {
-        "checked_at": "2026-12-19T12:27:06.341251+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:06.341251+00:00",
+        "checked_at": "2026-12-20T13:21:59.768378+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:59.768378+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/wfdshdmg/Sonos_76.2-46300_32bit.apk",
           "family": "s2",
@@ -14682,9 +14682,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:360d875e1a9d6bd43fdecf204152a2ca904957c264bf09105721cd20113fa3f6": {
-        "checked_at": "2026-12-19T12:27:06.710841+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:06.710841+00:00",
+        "checked_at": "2026-12-20T13:21:59.988054+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:59.988054+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
           "family": "s2",
@@ -14714,9 +14714,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:c04733b78ccd99ad04bc6facd73fc8243eacd6a3cc8266a1ad041ba0945f801d": {
-        "checked_at": "2026-12-19T12:27:07.015101+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:07.015101+00:00",
+        "checked_at": "2026-12-20T13:22:00.061361+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:22:00.061361+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
           "family": "s2",
@@ -14746,9 +14746,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:53aefb9c3e8629a0e7c0a0abf7a0f1cee818a0deabbcd14482d431e686c842d7": {
-        "checked_at": "2026-12-19T12:27:07.225323+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:07.225323+00:00",
+        "checked_at": "2026-12-20T13:22:00.130854+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:22:00.130854+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
           "family": "s2",
@@ -15877,9 +15877,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:6845ea917ce464f512fe1f6d38e01e707cfe8eab332e78cfda8dabdc23fd2e82": {
-        "checked_at": "2026-12-13T06:28:40.359262+00:00",
+        "checked_at": "2026-12-20T13:20:25.268163+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T06:28:40.359262+00:00",
+        "next_attempt_at": "2026-12-27T13:20:25.268163+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/31cb6d88-9f81-463d-8118-5b35be99f345/Sonos_80.15.01.apk",
           "family": "s2",
@@ -16707,9 +16707,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-beta.sonos.com/software/542ce839-0855-4d1a-ba48-9454ee1df149/Sonos_89.00.49.apk": {
-        "checked_at": "2026-12-13T06:29:03.312536+00:00",
+        "checked_at": "2026-12-20T13:20:41.404539+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T06:29:03.312536+00:00",
+        "next_attempt_at": "2026-12-27T13:20:41.404539+00:00",
         "candidate": {
           "url": "https://update-beta.sonos.com/software/542ce839-0855-4d1a-ba48-9454ee1df149/Sonos_89.00.49.apk",
           "family": "s2",
@@ -16737,9 +16737,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-software.sonos.com/software/96a2b7a2-ca3e-4107-8d2a-592a4510afba/Sonos_89.00.51.apk": {
-        "checked_at": "2026-12-13T06:29:25.116486+00:00",
+        "checked_at": "2026-12-20T13:20:53.306603+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T06:29:25.116486+00:00",
+        "next_attempt_at": "2026-12-27T13:20:53.306603+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/96a2b7a2-ca3e-4107-8d2a-592a4510afba/Sonos_89.00.51.apk",
           "family": "s2",
@@ -16767,9 +16767,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-software.sonos.com/software/bc9f8c04-4eb9-448f-ab66-94bcec5e7b80/Sonos_89.01.11.apk": {
-        "checked_at": "2026-12-13T06:29:42.836292+00:00",
+        "checked_at": "2026-12-20T13:21:07.501455+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T06:29:42.836292+00:00",
+        "next_attempt_at": "2026-12-27T13:21:07.501455+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/bc9f8c04-4eb9-448f-ab66-94bcec5e7b80/Sonos_89.01.11.apk",
           "family": "s2",
@@ -16797,9 +16797,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-software.sonos.com/software/63a302da-752e-4cf3-92f9-ced0d5992d36/Sonos_90.00.43.apk": {
-        "checked_at": "2026-12-13T06:30:03.352143+00:00",
+        "checked_at": "2026-12-20T13:21:18.366172+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T06:30:03.352143+00:00",
+        "next_attempt_at": "2026-12-27T13:21:18.366172+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/63a302da-752e-4cf3-92f9-ced0d5992d36/Sonos_90.00.43.apk",
           "family": "s2",
@@ -16827,9 +16827,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-software.sonos.com/software/c7cf5010-c7ef-4651-bf72-aa5741b7a4c0/Sonos_90.01.9.apk": {
-        "checked_at": "2026-12-13T06:30:21.631401+00:00",
+        "checked_at": "2026-12-20T13:21:28.408159+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T06:30:21.631401+00:00",
+        "next_attempt_at": "2026-12-27T13:21:28.408159+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/c7cf5010-c7ef-4651-bf72-aa5741b7a4c0/Sonos_90.01.9.apk",
           "family": "s2",
@@ -16857,9 +16857,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-software.sonos.com/software/350bc1a2-7d6b-4d61-bb6a-62fbd8719c9b/Sonos_91.00.33.apk": {
-        "checked_at": "2026-12-13T06:30:36.816705+00:00",
+        "checked_at": "2026-12-20T13:21:39.960529+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T06:30:36.816705+00:00",
+        "next_attempt_at": "2026-12-27T13:21:39.960529+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/350bc1a2-7d6b-4d61-bb6a-62fbd8719c9b/Sonos_91.00.33.apk",
           "family": "s2",
@@ -16887,9 +16887,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-software.sonos.com/software/07426258-6f57-4f28-923e-8d72e41e686a/Sonos_91.01.11.apk": {
-        "checked_at": "2026-12-13T06:30:52.732191+00:00",
+        "checked_at": "2026-12-20T13:21:45.022727+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T06:30:52.732191+00:00",
+        "next_attempt_at": "2026-12-27T13:21:45.022727+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/07426258-6f57-4f28-923e-8d72e41e686a/Sonos_91.01.11.apk",
           "family": "s2",
@@ -16917,9 +16917,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-software.sonos.com/software/513aeedc-cea7-4e87-b4df-ee3c3301a4f2/Sonos_91.01.7.apk": {
-        "checked_at": "2026-12-13T06:31:10.617929+00:00",
+        "checked_at": "2026-12-20T13:21:57.235821+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T06:31:10.617929+00:00",
+        "next_attempt_at": "2026-12-27T13:21:57.235821+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/513aeedc-cea7-4e87-b4df-ee3c3301a4f2/Sonos_91.01.7.apk",
           "family": "s2",
@@ -17110,9 +17110,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:5f674d8bc442ab4e216f0b60bf87e172876e4f907b2911ab224eb4236e883845": {
-        "checked_at": "2026-12-19T12:27:07.540028+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:07.540028+00:00",
+        "checked_at": "2026-12-20T13:22:00.396757+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:22:00.396757+00:00",
         "candidate": {
           "url": "https://update.sonos.com/software/android/acr/SonosAndroidController104.apk",
           "family": "legacy",
@@ -17432,9 +17432,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk": {
-        "checked_at": "2026-12-19T12:27:02.127055+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:02.127055+00:00",
+        "checked_at": "2026-12-20T13:21:57.962764+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:21:57.962764+00:00",
         "candidate": {
           "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
           "family": "legacy",
@@ -17458,7 +17458,7 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-5dr9ioe8/sonos-app-archive-othqjozg/tmpn4s_4xd_/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-jhv6c996/sonos-app-archive-mq2p27f2/tmpop7hd35m/SonosAndroidController512.apk']' returned non-zero exit status 1.",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update.sonos.com/software/android/acr/SonosAndroidController52.apk": {
@@ -17586,9 +17586,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController512.apk": {
-        "checked_at": "2026-12-19T12:27:08.408872+00:00",
-        "consecutive_failures": 7,
-        "next_attempt_at": "2026-12-20T12:27:08.408872+00:00",
+        "checked_at": "2026-12-20T13:22:01.163699+00:00",
+        "consecutive_failures": 8,
+        "next_attempt_at": "2026-12-21T13:22:01.163699+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController512.apk",
           "family": "legacy",
@@ -17611,7 +17611,7 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-5dr9ioe8/sonos-app-archive-othqjozg/tmp_k74dygj/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-jhv6c996/sonos-app-archive-mq2p27f2/tmp5z2lhvg_/SonosAndroidController512.apk']' returned non-zero exit status 1.",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController52.apk": {
@@ -17735,9 +17735,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk": {
-        "checked_at": "2026-12-20T06:20:40.000678+00:00",
+        "checked_at": "2026-12-20T13:22:07.941329+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T12:20:40.000678+00:00",
+        "next_attempt_at": "2026-12-20T19:22:07.941329+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk",
           "family": "s2",
@@ -19689,11 +19689,11 @@
     },
     {
       "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
-      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-5dr9ioe8/sonos-app-archive-othqjozg/tmpn4s_4xd_/SonosAndroidController512.apk']' returned non-zero exit status 1."
+      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-jhv6c996/sonos-app-archive-mq2p27f2/tmpop7hd35m/SonosAndroidController512.apk']' returned non-zero exit status 1."
     },
     {
       "url": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController512.apk",
-      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-5dr9ioe8/sonos-app-archive-othqjozg/tmp_k74dygj/SonosAndroidController512.apk']' returned non-zero exit status 1."
+      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-jhv6c996/sonos-app-archive-mq2p27f2/tmp5z2lhvg_/SonosAndroidController512.apk']' returned non-zero exit status 1."
     }
   ],
   "pending_total": 0,
@@ -19703,5 +19703,5 @@
   "unpublished_captures": [],
   "last_job_kind": "source",
   "not_found_total": 19,
-  "discovery_error_total": 69
+  "discovery_error_total": 66
 }
