@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T18:24:42.194712+00:00",
+  "updated": "2026-12-20T22:26:34.788808+00:00",
   "discovery": "data/apps/desktop-history-index.json",
   "artifact_total": 526,
   "artifacts": [
@@ -87528,9 +87528,9 @@
         "release_asset": "57.23-83121-1-4--20244698b45bb8cd14d2cd5ade4aa322ec518e77c2da23abd256c3a2dd9f7f3e.dmg"
       },
       "https://update-software.sonos.com/software/40G2W5Dpkq/Sonos_57.23-83121.dmg": {
-        "checked_at": "2026-12-20T13:25:06.522425+00:00",
+        "checked_at": "2026-12-20T22:25:19.818315+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T19:25:06.522425+00:00",
+        "next_attempt_at": "2026-12-21T04:25:19.818315+00:00",
         "candidate": {
           "family": "s1",
           "platform": "macos",
@@ -90496,9 +90496,9 @@
         "release_asset": "57.23-83121-1-3--907f218e537dd18dd89e76cad10caf48af46a93c1fce749f38d6e9a490bc4a60.exe"
       },
       "https://update-software.sonos.com/software/40G2W5Dpkq/Sonos_57.23-83121.exe": {
-        "checked_at": "2026-12-20T13:25:08.358900+00:00",
+        "checked_at": "2026-12-20T22:25:20.705264+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T19:25:08.358900+00:00",
+        "next_attempt_at": "2026-12-21T04:25:20.705264+00:00",
         "candidate": {
           "family": "s1",
           "platform": "windows",
@@ -90533,9 +90533,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "package-metadata:854ea5eea32343eaaf1fafdba6324b4658a002a1a5a9d529f40c38cf638e9b57": {
-        "checked_at": "2026-12-20T13:25:09.648420+00:00",
+        "checked_at": "2026-12-20T22:25:21.023917+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T19:25:09.648420+00:00",
+        "next_attempt_at": "2026-12-21T04:25:21.023917+00:00",
         "candidate": {
           "family": "s1",
           "platform": "windows",
@@ -92927,9 +92927,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "https://update-software.sonos.com/software/vHbjDs9q4X/Sonos_90.0-82050.dmg": {
-        "checked_at": "2026-12-20T13:21:08.504555+00:00",
+        "checked_at": "2026-12-20T22:25:17.711403+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T19:21:08.504555+00:00",
+        "next_attempt_at": "2026-12-21T04:25:17.711403+00:00",
         "candidate": {
           "family": "s2",
           "platform": "macos",
@@ -92965,9 +92965,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "package-metadata:0551a46a3a19ec52e79d166cf19ae4d9d990b442241e727e73972251a320afa7": {
-        "checked_at": "2026-12-20T13:25:11.184467+00:00",
+        "checked_at": "2026-12-20T22:25:21.832040+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T19:25:11.184467+00:00",
+        "next_attempt_at": "2026-12-21T04:25:21.832040+00:00",
         "candidate": {
           "family": "s2",
           "platform": "macos",
@@ -97351,9 +97351,9 @@
         }
       },
       "https://update-software.sonos.com/software/rT0797IawE/Sonos_90.0-77070.exe": {
-        "checked_at": "2026-12-20T13:21:10.038022+00:00",
+        "checked_at": "2026-12-20T22:25:18.681919+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T19:21:10.038022+00:00",
+        "next_attempt_at": "2026-12-21T04:25:18.681919+00:00",
         "candidate": {
           "family": "s2",
           "platform": "windows",
@@ -97389,9 +97389,9 @@
         "inspection_revision": "desktop-metadata-5"
       },
       "package-metadata:d2dded2d7775ea94bf763921eb11d92535f2a9816b948bac7d87ec22242586dc": {
-        "checked_at": "2026-12-20T13:25:12.691892+00:00",
+        "checked_at": "2026-12-20T22:25:22.524237+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T19:25:12.691892+00:00",
+        "next_attempt_at": "2026-12-21T04:25:22.524237+00:00",
         "candidate": {
           "family": "s2",
           "platform": "windows",
