@@ -137,7 +137,7 @@
     }
   },
   "schema_version": 1,
-  "updated": "2026-12-20T00:59:53.422517+00:00",
+  "updated": "2026-12-20T06:20:56.610537+00:00",
   "version_evidence": {},
   "repositories": {
     "BookCatKid/sonos-firmware-archive": {
@@ -61154,24 +61154,14 @@
         "error": "GitHub Release download unavailable: firmware-unknown/SonosAndroidController512--600f085b3ab168e5caae12e074882ef9c38ed02bdc6aefa3e6fe8b0ccc06da5a.apk"
       },
       "b041b7f3fa5e88b2937bcdc635d8306972fc62b7486524706b1d626a33c31a6e": {
-        "checked_at": "2026-12-19T18:07:45.424262+00:00",
-        "consecutive_failures": 4,
-        "next_attempt_at": "2026-12-20T02:07:45.424262+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "65c2137678daa97a9ef6302a0ff1b0a20b02632031464df6429f7590e2f327b8",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: firmware-unknown/Sonos_92.01.7--b041b7f3fa5e88b2937bcdc635d8306972fc62b7486524706b1d626a33c31a6e.apk"
+        "bytes_scanned": 237821081
       },
       "13f78fd49935fc28af91e1947389e487d44862c009991b34a6948da1aeb04551": {
-        "checked_at": "2026-12-19T18:07:28.299339+00:00",
-        "consecutive_failures": 4,
-        "next_attempt_at": "2026-12-20T02:07:28.299339+00:00",
-        "status": "failed",
+        "status": "scanned",
         "revision": "d4c668eb877c327ffc89d3352f853eff2676f2cbed8286bdac88d46115254ea6",
-        "source_revision": "914faae269d18eacfb0efbdba5703e39acb71e39382e0e3e21084e5cfef60f4f",
-        "next_source": 0,
-        "error": "GitHub Release download unavailable: apps-fireos-s2/28.1-86171-1-11--13f78fd49935fc28af91e1947389e487d44862c009991b34a6948da1aeb04551.apk"
+        "bytes_scanned": 13552943
       },
       "74a71e964bfc9eb66da33845648ca5f62e0b2388d974f560d00c855cd438962d": {
         "status": "scanned",
@@ -61296,8 +61286,8 @@
     }
   },
   "repository": "ReverseTelnet/sonos-firmware-archive",
-  "attempted_this_run": 23,
-  "pending_total": 1524,
+  "attempted_this_run": 2,
+  "pending_total": 1522,
   "errors": [
     {
       "sha256": "bf5a5bb225804b2a3ddf82389fc5d2662018145658866bcb9619bfe1e4354c7c",
@@ -61438,14 +61428,6 @@
     {
       "sha256": "35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09",
       "error": "GitHub Release download unavailable: firmware-unknown/SonosAndroidController52--35b6199e2e6d6f868bc924a2aad45a7288ab7a6b22fa9032fd90ea706a2e8a09.apk"
-    },
-    {
-      "sha256": "b041b7f3fa5e88b2937bcdc635d8306972fc62b7486524706b1d626a33c31a6e",
-      "error": "GitHub Release download unavailable: firmware-unknown/Sonos_92.01.7--b041b7f3fa5e88b2937bcdc635d8306972fc62b7486524706b1d626a33c31a6e.apk"
-    },
-    {
-      "sha256": "13f78fd49935fc28af91e1947389e487d44862c009991b34a6948da1aeb04551",
-      "error": "GitHub Release download unavailable: apps-fireos-s2/28.1-86171-1-11--13f78fd49935fc28af91e1947389e487d44862c009991b34a6948da1aeb04551.apk"
     },
     {
       "sha256": "c99c3d7ee78e51d9ffd40cf743f261e4fe21986fc5f5815588d3969b23cc2f39",
