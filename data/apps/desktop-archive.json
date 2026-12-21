@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T22:26:34.788808+00:00",
+  "updated": "2026-12-21T02:06:25.402933+00:00",
   "discovery": "data/apps/desktop-history-index.json",
   "artifact_total": 526,
   "artifacts": [
@@ -78885,9 +78885,9 @@
         "error": "Common Crawl original Content-Length does not match its payload"
       },
       "commoncrawl:72848acde56fd502ec083dbc359c60cfdbf751b51b514d4f4a277b95274a1074": {
-        "checked_at": "2026-12-20T00:59:45.103257+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T00:59:45.103257+00:00",
+        "checked_at": "2026-12-21T02:05:55.449648+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T02:05:55.449648+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/mac/mdcr/SonosDesktopController32.dmg",
           "family": "legacy",
@@ -78916,9 +78916,9 @@
         "error": "Common Crawl original Content-Length does not match its payload"
       },
       "commoncrawl:f4d8569fd605bde935e0e3846d6d599fcf253a3da0aac6dcc2e8f1cbaebffa66": {
-        "checked_at": "2026-12-20T00:59:45.311680+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T00:59:45.311680+00:00",
+        "checked_at": "2026-12-21T02:05:55.711811+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T02:05:55.711811+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/mac/mdcr/SonosDesktopController362.dmg",
           "family": "legacy",
@@ -78947,9 +78947,9 @@
         "error": "Common Crawl original Content-Length does not match its payload"
       },
       "commoncrawl:4620ab6fc8f17810e843ed308831d15238a0527d32ee159405f8c3d7ff15af29": {
-        "checked_at": "2026-12-20T00:59:44.865340+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T00:59:44.865340+00:00",
+        "checked_at": "2026-12-21T02:05:55.151911+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T02:05:55.151911+00:00",
         "candidate": {
           "url": "https://update.sonos.com/software/mac/mdcr/SonosDesktopController37g.dmg",
           "family": "legacy",
@@ -83439,9 +83439,9 @@
         "release_asset": "SonosDesktopController361b--7e2580698b6026a8e02db497b149096f103719dca60ad866a0668f8efce2e4ba.exe"
       },
       "wayback:307337aed1b8c240452e5cdc27c04ea6e052ffbe03fc192ea7b22093363dac60": {
-        "checked_at": "2026-12-13T22:53:51.021194+00:00",
+        "checked_at": "2026-12-21T02:05:54.693450+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:53:51.021194+00:00",
+        "next_attempt_at": "2026-12-28T02:05:54.693450+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/pc/dcr/SonosDesktopController361b.exe",
           "family": "legacy",
@@ -111458,7 +111458,7 @@
         "length": "2083602"
       },
       "reason": "Common Crawl original Content-Length does not match its payload",
-      "checked_at": "2026-12-20T00:59:45.103257+00:00"
+      "checked_at": "2026-12-21T02:05:55.449648+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/mac/mdcr/SonosDesktopController362.dmg",
@@ -111480,7 +111480,7 @@
         "length": "524537"
       },
       "reason": "Common Crawl original Content-Length does not match its payload",
-      "checked_at": "2026-12-20T00:59:45.311680+00:00"
+      "checked_at": "2026-12-21T02:05:55.711811+00:00"
     },
     {
       "url": "https://update.sonos.com/software/mac/mdcr/SonosDesktopController37g.dmg",
@@ -111502,7 +111502,7 @@
         "length": "2089946"
       },
       "reason": "Common Crawl original Content-Length does not match its payload",
-      "checked_at": "2026-12-20T00:59:44.865340+00:00"
+      "checked_at": "2026-12-21T02:05:55.151911+00:00"
     },
     {
       "family": "s2",
@@ -112175,5 +112175,5 @@
   "unpublished_captures": [],
   "last_job_kind": "source",
   "not_found_total": 123,
-  "discovery_error_total": 141
+  "discovery_error_total": 140
 }
