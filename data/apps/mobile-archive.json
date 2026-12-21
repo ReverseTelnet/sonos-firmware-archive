@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21T08:56:13.177020+00:00",
+  "updated": "2026-12-21T19:11:32.576891+00:00",
   "discovery": "data/apps/mobile-history-index.json",
   "artifact_total": 112,
   "gap_total": 50,
@@ -18,8 +18,8 @@
       "http_status": 200,
       "content_length": 8847654,
       "etag": "\"1079a96d195e1f6e5181eca9f962363e-2\"",
-      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-jhv6c996/sonos-app-archive-mq2p27f2/tmp5z2lhvg_/SonosAndroidController512.apk']' returned non-zero exit status 1.",
-      "checked_at": "2026-12-20T13:22:01.163699+00:00"
+      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-ots54tbr/sonos-app-archive-lpnbc_3e/tmpjz14r03s/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+      "checked_at": "2026-12-21T18:58:17.160561+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1201.apk",
@@ -61,7 +61,7 @@
       "wayback_timestamp": "20200923064748",
       "wayback_digest": "4UZJE2UP7K5PSCVLAKARF4GFULJAUZ4I",
       "reason": "Wayback capture is truncated: saved response is shorter than the original crawler length",
-      "checked_at": "2026-12-20T18:23:25.160829+00:00"
+      "checked_at": "2026-12-21T18:58:21.410230+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1206.apk",
@@ -102,8 +102,8 @@
       },
       "wayback_timestamp": "20201124151138",
       "wayback_digest": "ZCK7MJN3GM66CPTX2XG4W76DDO2CJMQF",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:25.198984+00:00"
+      "reason": "Wayback capture is truncated: saved response is shorter than the original crawler length",
+      "checked_at": "2026-12-21T18:58:25.907761+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1221.apk",
@@ -144,8 +144,8 @@
       },
       "wayback_timestamp": "20210419121122",
       "wayback_digest": "6JQQ46UIRFIJ2BV6P76QOG27T5ILFWU4",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:25.249485+00:00"
+      "reason": "Wayback capture is truncated: saved response is shorter than the original crawler length",
+      "checked_at": "2026-12-21T18:58:32.210583+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1303.apk",
@@ -186,8 +186,8 @@
       },
       "wayback_timestamp": "20210422173744",
       "wayback_digest": "2ZXBDVOSOTGTO3QE6YMRYM5F3YARG3XP",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:26.365517+00:00"
+      "reason": "Wayback capture is truncated: saved response is shorter than the original crawler length",
+      "checked_at": "2026-12-21T18:58:37.632025+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1305.apk",
@@ -229,7 +229,7 @@
       "wayback_timestamp": "20210615091901",
       "wayback_digest": "IXSJOVYC6RX2FAWKJQNPIF4ACMQQMASP",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:26.421547+00:00"
+      "checked_at": "2026-12-21T18:59:01.916033+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
@@ -249,7 +249,7 @@
       "wayback_timestamp": "20210619121235",
       "wayback_digest": "IXSJOVYC6RX2FAWKJQNPIF4ACMQQMASP",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:26.523608+00:00"
+      "checked_at": "2026-12-21T18:59:25.824322+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
@@ -271,7 +271,7 @@
         "length": "1043131"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:58.073207+00:00"
+      "checked_at": "2026-12-21T18:58:11.699907+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
@@ -293,7 +293,7 @@
         "length": "1043134"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:58.148372+00:00"
+      "checked_at": "2026-12-21T18:58:11.953685+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1322.apk",
@@ -313,7 +313,7 @@
       "wayback_timestamp": "20210916102256",
       "wayback_digest": "QQH63542AZL37T6N2AJZ4LIBECALSQVH",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:26.560809+00:00"
+      "checked_at": "2026-12-21T18:59:49.868013+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1322.apk",
@@ -335,7 +335,7 @@
         "length": "1043130"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:58.405550+00:00"
+      "checked_at": "2026-12-21T18:58:12.167331+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1332.apk",
@@ -355,7 +355,7 @@
       "wayback_timestamp": "20211022084736",
       "wayback_digest": "6RVI5II4HZCRD7EFL4X26EM4ULDNOKMJ",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:26.639082+00:00"
+      "checked_at": "2026-12-21T19:00:13.896624+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1332.apk",
@@ -377,7 +377,7 @@
         "length": "1042893"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:58.478701+00:00"
+      "checked_at": "2026-12-21T18:58:12.602069+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController134.apk",
@@ -397,7 +397,7 @@
       "wayback_timestamp": "20211203074125",
       "wayback_digest": "Y4FURBSIVZ7VFCKJ3W6R5VSQKDXKZP7S",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:26.733035+00:00"
+      "checked_at": "2026-12-21T19:00:37.992585+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController134.apk",
@@ -419,7 +419,7 @@
         "length": "1033540"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:58.557752+00:00"
+      "checked_at": "2026-12-21T18:58:12.879559+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
@@ -438,8 +438,8 @@
       },
       "wayback_timestamp": "20220118132836",
       "wayback_digest": "HDUOPGKXFP5FEQ2GSGYSJKCOXCY3KRHF",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:26.806422+00:00"
+      "reason": "Wayback capture is truncated: saved response is shorter than the original crawler length",
+      "checked_at": "2026-12-21T19:00:54.477416+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
@@ -458,8 +458,8 @@
       },
       "wayback_timestamp": "20220121143240",
       "wayback_digest": "HDUOPGKXFP5FEQ2GSGYSJKCOXCY3KRHF",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:26.907782+00:00"
+      "reason": "Wayback capture is truncated: saved response is shorter than the original crawler length",
+      "checked_at": "2026-12-21T19:00:59.113145+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
@@ -481,7 +481,7 @@
         "length": "1033540"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:58.774082+00:00"
+      "checked_at": "2026-12-21T18:58:13.095857+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
@@ -503,7 +503,7 @@
         "length": "1033541"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:58.843632+00:00"
+      "checked_at": "2026-12-21T18:58:13.349243+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1461.apk",
@@ -522,8 +522,8 @@
       },
       "wayback_timestamp": "20220519083448",
       "wayback_digest": "2CY5UX4YVQQCGQKKREV2EW7PGTFYCRRC",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:26.962019+00:00"
+      "reason": "HTTP Error 404: NOT FOUND",
+      "checked_at": "2026-12-21T19:01:08.838383+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1461.apk",
@@ -545,7 +545,7 @@
         "length": "1043533"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:58.919273+00:00"
+      "checked_at": "2026-12-21T18:58:13.637562+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/fgiespzv/Sonos_70.4-36090_32bit.apk",
@@ -564,8 +564,8 @@
       },
       "wayback_timestamp": "20230205151206",
       "wayback_digest": "Q2PRZ6XLQKJAOMVWN2757IX6HEWUPKNM",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:27.007697+00:00"
+      "reason": "Wayback capture is truncated: saved response is shorter than the original crawler length",
+      "checked_at": "2026-12-21T19:01:14.963620+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/fgiespzv/Sonos_70.4-36090_32bit.apk",
@@ -587,7 +587,7 @@
         "length": "1044678"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:58.987515+00:00"
+      "checked_at": "2026-12-21T18:58:13.907837+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/flfowmpo/Sonos_69.1-31120_32bit.apk",
@@ -607,7 +607,7 @@
       "wayback_timestamp": "20220814155951",
       "wayback_digest": "3CDSKYSTWE2KPR62FQF2E6YIVHZR4XEG",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:27.096088+00:00"
+      "checked_at": "2026-12-21T19:01:39.643110+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/flfowmpo/Sonos_69.1-31120_32bit.apk",
@@ -629,7 +629,7 @@
         "length": "1043498"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:59.225698+00:00"
+      "checked_at": "2026-12-21T18:58:14.102177+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
@@ -649,7 +649,7 @@
       "wayback_timestamp": "20220927103639",
       "wayback_digest": "AFWCY5SWKIIKWIJ5OYFB2XVK4YJQDQJP",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:27.202987+00:00"
+      "checked_at": "2026-12-21T19:02:03.478629+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
@@ -669,7 +669,7 @@
       "wayback_timestamp": "20221003013800",
       "wayback_digest": "AFWCY5SWKIIKWIJ5OYFB2XVK4YJQDQJP",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:27.263379+00:00"
+      "checked_at": "2026-12-21T19:02:27.553802+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
@@ -689,7 +689,7 @@
       "wayback_timestamp": "20221007180005",
       "wayback_digest": "AFWCY5SWKIIKWIJ5OYFB2XVK4YJQDQJP",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:27.345255+00:00"
+      "checked_at": "2026-12-21T19:02:51.606938+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
@@ -711,7 +711,7 @@
         "length": "1043509"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:59.299780+00:00"
+      "checked_at": "2026-12-21T18:58:14.322951+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
@@ -733,7 +733,7 @@
         "length": "1043519"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:59.380044+00:00"
+      "checked_at": "2026-12-21T18:58:14.555437+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
@@ -755,7 +755,7 @@
         "length": "1043514"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:59.609045+00:00"
+      "checked_at": "2026-12-21T18:58:14.795018+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/vgnciqkn/Sonos_72.2-39150_32bit.apk",
@@ -775,7 +775,7 @@
       "wayback_timestamp": "20230401195618",
       "wayback_digest": "BBUBK362BKDIUGJNYCFWOZHZJ2HD34EW",
       "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:27.402498+00:00"
+      "checked_at": "2026-12-21T19:03:15.729701+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/vgnciqkn/Sonos_72.2-39150_32bit.apk",
@@ -797,7 +797,7 @@
         "length": "1044517"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:59.684998+00:00"
+      "checked_at": "2026-12-21T18:58:15.060236+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/wfdshdmg/Sonos_76.2-46300_32bit.apk",
@@ -816,8 +816,8 @@
       },
       "wayback_timestamp": "20231129144008",
       "wayback_digest": "6IAKNVFSY6T3TQ7V3ZXYO2FDHBURFLRL",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:27.511340+00:00"
+      "reason": "Wayback capture is truncated: saved response is shorter than the original crawler length",
+      "checked_at": "2026-12-21T19:03:23.993663+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/wfdshdmg/Sonos_76.2-46300_32bit.apk",
@@ -839,7 +839,7 @@
         "length": "1044461"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:59.768378+00:00"
+      "checked_at": "2026-12-21T18:58:15.386917+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
@@ -858,8 +858,8 @@
       },
       "wayback_timestamp": "20221129172319",
       "wayback_digest": "7GBAOD4HPIXD7VNSR6HL7YCZVNLZSVRB",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:28.619931+00:00"
+      "reason": "Wayback capture is truncated: saved response is shorter than the original crawler length",
+      "checked_at": "2026-12-21T19:03:33.755727+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
@@ -878,8 +878,8 @@
       },
       "wayback_timestamp": "20221202163548",
       "wayback_digest": "7GBAOD4HPIXD7VNSR6HL7YCZVNLZSVRB",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:28.711143+00:00"
+      "reason": "Wayback capture is truncated: saved response is shorter than the original crawler length",
+      "checked_at": "2026-12-21T19:03:36.003314+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
@@ -898,8 +898,8 @@
       },
       "wayback_timestamp": "20221203020409",
       "wayback_digest": "7GBAOD4HPIXD7VNSR6HL7YCZVNLZSVRB",
-      "reason": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-20T18:23:28.762830+00:00"
+      "reason": "Wayback capture is truncated: saved response is shorter than the original crawler length",
+      "checked_at": "2026-12-21T19:03:41.025357+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
@@ -921,7 +921,7 @@
         "length": "1044668"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:21:59.988054+00:00"
+      "checked_at": "2026-12-21T18:58:15.652572+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
@@ -943,7 +943,7 @@
         "length": "1044669"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:22:00.061361+00:00"
+      "checked_at": "2026-12-21T18:58:15.857648+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
@@ -965,7 +965,7 @@
         "length": "1044671"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:22:00.130854+00:00"
+      "checked_at": "2026-12-21T18:58:16.080016+00:00"
     },
     {
       "url": "https://update.sonos.com/software/android/acr/SonosAndroidController104.apk",
@@ -1007,7 +1007,7 @@
         "length": "1046402"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T13:22:00.396757+00:00"
+      "checked_at": "2026-12-21T18:58:16.316374+00:00"
     },
     {
       "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
@@ -1043,8 +1043,8 @@
       "http_status": 200,
       "content_length": 8847654,
       "etag": "\"1079a96d195e1f6e5181eca9f962363e-2\"",
-      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-jhv6c996/sonos-app-archive-mq2p27f2/tmpop7hd35m/SonosAndroidController512.apk']' returned non-zero exit status 1.",
-      "checked_at": "2026-12-20T13:21:57.962764+00:00"
+      "reason": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-ots54tbr/sonos-app-archive-lpnbc_3e/tmpdja_k5b1/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+      "checked_at": "2026-12-21T18:58:11.319153+00:00"
     }
   ],
   "artifacts": [
@@ -1068,7 +1068,7 @@
       "release_asset": "SonosAndroidController104--8103b96bca9eb6c975ed08ea99642e30486f95ced03eed81f3c1f15dc98c8c36.apk",
       "acquired_at": "2026-12-14T10:59:25.220117+00:00",
       "release_url": "https://github.com/ReverseTelnet/sonos-firmware-archive/releases/download/apps-fireos-legacy/SonosAndroidController104--8103b96bca9eb6c975ed08ea99642e30486f95ced03eed81f3c1f15dc98c8c36.apk",
-      "fetched_from": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController104.apk",
+      "fetched_from": "https://update.sonos.com/software/android/acr/SonosAndroidController104.apk",
       "versions": [
         "104"
       ],
@@ -1079,6 +1079,8 @@
           "platform": "fireos-android-apk",
           "version": "104",
           "sources": [
+            "firmware-observation:data/catalog.json",
+            "firmware-observation:data/discovery/firmware-frontier.json",
             "public-archive-index"
           ],
           "current": false,
@@ -13370,9 +13372,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:b72e8ee19087a87260a3c710ecdcb8509a7faf1c2b9c48f239bac01f25403371": {
-        "checked_at": "2026-12-20T18:23:25.160829+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:25.160829+00:00",
+        "checked_at": "2026-12-21T18:58:21.410230+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T18:58:21.410230+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1206.apk",
           "family": "legacy",
@@ -13434,9 +13436,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:ea4d6a2c8789024ca1edd09684fae15fc92d352c84012952ea6c5dc3d5062062": {
-        "checked_at": "2026-12-20T18:23:25.198984+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:25.198984+00:00",
+        "checked_at": "2026-12-21T18:58:25.907761+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T18:58:25.907761+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1221.apk",
           "family": "legacy",
@@ -13462,7 +13464,7 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:0a87f1282ffbffc01b6a59c7346109eeaac012a0f68e56345821ec9e66242b89": {
@@ -13498,9 +13500,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:e4bb44c3b172b5d3cce7be48afc20e654a77ac3e37b693b6c96d951610f36e6a": {
-        "checked_at": "2026-12-20T18:23:25.249485+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:25.249485+00:00",
+        "checked_at": "2026-12-21T18:58:32.210583+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T18:58:32.210583+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1303.apk",
           "family": "legacy",
@@ -13526,7 +13528,7 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:be5e5bbf4eb766ade32e519f4c702ad7fce72d4947798f81a592f91925cad811": {
@@ -13562,9 +13564,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:e5f88826916713855e94e1f4b9632d84866210166c0bf95427b6a8b433002dcc": {
-        "checked_at": "2026-12-20T18:23:26.365517+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:26.365517+00:00",
+        "checked_at": "2026-12-21T18:58:37.632025+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T18:58:37.632025+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1305.apk",
           "family": "legacy",
@@ -13590,7 +13592,7 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:b87630ef0710c51622c9ad9a0a581a4374203bf47041724a1bd1b606eacff3ef": {
@@ -13626,9 +13628,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:578645f4b682916803b34307f3e4aac1813b677a3c65c8f70e1dcd594163bc0c": {
-        "checked_at": "2026-12-20T18:23:26.421547+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:26.421547+00:00",
+        "checked_at": "2026-12-21T18:59:01.916033+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T18:59:01.916033+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
           "family": "legacy",
@@ -13658,9 +13660,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:20ebf74414f4dc26f963560c6b1757582a8e69be834bf46fc026bf04daadbbc5": {
-        "checked_at": "2026-12-20T18:23:26.523608+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:26.523608+00:00",
+        "checked_at": "2026-12-21T18:59:25.824322+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T18:59:25.824322+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
           "family": "legacy",
@@ -13690,9 +13692,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:09ed6c24735535f425181c6442e6405a3c962bdb6e69284e9e2d1439f7c344d4": {
-        "checked_at": "2026-12-20T13:21:58.073207+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:58.073207+00:00",
+        "checked_at": "2026-12-21T18:58:11.699907+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:11.699907+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
           "family": "legacy",
@@ -13722,9 +13724,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:aa445f305224b240b8a466d2c3612983f385229c1d99b91a05aed0ad211675fe": {
-        "checked_at": "2026-12-20T13:21:58.148372+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:58.148372+00:00",
+        "checked_at": "2026-12-21T18:58:11.953685+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:11.953685+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1312.apk",
           "family": "legacy",
@@ -13754,9 +13756,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:7f204e20c69ee80675373ecb22068a46cf0df6feaca15c4a1a803a61f3e0c3e4": {
-        "checked_at": "2026-12-20T18:23:26.560809+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:26.560809+00:00",
+        "checked_at": "2026-12-21T18:59:49.868013+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T18:59:49.868013+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1322.apk",
           "family": "legacy",
@@ -13786,9 +13788,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:b3eb579a665f1cf554d69dcab4f04944a3961c641fd6b50bc94a1730735ee45d": {
-        "checked_at": "2026-12-20T13:21:58.405550+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:58.405550+00:00",
+        "checked_at": "2026-12-21T18:58:12.167331+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:12.167331+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1322.apk",
           "family": "legacy",
@@ -13818,9 +13820,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:2de8b9aa7f4cf35958f99bc42bc00a2801ac6adcc336e623fd5f8b5440f42379": {
-        "checked_at": "2026-12-20T18:23:26.639082+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:26.639082+00:00",
+        "checked_at": "2026-12-21T19:00:13.896624+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:00:13.896624+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1332.apk",
           "family": "legacy",
@@ -13850,9 +13852,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:ff43870711a2be399e87e102b6ac79add71e9d855f099624678289f6733f189f": {
-        "checked_at": "2026-12-20T13:21:58.478701+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:58.478701+00:00",
+        "checked_at": "2026-12-21T18:58:12.602069+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:12.602069+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1332.apk",
           "family": "legacy",
@@ -13882,9 +13884,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:96ebea6af08ae83aa4e34d86f5224b03a581087c8b3424cc8ca04c0a54b620ad": {
-        "checked_at": "2026-12-20T18:23:26.733035+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:26.733035+00:00",
+        "checked_at": "2026-12-21T19:00:37.992585+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:00:37.992585+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController134.apk",
           "family": "legacy",
@@ -13914,9 +13916,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:e430991a4c2fb5d4ccf6b8fdc18c2f89035794055b3e975b2f35fa3c371fccad": {
-        "checked_at": "2026-12-20T13:21:58.557752+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:58.557752+00:00",
+        "checked_at": "2026-12-21T18:58:12.879559+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:12.879559+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController134.apk",
           "family": "legacy",
@@ -13946,9 +13948,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:2fd0d0d16ad49474e9cb0967e2b2339e323ceb68fe9f3bde52707b962ab3f8b3": {
-        "checked_at": "2026-12-20T18:23:26.806422+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:26.806422+00:00",
+        "checked_at": "2026-12-21T19:00:54.477416+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:00:54.477416+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
           "family": "legacy",
@@ -13974,13 +13976,13 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:49f66a259fea3ed5d04cf1d3f1da205160691b94f7de74c201fe45cfba62af15": {
-        "checked_at": "2026-12-20T18:23:26.907782+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:26.907782+00:00",
+        "checked_at": "2026-12-21T19:00:59.113145+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:00:59.113145+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
           "family": "legacy",
@@ -14006,13 +14008,13 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:b65edb2340cfbb6fdecb69795bd56f85df8c46ef9659cdb78be0fb223f83249a": {
-        "checked_at": "2026-12-20T13:21:58.774082+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:58.774082+00:00",
+        "checked_at": "2026-12-21T18:58:13.095857+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:13.095857+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
           "family": "legacy",
@@ -14042,9 +14044,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:99a865ff2a4cc9e1d86e9d17db52a7458d1f8b910526c1233f669d08565ee076": {
-        "checked_at": "2026-12-20T13:21:58.843632+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:58.843632+00:00",
+        "checked_at": "2026-12-21T18:58:13.349243+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:13.349243+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
           "family": "legacy",
@@ -14074,9 +14076,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:fa6eac231b8146f57b6c30ede7c364c393bb297190cf32f4fcb5ee103edaed2e": {
-        "checked_at": "2026-12-20T18:23:26.962019+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:26.962019+00:00",
+        "checked_at": "2026-12-21T19:01:08.838383+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:01:08.838383+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1461.apk",
           "family": "legacy",
@@ -14102,13 +14104,13 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "error": "HTTP Error 404: NOT FOUND",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:474cbef84bc728fc005752bd4f06bb563a8c2bb8f953a8f7db852ff7f25e5463": {
-        "checked_at": "2026-12-20T13:21:58.919273+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:58.919273+00:00",
+        "checked_at": "2026-12-21T18:58:13.637562+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:13.637562+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1461.apk",
           "family": "legacy",
@@ -14138,9 +14140,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:c471a3d9fc21243049d5dbe5c14ba76021de408451c81e59f161804deae89d0e": {
-        "checked_at": "2026-12-20T18:23:27.007697+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:27.007697+00:00",
+        "checked_at": "2026-12-21T19:01:14.963620+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:01:14.963620+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/fgiespzv/Sonos_70.4-36090_32bit.apk",
           "family": "s2",
@@ -14166,13 +14168,13 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:7f4e6fab6d696ac3f321240cc81c9a6a8e327ebd7bfebaecbdbf349e17d3b22c": {
-        "checked_at": "2026-12-20T13:21:58.987515+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:58.987515+00:00",
+        "checked_at": "2026-12-21T18:58:13.907837+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:13.907837+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/fgiespzv/Sonos_70.4-36090_32bit.apk",
           "family": "s2",
@@ -14202,9 +14204,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:606a6ad23701ec1f1e14788c4853340a80e914874844aa2eba32aac152023122": {
-        "checked_at": "2026-12-20T18:23:27.096088+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:27.096088+00:00",
+        "checked_at": "2026-12-21T19:01:39.643110+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:01:39.643110+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/flfowmpo/Sonos_69.1-31120_32bit.apk",
           "family": "s2",
@@ -14234,9 +14236,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:d3d4b9766abd01a751d96c80aa5c9575080f5e5a6fbe26548be5b72648727ffb": {
-        "checked_at": "2026-12-20T13:21:59.225698+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:59.225698+00:00",
+        "checked_at": "2026-12-21T18:58:14.102177+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:14.102177+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/flfowmpo/Sonos_69.1-31120_32bit.apk",
           "family": "s2",
@@ -14266,9 +14268,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:48d6baa154125b7fdd332aab7fefbc3f7b86ab2e1e437eb43d06dfbb2f5351dc": {
-        "checked_at": "2026-12-20T18:23:27.202987+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:27.202987+00:00",
+        "checked_at": "2026-12-21T19:02:03.478629+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:02:03.478629+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
           "family": "s2",
@@ -14298,9 +14300,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:d61edd359da25c2ca42e3fb02d5e9a3b118d90a1dae81451286e65eed0cc91fe": {
-        "checked_at": "2026-12-20T18:23:27.263379+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:27.263379+00:00",
+        "checked_at": "2026-12-21T19:02:27.553802+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:02:27.553802+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
           "family": "s2",
@@ -14330,9 +14332,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:797e4bb8335c2d3c967331377226653a26e4693e8552feaca134a352bf8b6499": {
-        "checked_at": "2026-12-20T18:23:27.345255+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:27.345255+00:00",
+        "checked_at": "2026-12-21T19:02:51.606938+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:02:51.606938+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
           "family": "s2",
@@ -14362,9 +14364,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:7c98425b7eb91abe0796b6b83b193c4ad0d50d527efe2b432a42ed12a3e4d408": {
-        "checked_at": "2026-12-20T13:21:59.299780+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:59.299780+00:00",
+        "checked_at": "2026-12-21T18:58:14.322951+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:14.322951+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
           "family": "s2",
@@ -14394,9 +14396,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:442e365e4c183c52aca2edeaa371c3830507d0e116724c48f6baa6eff16e70b0": {
-        "checked_at": "2026-12-20T13:21:59.380044+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:59.380044+00:00",
+        "checked_at": "2026-12-21T18:58:14.555437+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:14.555437+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
           "family": "s2",
@@ -14426,9 +14428,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:cbcf66b299eadef4c9d567016014b22b583cfe9e96910b151f92e8f2603d8743": {
-        "checked_at": "2026-12-20T13:21:59.609045+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:59.609045+00:00",
+        "checked_at": "2026-12-21T18:58:14.795018+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:14.795018+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/gjocspcx/Sonos_69.1-33120_32bit.apk",
           "family": "s2",
@@ -14458,9 +14460,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:253336c1a22a45bf654c46d0bd7c201dffe2b566f25fd6bcbe9aea640c8b0d08": {
-        "checked_at": "2026-12-20T18:23:27.402498+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:27.402498+00:00",
+        "checked_at": "2026-12-21T19:03:15.729701+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:03:15.729701+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/vgnciqkn/Sonos_72.2-39150_32bit.apk",
           "family": "s2",
@@ -14490,9 +14492,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:f54e92f05dd4e5df3a044d809841ebf042a765a8a171f0f70020d478991f5b6d": {
-        "checked_at": "2026-12-20T13:21:59.684998+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:59.684998+00:00",
+        "checked_at": "2026-12-21T18:58:15.060236+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:15.060236+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/vgnciqkn/Sonos_72.2-39150_32bit.apk",
           "family": "s2",
@@ -14522,9 +14524,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:8031552bebfcc34185f92758bd7e76152009ee9bbd11b98474fb64794bbdbb31": {
-        "checked_at": "2026-12-20T18:23:27.511340+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:27.511340+00:00",
+        "checked_at": "2026-12-21T19:03:23.993663+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:03:23.993663+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/wfdshdmg/Sonos_76.2-46300_32bit.apk",
           "family": "s2",
@@ -14550,13 +14552,13 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:96f1c9051c9aa927574a2b65b571a4b69448f56de97633764598d798433a86d0": {
-        "checked_at": "2026-12-20T13:21:59.768378+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:59.768378+00:00",
+        "checked_at": "2026-12-21T18:58:15.386917+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:15.386917+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/wfdshdmg/Sonos_76.2-46300_32bit.apk",
           "family": "s2",
@@ -14586,9 +14588,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:9dce28ca6e1c9c00b6391f98921fcabe679d1f809b3947726265671c6ba20fe3": {
-        "checked_at": "2026-12-20T18:23:28.619931+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:28.619931+00:00",
+        "checked_at": "2026-12-21T19:03:33.755727+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:03:33.755727+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
           "family": "s2",
@@ -14614,13 +14616,13 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:663032cefc3477d0b2b87da3dd37c14735cc3837918c1ed318e7304749e9240f": {
-        "checked_at": "2026-12-20T18:23:28.711143+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:28.711143+00:00",
+        "checked_at": "2026-12-21T19:03:36.003314+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:03:36.003314+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
           "family": "s2",
@@ -14646,13 +14648,13 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "wayback:b8c60ab154cebe37359fec1953d689e8e5eb535f4560e42c849d09b6e93bc9aa": {
-        "checked_at": "2026-12-20T18:23:28.762830+00:00",
-        "consecutive_failures": 10,
-        "next_attempt_at": "2026-12-21T18:23:28.762830+00:00",
+        "checked_at": "2026-12-21T19:03:41.025357+00:00",
+        "consecutive_failures": 11,
+        "next_attempt_at": "2026-12-22T19:03:41.025357+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
           "family": "s2",
@@ -14678,13 +14680,13 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "<urlopen error [Errno 111] Connection refused>",
+        "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:360d875e1a9d6bd43fdecf204152a2ca904957c264bf09105721cd20113fa3f6": {
-        "checked_at": "2026-12-20T13:21:59.988054+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:59.988054+00:00",
+        "checked_at": "2026-12-21T18:58:15.652572+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:15.652572+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
           "family": "s2",
@@ -14714,9 +14716,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:c04733b78ccd99ad04bc6facd73fc8243eacd6a3cc8266a1ad041ba0945f801d": {
-        "checked_at": "2026-12-20T13:22:00.061361+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:22:00.061361+00:00",
+        "checked_at": "2026-12-21T18:58:15.857648+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:15.857648+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
           "family": "s2",
@@ -14746,9 +14748,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:53aefb9c3e8629a0e7c0a0abf7a0f1cee818a0deabbcd14482d431e686c842d7": {
-        "checked_at": "2026-12-20T13:22:00.130854+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:22:00.130854+00:00",
+        "checked_at": "2026-12-21T18:58:16.080016+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:16.080016+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
           "family": "s2",
@@ -17110,9 +17112,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "commoncrawl:5f674d8bc442ab4e216f0b60bf87e172876e4f907b2911ab224eb4236e883845": {
-        "checked_at": "2026-12-20T13:22:00.396757+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:22:00.396757+00:00",
+        "checked_at": "2026-12-21T18:58:16.316374+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:16.316374+00:00",
         "candidate": {
           "url": "https://update.sonos.com/software/android/acr/SonosAndroidController104.apk",
           "family": "legacy",
@@ -17142,9 +17144,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update.sonos.com/software/android/acr/SonosAndroidController104.apk": {
-        "checked_at": "2026-12-14T10:59:31.106986+00:00",
+        "checked_at": "2026-12-21T18:58:10.508777+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-21T10:59:31.106986+00:00",
+        "next_attempt_at": "2026-12-28T18:58:10.508777+00:00",
         "candidate": {
           "url": "https://update.sonos.com/software/android/acr/SonosAndroidController104.apk",
           "family": "legacy",
@@ -17432,9 +17434,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk": {
-        "checked_at": "2026-12-20T13:21:57.962764+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:21:57.962764+00:00",
+        "checked_at": "2026-12-21T18:58:11.319153+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:11.319153+00:00",
         "candidate": {
           "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
           "family": "legacy",
@@ -17458,7 +17460,7 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-jhv6c996/sonos-app-archive-mq2p27f2/tmpop7hd35m/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-ots54tbr/sonos-app-archive-lpnbc_3e/tmpdja_k5b1/SonosAndroidController512.apk']' returned non-zero exit status 1.",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update.sonos.com/software/android/acr/SonosAndroidController52.apk": {
@@ -17586,9 +17588,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController512.apk": {
-        "checked_at": "2026-12-20T13:22:01.163699+00:00",
-        "consecutive_failures": 8,
-        "next_attempt_at": "2026-12-21T13:22:01.163699+00:00",
+        "checked_at": "2026-12-21T18:58:17.160561+00:00",
+        "consecutive_failures": 9,
+        "next_attempt_at": "2026-12-22T18:58:17.160561+00:00",
         "candidate": {
           "url": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController512.apk",
           "family": "legacy",
@@ -17611,7 +17613,7 @@
         },
         "status": "failed",
         "failure_phase": "acquisition",
-        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-jhv6c996/sonos-app-archive-mq2p27f2/tmp5z2lhvg_/SonosAndroidController512.apk']' returned non-zero exit status 1.",
+        "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-ots54tbr/sonos-app-archive-lpnbc_3e/tmpjz14r03s/SonosAndroidController512.apk']' returned non-zero exit status 1.",
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController52.apk": {
@@ -17735,9 +17737,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk": {
-        "checked_at": "2026-12-21T08:54:15.754944+00:00",
+        "checked_at": "2026-12-21T19:03:47.194716+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-21T14:54:15.754944+00:00",
+        "next_attempt_at": "2026-12-22T01:03:47.194716+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk",
           "family": "s2",
@@ -19464,7 +19466,7 @@
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1221.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
       "acquisition_id": "wayback:ea4d6a2c8789024ca1edd09684fae15fc92d352c84012952ea6c5dc3d5062062"
     },
     {
@@ -19474,7 +19476,7 @@
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1303.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
       "acquisition_id": "wayback:e4bb44c3b172b5d3cce7be48afc20e654a77ac3e37b693b6c96d951610f36e6a"
     },
     {
@@ -19484,7 +19486,7 @@
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1305.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
       "acquisition_id": "wayback:e5f88826916713855e94e1f4b9632d84866210166c0bf95427b6a8b433002dcc"
     },
     {
@@ -19544,12 +19546,12 @@
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
       "acquisition_id": "wayback:2fd0d0d16ad49474e9cb0967e2b2339e323ceb68fe9f3bde52707b962ab3f8b3"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1341.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
       "acquisition_id": "wayback:49f66a259fea3ed5d04cf1d3f1da205160691b94f7de74c201fe45cfba62af15"
     },
     {
@@ -19564,7 +19566,7 @@
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1461.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "HTTP Error 404: NOT FOUND",
       "acquisition_id": "wayback:fa6eac231b8146f57b6c30ede7c364c393bb297190cf32f4fcb5ee103edaed2e"
     },
     {
@@ -19574,7 +19576,7 @@
     },
     {
       "url": "https://update-software.sonos.com/software/fgiespzv/Sonos_70.4-36090_32bit.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
       "acquisition_id": "wayback:c471a3d9fc21243049d5dbe5c14ba76021de408451c81e59f161804deae89d0e"
     },
     {
@@ -19634,7 +19636,7 @@
     },
     {
       "url": "https://update-software.sonos.com/software/wfdshdmg/Sonos_76.2-46300_32bit.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
       "acquisition_id": "wayback:8031552bebfcc34185f92758bd7e76152009ee9bbd11b98474fb64794bbdbb31"
     },
     {
@@ -19644,17 +19646,17 @@
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
       "acquisition_id": "wayback:9dce28ca6e1c9c00b6391f98921fcabe679d1f809b3947726265671c6ba20fe3"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
       "acquisition_id": "wayback:663032cefc3477d0b2b87da3dd37c14735cc3837918c1ed318e7304749e9240f"
     },
     {
       "url": "https://update-software.sonos.com/software/ziyilgwh/Sonos_70.3-35094_32bit.apk",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "Wayback capture is truncated: saved response is shorter than the original crawler length",
       "acquisition_id": "wayback:b8c60ab154cebe37359fec1953d689e8e5eb535f4560e42c849d09b6e93bc9aa"
     },
     {
@@ -19689,11 +19691,11 @@
     },
     {
       "url": "https://update.sonos.com/software/android/acr/SonosAndroidController512.apk",
-      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-jhv6c996/sonos-app-archive-mq2p27f2/tmpop7hd35m/SonosAndroidController512.apk']' returned non-zero exit status 1."
+      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-ots54tbr/sonos-app-archive-lpnbc_3e/tmpdja_k5b1/SonosAndroidController512.apk']' returned non-zero exit status 1."
     },
     {
       "url": "https://update-firmware.sonos.com/software/android/acr/SonosAndroidController512.apk",
-      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-jhv6c996/sonos-app-archive-mq2p27f2/tmp5z2lhvg_/SonosAndroidController512.apk']' returned non-zero exit status 1."
+      "error": "Command '['/home/runner/work/sonos-firmware-archive/sonos-firmware-archive/tools/android/verify-apk', '/home/runner/work/_temp/sonos-mobile-ots54tbr/sonos-app-archive-lpnbc_3e/tmpjz14r03s/SonosAndroidController512.apk']' returned non-zero exit status 1."
     }
   ],
   "pending_total": 0,
@@ -19703,5 +19705,5 @@
   "unpublished_captures": [],
   "last_job_kind": "source",
   "not_found_total": 19,
-  "discovery_error_total": 54
+  "discovery_error_total": 49
 }
