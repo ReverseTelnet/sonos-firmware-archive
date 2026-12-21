@@ -4,7 +4,7 @@
   "provider": "gpl-archive",
   "status": "ok",
   "executed": true,
-  "started_at": "2026-12-20T18:50:49.143957+00:00",
+  "started_at": "2026-12-21T02:04:16.540535+00:00",
   "steps": [
     {
       "name": "archive_gpl_direct",
@@ -21,6 +21,6 @@
   ],
   "errors": [],
   "pending": [],
-  "finished_at": "2026-12-20T18:50:49.588489+00:00",
-  "next_due": "2026-12-21T00:50:49.588489+00:00"
+  "finished_at": "2026-12-21T02:04:16.805713+00:00",
+  "next_due": "2026-12-21T08:04:16.805713+00:00"
 }
