@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21T02:05:59.318116+00:00",
+  "updated": "2026-12-21T08:56:13.177020+00:00",
   "discovery": "data/apps/mobile-history-index.json",
   "artifact_total": 112,
   "gap_total": 50,
@@ -41,7 +41,7 @@
         "length": "1045166"
       },
       "reason": "Common Crawl capture is truncated or has a non-200 original status",
-      "checked_at": "2026-12-20T06:20:28.508828+00:00"
+      "checked_at": "2026-12-21T08:54:05.179987+00:00"
     },
     {
       "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1206.apk",
@@ -13338,9 +13338,9 @@
     },
     "ReverseTelnet/sonos-firmware-archive": {
       "commoncrawl:ce730d7758c26483269421800f3ce84a7472b4d27f7138df43db67b0ef54440f": {
-        "checked_at": "2026-12-20T06:20:28.508828+00:00",
-        "consecutive_failures": 9,
-        "next_attempt_at": "2026-12-21T06:20:28.508828+00:00",
+        "checked_at": "2026-12-21T08:54:05.179987+00:00",
+        "consecutive_failures": 10,
+        "next_attempt_at": "2026-12-22T08:54:05.179987+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/android/acr/SonosAndroidController1201.apk",
           "family": "legacy",
@@ -17735,9 +17735,9 @@
         "inspection_revision": "e19954ae9fb807589fb5faba21f0827c11380fd4803b0052cfec5a287c4f3496"
       },
       "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk": {
-        "checked_at": "2026-12-20T22:24:31.516398+00:00",
+        "checked_at": "2026-12-21T08:54:15.754944+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-21T04:24:31.516398+00:00",
+        "next_attempt_at": "2026-12-21T14:54:15.754944+00:00",
         "candidate": {
           "url": "https://update-software.sonos.com/software/d1abf8a0-8518-4e88-97d7-c8178b2fa112/Sonos_92.01.7.apk",
           "family": "s2",
@@ -19703,5 +19703,5 @@
   "unpublished_captures": [],
   "last_job_kind": "source",
   "not_found_total": 19,
-  "discovery_error_total": 55
+  "discovery_error_total": 54
 }
