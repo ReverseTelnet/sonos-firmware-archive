@@ -17425,9 +17425,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20260914"
         },
-        "checked_at": "2026-12-13T22:53:13.021840+00:00",
+        "checked_at": "2026-12-21T08:54:56.345434+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:53:13.021840+00:00",
+        "next_attempt_at": "2026-12-28T08:54:56.345434+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "9358fa05ab97fbcdfceeab8840fe8c4b46192198cf84f84e7e3f66c3e41ffce6": {
@@ -18104,9 +18104,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20260910"
         },
-        "checked_at": "2026-12-13T22:53:17.308619+00:00",
+        "checked_at": "2026-12-21T08:54:56.894199+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:53:17.308619+00:00",
+        "next_attempt_at": "2026-12-28T08:54:56.894199+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "bfb464aab4b5899cc4f3c9c54c0c6febaf8d10b12bece864e2749de7aacb2fca": {
@@ -18783,9 +18783,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20261025"
         },
-        "checked_at": "2026-12-13T22:53:26.060658+00:00",
+        "checked_at": "2026-12-21T08:54:57.449425+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:53:26.060658+00:00",
+        "next_attempt_at": "2026-12-28T08:54:57.449425+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "91aa1117ff8f2a018ef9e44f9261e92eadf6cf0e36d699ee56b14c85cea85abd": {
@@ -21253,9 +21253,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20260910"
         },
-        "checked_at": "2026-12-13T22:53:29.483817+00:00",
+        "checked_at": "2026-12-21T08:54:57.814259+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:53:29.483817+00:00",
+        "next_attempt_at": "2026-12-28T08:54:57.814259+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "0b3427987dd802cf17ae9398e56a3ba08204822459cc96afa92138a1c36070c0": {
@@ -22014,9 +22014,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20141230"
         },
-        "checked_at": "2026-12-13T22:53:39.802047+00:00",
+        "checked_at": "2026-12-21T08:54:58.297482+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:53:39.802047+00:00",
+        "next_attempt_at": "2026-12-28T08:54:58.297482+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "2bb7d06ffd637d3c65fb0595c9ef5b56cd36d27ac0da3e26f61864c0104ce2ee": {
@@ -22103,9 +22103,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2Ffirmware%2FProd%2F80.1-56190-v16.3.3-5g1N0fceQI-GA-1%2F&matchType=prefix&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com/firmware/Prod/80.1-56190-v16.3.3-5g1N0fceQI-GA-1/update.upm"
         },
-        "checked_at": "2026-12-13T22:53:44.265160+00:00",
+        "checked_at": "2026-12-21T08:54:58.883812+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:53:44.265160+00:00",
+        "next_attempt_at": "2026-12-28T08:54:58.883812+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>",
         "manifest": {
           "url": "https://update-firmware.sonos.com/firmware/Prod/80.1-56190-v16.3.3-5g1N0fceQI-GA-1/update.upm",
@@ -23748,9 +23748,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2Ffirmware%2FProd%2F90.0-67171-v17.2-ZethjbGivZ-GA-1%2F&matchType=prefix&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com/firmware/Prod/90.0-67171-v17.2-ZethjbGivZ-GA-1/update.upm"
         },
-        "checked_at": "2026-12-13T22:55:48.115928+00:00",
+        "checked_at": "2026-12-21T08:54:59.192120+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:55:48.115928+00:00",
+        "next_attempt_at": "2026-12-28T08:54:59.192120+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>",
         "manifest": {
           "url": "https://update-firmware.sonos.com/firmware/Prod/90.0-67171-v17.2-ZethjbGivZ-GA-1/update.upm",
@@ -24315,9 +24315,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2Ffirmware%2FProd%2F81.1-58074-v16.4.2-R3MV5bKh64-GA-1%2F&matchType=prefix&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com/firmware/Prod/81.1-58074-v16.4.2-R3MV5bKh64-GA-1/update.upm"
         },
-        "checked_at": "2026-12-13T22:55:51.839402+00:00",
+        "checked_at": "2026-12-21T08:54:59.592244+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:55:51.839402+00:00",
+        "next_attempt_at": "2026-12-28T08:54:59.592244+00:00",
         "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>",
         "manifest": {
           "url": "https://update-firmware.sonos.com/firmware/Prod/81.1-58074-v16.4.2-R3MV5bKh64-GA-1/update.upm",
@@ -25085,9 +25085,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm"
         },
-        "checked_at": "2026-12-13T22:55:57.636467+00:00",
+        "checked_at": "2026-12-21T08:55:00.078919+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:55:57.636467+00:00",
+        "next_attempt_at": "2026-12-28T08:55:00.078919+00:00",
         "error": "HTTP Error 404: Not Found",
         "manifest": {
           "url": "https://update-firmware.sonos.com/firmware/Alpha/41.0-48092-v8.4-cevsti-Alpha-123/update_1513182605.upm",
@@ -25688,9 +25688,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20180202"
         },
-        "checked_at": "2026-12-13T22:56:04.504090+00:00",
+        "checked_at": "2026-12-21T08:55:00.582834+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:56:04.504090+00:00",
+        "next_attempt_at": "2026-12-28T08:55:00.582834+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "6b20861192a33035d09c1cf4d6be3bc4d627af0025b685892e474311dccadc83": {
@@ -25891,9 +25891,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20180305"
         },
-        "checked_at": "2026-12-13T22:56:10.442097+00:00",
+        "checked_at": "2026-12-21T08:55:01.061559+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:56:10.442097+00:00",
+        "next_attempt_at": "2026-12-28T08:55:01.061559+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "ea35895f85a0e73a37acd7b108c26b9ca99d6b2c809cec29617a627a4b4fafe6": {
@@ -26906,9 +26906,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20180805"
         },
-        "checked_at": "2026-12-13T22:59:17.168492+00:00",
+        "checked_at": "2026-12-21T08:55:01.563696+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:59:17.168492+00:00",
+        "next_attempt_at": "2026-12-28T08:55:01.563696+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "1cd21ad231c81188abfa6345b6712ed8208dc92b2fbd92ce84fc7f7f39b2df7e": {
@@ -27326,9 +27326,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-13T22:59:28.019493+00:00",
+        "checked_at": "2026-12-21T08:55:02.066994+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:59:28.019493+00:00",
+        "next_attempt_at": "2026-12-28T08:55:02.066994+00:00",
         "error": "HTTP Error 404: Not Found",
         "manifest": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
@@ -27529,9 +27529,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-13T22:59:34.155978+00:00",
+        "checked_at": "2026-12-21T08:55:02.528898+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T22:59:34.155978+00:00",
+        "next_attempt_at": "2026-12-28T08:55:02.528898+00:00",
         "error": "HTTP Error 404: Not Found",
         "manifest": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
@@ -27935,9 +27935,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-13T23:01:16.643780+00:00",
+        "checked_at": "2026-12-21T08:55:03.090557+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T23:01:16.643780+00:00",
+        "next_attempt_at": "2026-12-28T08:55:03.090557+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>",
         "manifest": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
@@ -28138,9 +28138,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-13T23:01:22.003124+00:00",
+        "checked_at": "2026-12-21T08:55:03.574389+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T23:01:22.003124+00:00",
+        "next_attempt_at": "2026-12-28T08:55:03.574389+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>",
         "manifest": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
@@ -28530,9 +28530,9 @@
           "provenance": "independent-public-archive-replay",
           "release_tag": "manifest-history-20190410"
         },
-        "checked_at": "2026-12-13T23:01:30.272297+00:00",
+        "checked_at": "2026-12-21T08:55:04.112183+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T23:01:30.272297+00:00",
+        "next_attempt_at": "2026-12-28T08:55:04.112183+00:00",
         "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "cfb160213acc9d986e13b43799ac80f9ecf18c3481172edc845eb8abaf46c2f7": {
@@ -28950,9 +28950,9 @@
           "index_url": "https://web.archive.org/cdx/search/cdx?url=update-firmware.sonos.com%2F&matchType=domain&output=json&gzip=false&fl=timestamp%2Coriginal%2Cdigest&filter=statuscode%3A200&filter=original%3A.%2A%5B.%5D%28%3Fi%3Aupm%7Cupd%29%28%5B%3F%5D.%2A%29%3F%24&limit=500&showResumeKey=true",
           "original_url": "http://update-firmware.sonos.com:80/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm"
         },
-        "checked_at": "2026-12-13T23:03:13.959652+00:00",
+        "checked_at": "2026-12-21T08:55:04.698119+00:00",
         "consecutive_failures": 0,
-        "next_attempt_at": "2026-12-20T23:03:13.959652+00:00",
+        "next_attempt_at": "2026-12-28T08:55:04.698119+00:00",
         "error": "HTTP Error 404: Not Found",
         "manifest": {
           "url": "https://update-firmware.sonos.com/firmware/Gold/40.5-49250-v8.3.1-xvadov-SP-1/update_1517240516.upm",
